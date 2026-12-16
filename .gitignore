@@ -1,0 +1,54 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# HyperFrames & cache artifacts
+.hyperframes/
+.thumbnails/
+.waveform-cache/
+.mercury/
+
+# External evaluation / local reference / voice clone scratch
+_eval_explainer_video/
+Reference videos/
+voice_clone/
+check-*.log
+*.log
+
+# Heavy rendered binaries, raw PCM audio & frame sequences (reproducible locally)
+*.mp4
+*.mov
+*.avi
+*.wav
+exports/
+FRAMES/
+RENDER_TEMP/
+SCENES/
+pre_render_snaps/
+pre_render_polish/
+**/RENDER/**/*.png
+**/RENDER/*.png
+
+# Duplicate prototype & backup working copies (canonical engine stays in PREMIUM_EXPLAINS/)
+PROTO_8S/
+PROTO_POWER_8S/
+PROTO_V3_8S/
+PROTO_ENGINE2_8S/
+PROTOTYPE_8S/
+BACKUP_V2/
+BACKUP*/
+SOURCE_V2/
+SOURCE_V2_PART1/
+SOURCE_ENGINE2/
+SOURCE_SAMPLE_8S/
+PREMIUM_EXPLAINS_PROTOTYPE_V3/
+**/SOURCE/assets/pe/
+**/PROTO_ENGINE_V4_10S/assets/pe/
+
+# Environment & credentials
+.env
+.env.*
+*.key
+*.pem

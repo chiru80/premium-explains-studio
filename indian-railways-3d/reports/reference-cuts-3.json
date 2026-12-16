@@ -1,0 +1,32 @@
+{
+ "ok": true,
+ "video": "C:\\Users\\HP\\Desktop\\3D Videos\\Reference videos\\SaveClip.App_AQNgg68MHOc-Y_tZPld7eIe20_zFIP-wR6WAmQ4_c1vi6xihXovB1inXqalxJF2saOeCU5E47tqcW-Xb5apNXxdo8EuELXtnxJCzwSk.mp4",
+ "start": 0,
+ "end": 100.958,
+ "fps": 30,
+ "cuts": [
+  { "t": 2, "frame": 60, "change": 38.8 },
+  { "t": 27.133, "frame": 814, "change": 61.1 },
+  { "t": 48.267, "frame": 1448, "change": 32.2 },
+  { "t": 50.767, "frame": 1523, "change": 35.5 },
+  { "t": 54.967, "frame": 1649, "change": 67 },
+  { "t": 58.9, "frame": 1767, "change": 44.4 },
+  { "t": 60.233, "frame": 1807, "change": 37.8 },
+  { "t": 61.467, "frame": 1844, "change": 48.9 },
+  { "t": 62.833, "frame": 1885, "change": 14.9 }
+ ],
+ "not_cuts": [],
+ "shots": [
+  { "start": 0, "end": 2, "seconds": 2 },
+  { "start": 2, "end": 27.133, "seconds": 25.13 },
+  { "start": 27.133, "end": 48.267, "seconds": 21.13 },
+  { "start": 48.267, "end": 50.767, "seconds": 2.5 },
+  { "start": 50.767, "end": 54.967, "seconds": 4.2 },
+  { "start": 54.967, "end": 58.9, "seconds": 3.93 },
+  { "start": 58.9, "end": 60.233, "seconds": 1.33 },
+  { "start": 60.233, "end": 61.467, "seconds": 1.23 },
+  { "start": 61.467, "end": 62.833, "seconds": 1.37 },
+  { "start": 62.833, "end": 100.958, "seconds": 38.12 }
+ ],
+ "_meta": { "version": "0.10.11", "latestVersion": "0.10.12", "updateAvailable": true, "checkedAt": "2026-12-04T05:02:41.284Z", "skillsOutdated": 5, "skillsMissing": 0 }
+}

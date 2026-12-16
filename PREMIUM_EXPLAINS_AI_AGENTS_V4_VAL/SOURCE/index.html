@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PREMIUM EXPLAINS — AI Agents V4 Real-Voiceover Validation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Roboto:wght@500;700&display=swap" rel="stylesheet" />
+  <script src="./assets/vendor/gsap.min.js"></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./assets/pe/ASSETS/vendor/three.module.js",
+        "three/addons/": "./assets/pe/ASSETS/vendor/three-jsm/"
+      }
+    }
+  </script>
+  <style>
+    @font-face {
+      font-family: 'Noto Sans Telugu';
+      src: url('./assets/fonts/noto-sans-telugu.woff2') format('woff2');
+      font-weight: 100 900;
+      font-display: swap;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px; height: 1920px; overflow: hidden;
+      background: #101216;
+      font-family: 'Inter', 'Noto Sans Telugu', sans-serif;
+    }
+    #stage {
+      position: relative; width: 1080px; height: 1920px; overflow: hidden;
+      background: #101216;
+    }
+    #gl-canvas {
+      position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; z-index: 1;
+    }
+    #callout-layer { position: absolute; inset: 0; z-index: 18; pointer-events: none; }
+    .world-callout {
+      position: absolute; transform: translate(-50%, -50%);
+      padding: 10px 20px; border-radius: 12px;
+      background: rgba(16, 18, 22, 0.92);
+      border: 1.5px solid rgba(214, 183, 121, 0.72);
+      color: #F5F3EE; font-size: 28px; font-weight: 800; letter-spacing: 0.06em;
+      white-space: nowrap; box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+    }
+    #wipe-overlay { position: absolute; inset: 0; z-index: 24; opacity: 0; pointer-events: none; }
+    #shutter-overlay {
+      position: absolute; inset: 0; z-index: 25; opacity: 0; pointer-events: none;
+      background: #101216; transform-origin: center center;
+    }
+    #top-brand {
+      position: absolute; top: 64px; left: 56px; z-index: 30;
+      display: flex; flex-direction: column; align-items: flex-start; gap: 10px;
+      pointer-events: none;
+    }
+    .brand-eyebrow {
+      display: flex; align-items: center; gap: 10px;
+      padding: 6px 16px; border-radius: 999px;
+      background: rgba(16, 18, 22, 0.78);
+      font-size: 28px; font-weight: 800; letter-spacing: 0.14em;
+      color: #F5F3EE;
+    }
+    .brand-dot { width: 10px; height: 10px; border-radius: 2px; background: #D6B779; transform: rotate(45deg); }
+    #pill-hud {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 8px 18px; border-radius: 999px;
+      background: rgba(16, 18, 22, 0.84);
+      border: 1px solid rgba(214, 183, 121, 0.45);
+      color: #F5F3EE; font-size: 28px; font-weight: 700; letter-spacing: 0.08em;
+    }
+    #pill-dot { width: 10px; height: 10px; border-radius: 50%; background: #3B82F6; }
+
+    /* Telugu Script Captions strictly inside TikTok/Reels/Shorts safe bounds + WCAG AA contrast scrim */
+    #sub-wrap {
+      position: absolute; top: 1120px; left: 145px; width: 635px; z-index: 35;
+      display: flex; justify-content: center; text-align: center; pointer-events: none; opacity: 0;
+    }
+    #sub-text {
+      display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px;
+      padding: 8px 18px; border-radius: 14px;
+      background: rgba(16, 18, 22, 0.80);
+      font-family: 'Noto Sans Telugu', 'Inter', sans-serif;
+      font-size: 40px; font-weight: 800; line-height: 1.38;
+      color: #FFFFFF;
+      -webkit-text-stroke: 2px rgba(10, 12, 16, 0.94);
+      paint-order: stroke fill;
+      text-shadow: 0 3px 14px rgba(0,0,0,0.95);
+    }
+    #sub-text .cap-word { display: inline-block; color: #FFFFFF; }
+    #sub-text .cap-word.is-active { color: #FF7A18; }
+
+    /* Scene 10 Interactive Poll Card strictly inside safe bounds */
+    #poll-overlay {
+      position: absolute; top: 340px; left: 145px; width: 630px; z-index: 32;
+      padding: 36px 30px; border-radius: 26px;
+      background: rgba(16, 18, 22, 0.92);
+      border: 2px solid rgba(214, 183, 121, 0.65);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+      display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px;
+      opacity: 0; pointer-events: none;
+    }
+    .poll-q {
+      font-family: 'Noto Sans Telugu', sans-serif;
+      font-size: 36px; font-weight: 800; line-height: 1.35; color: #F5F3EE;
+    }
+    .poll-btns { display: flex; gap: 22px; width: 100%; justify-content: center; }
+    .poll-btn {
+      flex: 1; padding: 18px 20px; border-radius: 16px;
+      background: rgba(20, 34, 56, 0.92);
+      border: 2px solid rgba(156, 163, 175, 0.35);
+      color: #F5F3EE; font-size: 30px; font-weight: 900; letter-spacing: 0.06em;
+    }
+    .poll-btn.is-active-yes {
+      background: #166534; border-color: #4ADE80; color: #FFFFFF;
+    }
+    .poll-btn.is-active-no {
+      background: #991B1B; border-color: #F87171; color: #FFFFFF;
+    }
+    .poll-cta {
+      font-family: 'Noto Sans Telugu', sans-serif;
+      font-size: 28px; font-weight: 700; color: #D6B779;
+    }
+
+    /* Scene 11 Follow CTA Card inside safe bounds */
+    #follow-cta {
+      position: absolute; top: 370px; left: 145px; width: 630px; z-index: 32;
+      padding: 34px 28px; border-radius: 24px;
+      background: rgba(16, 18, 22, 0.92);
+      border: 2px solid rgba(59, 130, 246, 0.55);
+      display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px;
+      opacity: 0; pointer-events: none;
+    }
+    #follow-cta .follow-badge {
+      width: 112px; height: 112px; border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #1F3254, #101216 75%);
+      border: 3px solid #D6B779;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 38px; font-weight: 900; letter-spacing: 0.08em; color: #D6B779;
+      box-shadow: 0 12px 32px rgba(214, 183, 121, 0.25);
+    }
+    .follow-text {
+      font-family: 'Noto Sans Telugu', sans-serif;
+      font-size: 32px; font-weight: 800; line-height: 1.38; color: #F5F3EE;
+    }
+    .follow-sub {
+      font-size: 28px; font-weight: 800; letter-spacing: 0.10em; color: #D6B779;
+    }
+
+    #watermark {
+      position: absolute; bottom: 56px; right: 56px; z-index: 30;
+      padding: 5px 12px; border-radius: 999px;
+      background: rgba(16, 18, 22, 0.72);
+      font-size: 16px; font-weight: 700; letter-spacing: 0.24em;
+      color: rgba(214, 183, 121, 0.95);
+      pointer-events: none;
+    }
+    #brand-endcard {
+      position: absolute; inset: 0; z-index: 40;
+      background: radial-gradient(circle at 50% 44%, #182740 0%, #101216 74%);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      opacity: 0; pointer-events: none;
+    }
+    #endcard-logo {
+      width: 340px; height: 340px; object-fit: contain; border-radius: 50%;
+      box-shadow: 0 20px 64px rgba(214, 183, 121, 0.25); margin-bottom: 30px;
+    }
+    #endcard-line {
+      width: 260px; height: 3px;
+      background: linear-gradient(90deg, transparent, #D6B779, transparent);
+      margin-bottom: 22px; transform: scaleX(0);
+    }
+    .endcard-title { font-size: 38px; font-weight: 900; letter-spacing: 0.14em; color: #F5F3EE; margin-bottom: 14px; max-width: 520px; text-align: center; }
+    .endcard-tag { font-size: 28px; font-weight: 700; letter-spacing: 0.06em; line-height: 1.3; color: #D6B779; max-width: 430px; text-align: center; }
+  </style>
+</head>
+<body>
+  <div id="stage" data-composition-id="main" data-start="0" data-duration="109.6" data-fps="30" data-width="1080" data-height="1920">
+    <canvas id="gl-canvas" width="1080" height="1920" data-layout-allow-overflow></canvas>
+    <div id="callout-layer">
+      <div class="world-callout" id="call-1" style="opacity:0">AI AGENT CORE · 4-STEP LOOP</div>
+      <div class="world-callout" id="call-2" style="opacity:0">VERIFY · SAFETY CHECK</div>
+    </div>
+    <div id="wipe-overlay"></div>
+    <div id="shutter-overlay"></div>
+
+    <div id="top-brand" data-layout-allow-safe-zone>
+      <div class="brand-eyebrow" data-layout-allow-safe-zone><span class="brand-dot"></span><span data-layout-allow-safe-zone>PREMIUM EXPLAINS</span></div>
+      <div id="pill-hud" data-layout-allow-safe-zone><span id="pill-dot"></span><span id="pill-label" data-layout-allow-safe-zone>01 · UNMANNED DESK</span></div>
+    </div>
+
+    <div id="poll-overlay">
+      <div class="poll-q">మీరు మీ కంప్యూటర్‌ను AIకి అప్పగిస్తారా?</div>
+      <div class="poll-btns">
+        <div class="poll-btn" id="poll-yes">YES · అవును</div>
+        <div class="poll-btn" id="poll-no">NO · కాదు</div>
+      </div>
+      <div class="poll-cta">ఎందుకో కామెంట్ చేయండి!</div>
+    </div>
+
+    <div id="follow-cta">
+      <div class="follow-badge">PE</div>
+      <div class="follow-text">PREMIUM EXPLAINS ను ఫాలో అవ్వండి.</div>
+      <div class="follow-sub">TECH · CLARITY · DEPTH</div>
+    </div>
+
+    <div id="sub-wrap"><div id="sub-text"></div></div>
+    <div id="watermark" data-layout-allow-safe-zone data-layout-ignore>PREMIUM EXPLAINS</div>
+
+    <div id="brand-endcard">
+      <img id="endcard-logo" src="./assets/brand/logo.png" alt="PREMIUM EXPLAINS Logo" />
+      <div id="endcard-line"></div>
+      <div class="endcard-title">PREMIUM EXPLAINS</div>
+      <div class="endcard-tag">UNDERSTAND BEYOND HEADLINES.</div>
+    </div>
+
+    <audio id="vo-audio" data-audio src="./assets/audio/narration.mp3" data-volume="1.0" data-start="0"></audio>
+    <audio id="sfx-audio" data-audio src="./assets/audio/sound-design.wav" data-volume="0.88" data-start="0"></audio>
+  </div>
+  <script type="module" src="./main.js"></script>
+  <script>
+    window.__timelines = window.__timelines || {};
+    if (window.gsap) {
+      const tl = window.gsap.timeline({ paused: true });
+      tl.to({}, { duration: 109.6 }, 0);
+      window.__timelines.main = tl;
+    }
+  </script>
+</body>
+</html>

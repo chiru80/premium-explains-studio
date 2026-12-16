@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait" data-fps="30">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080,height=1920" />
+  <title>PREMIUM EXPLAINS — Engine 2.5 Prototype (How Electricity Reaches Home)</title>
+  <script src="./assets/vendor/gsap.min.js"></script>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./assets/pe/ASSETS/vendor/three.module.js",
+      "three/addons/": "./assets/pe/ASSETS/vendor/three-jsm/"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --obsidian: #101216;
+      --navy: #142238;
+      --blue: #3B82F6;
+      --gold: #D6B779;
+      --white: #F5F3EE;
+      --font-sans: 'Inter', 'Roboto', 'Segoe UI', Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: var(--obsidian);
+      color: var(--white);
+      font-family: var(--font-sans);
+    }
+    #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+    #world { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; z-index: 1; }
+    .scrim {
+      position: absolute; inset: 0; z-index: 2; pointer-events: none;
+      background: linear-gradient(180deg, rgba(16,18,22,0.34) 0%, transparent 18%, transparent 72%, rgba(10,12,16,0.58) 88%, rgba(10,12,16,0.82) 100%);
+    }
+    #top-brand {
+      position: absolute; z-index: 6; left: 56px; top: 58px;
+      display: flex; align-items: center; gap: 12px;
+      font-size: 19px; font-weight: 700; letter-spacing: 0.22em;
+      color: rgba(245, 243, 238, 0.90);
+      text-shadow: 0 2px 10px rgba(0,0,0,0.75);
+    }
+    .top-dot { width: 9px; height: 9px; transform: rotate(45deg); background: var(--gold); }
+    #watermark {
+      position: absolute; z-index: 8; right: 56px; bottom: 220px;
+      font-size: 19px; font-weight: 700; letter-spacing: 0.22em;
+      color: rgba(214, 183, 121, 0.88);
+      text-shadow: 0 2px 10px rgba(0,0,0,0.85);
+      pointer-events: none;
+    }
+
+    /* Engine 2.5 Unobtrusive Micro-Pill Context Callouts (top stays open) */
+    .stage-pill {
+      position: absolute; z-index: 6; left: 56px; top: 124px;
+      display: inline-flex; align-items: center; gap: 12px;
+      padding: 10px 18px; border-radius: 999px;
+      background: rgba(16, 18, 22, 0.62);
+      border: 1px solid rgba(214, 183, 121, 0.36);
+      backdrop-filter: blur(8px);
+      font-size: 18px; font-weight: 700; letter-spacing: 0.14em;
+      color: var(--white); opacity: 0; pointer-events: none;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.65);
+    }
+    .stage-pill .pip { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+    .stage-pill.blue .pip { background: var(--blue); }
+
+    /* Centered Unboxed Active-Word Tenglish Captions */
+    #sub { position: absolute; z-index: 10; left: 48px; right: 48px; top: 1465px; text-align: center; opacity: 0; pointer-events: none; }
+    #sub-text {
+      display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: baseline;
+      gap: 6px 18px; max-width: 984px; padding: 0; border: none; background: transparent;
+      font-family: var(--font-sans);
+      font-size: 46px; font-weight: 800; line-height: 1.24; letter-spacing: 0.01em; color: #FFFFFF;
+      text-shadow: 0 3px 12px rgba(0,0,0,0.96), 0 1px 4px rgba(0,0,0,0.98);
+    }
+    #sub-text .cap-word {
+      display: inline-block;
+      transform-origin: center center;
+      will-change: transform, color;
+      color: #FFFFFF;
+    }
+    #sub-text .cap-word.is-active {
+      color: #FF7A18;
+      text-shadow: 0 3px 12px rgba(0,0,0,0.96), 0 0 14px rgba(255, 122, 24, 0.30);
+    }
+  </style>
+</head>
+<body>
+  <main id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920">
+    <canvas id="world" class="clip" data-start="0" data-duration="15" data-track-index="0" data-layout-allow-overflow aria-label="Continuous 3D Electricity Documentary Prototype"></canvas>
+    <div class="scrim"></div>
+
+    <div id="top-brand" data-layout-ignore data-layout-allow-safe-zone>
+      <span class="top-dot"></span><span>PREMIUM EXPLAINS</span>
+    </div>
+    <div id="watermark" data-layout-ignore data-layout-allow-safe-zone>PREMIUM EXPLAINS</div>
+
+    <div id="pill-plant" class="stage-pill" data-layout-ignore>
+      <span class="pip"></span><span>POWER GENERATION STATION</span>
+    </div>
+    <div id="pill-turbine" class="stage-pill blue" data-layout-ignore>
+      <span class="pip"></span><span>TURBINE → SYNCHRONOUS GENERATOR</span>
+    </div>
+
+    <div id="sub" class="clip" data-start="0" data-duration="15" data-track-index="2" data-layout-allow-caption-zone data-layout-allow-safe-zone>
+      <span id="sub-text"></span>
+    </div>
+
+    <audio id="telugu-voiceover" class="clip" data-start="0" data-duration="15" data-track-index="4" data-volume="0.98" src="assets/audio/narration_15s.mp3"></audio>
+    <audio id="doc-sound-design" class="clip" data-start="0" data-duration="15" data-track-index="5" data-volume="0.65" src="assets/audio/sfx_15s.wav"></audio>
+  </main>
+
+  <script type="module" src="./main.js"></script>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+    tl.to({}, { duration: 15 }, 0);
+    window.__timelines['main'] = tl;
+  </script>
+</body>
+</html>

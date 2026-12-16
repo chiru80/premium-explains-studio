@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="te" data-resolution="portrait" data-composition-variables='[{"id":"filmTitle","type":"string","label":"Title","default":"భారత రైల్వేలు"}]'>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080,height=1920" />
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+  <style>
+    @font-face{font-family:RailTelugu;src:url("./assets/fonts/noto-sans-telugu.woff2") format("woff2");font-style:normal;font-weight:100 900;font-display:block}
+    :root{--ink:#f1fbff;--muted:#b6d3e2;--gold:#52d5eb;--accent:#ffd1ad;--teal:#67cddd;--font:RailTelugu,Arial,sans-serif}
+    *{box-sizing:border-box} html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#101b2a;color:var(--ink);font-family:var(--font)}
+    #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(ellipse at 52% 34%,#28536a 0%,#173747 27%,#102433 61%,#0a1421 100%)}
+    #world{position:absolute;inset:0;width:1080px;height:1920px;display:block}
+    .shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(7,17,27,.26),transparent 24%);z-index:2}
+    .grain{position:absolute;inset:0;z-index:3;pointer-events:none;opacity:.026;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.32'/%3E%3C/svg%3E")}
+    .channel-mark{position:absolute;z-index:5;left:62px;top:54px;color:rgba(226,247,255,.88);font:600 19px var(--font);letter-spacing:.3px}
+    .logo-mark{position:absolute;z-index:5;right:60px;bottom:164px;width:27px;height:27px;display:grid;place-items:center}
+    .logo-mark::before{content:"";position:absolute;width:18px;height:18px;transform:rotate(45deg);border:1.5px solid rgba(236,194,113,.9);background:rgba(35,27,16,.16)}
+    .logo-mark::after{content:"";width:4px;height:4px;border-radius:50%;background:#f4d082;box-shadow:0 0 7px rgba(255,211,122,.7)}
+    .caption{position:absolute;z-index:6;left:100px;right:100px;top:1360px;min-height:52px;text-align:center;font-size:30px;line-height:1.42;font-weight:650;letter-spacing:0;color:#fff;opacity:0}
+    .caption-word{position:relative;z-index:1;display:inline-block;opacity:0;filter:blur(5px);white-space:pre}
+    .caption-word.emphasis{color:var(--accent);font-weight:800}
+    .caption.on-bright{color:#072d3e}
+    .caption.on-bright .caption-word.emphasis{color:#003b52}
+    .caption.on-final .caption-word.emphasis{color:#ffd1ad}
+    .stat{position:absolute;z-index:5;left:112px;right:112px;top:850px;text-align:center;color:#c0f5ff;font:800 78px/1.06 var(--font);letter-spacing:0;opacity:0}
+    .stat::after{content:"";position:absolute;z-index:1;left:calc(50% - 32px);top:-26px;width:64px;height:2px;background:var(--gold);box-shadow:0 0 14px rgba(235,184,91,.62)}
+    .stat::before{content:"";position:absolute;z-index:0;left:-65px;right:-65px;top:-52px;bottom:-28px;pointer-events:none;background:radial-gradient(ellipse at center,rgba(8,25,38,.5) 0%,rgba(8,25,38,.2) 48%,rgba(8,25,38,0) 82%)}
+    .stat>*{position:relative;z-index:1}
+    .stat small{display:block;width:760px;margin:12px 0 0 -20px;color:#e9f8ff;font:600 28px/1.4 var(--font);letter-spacing:0}
+  </style>
+</head>
+<body>
+  <main id="root" data-composition-id="main" data-start="0" data-duration="90" data-width="1080" data-height="1920">
+    <canvas id="world" aria-label="Procedural 3D Indian railway systems" class="clip" data-start="0" data-duration="90" data-track-index="0"></canvas>
+    <div class="shade"></div><div class="grain"></div>
+    <div class="channel-mark" data-layout-ignore data-layout-allow-safe-zone>వందే భారత్ · ఆధునిక రైలు ప్రయాణం</div><div class="logo-mark" aria-label="వందే భారత్ చిహ్నం"></div>
+    <div class="stat clip" id="daily" data-start="0.7" data-duration="6.5" data-track-index="1" data-layout-allow-safe-zone>160 కి.మీ./గం.<small>మార్గానుసారం గరిష్ఠ నిర్వహణ వేగం</small></div>
+    <div class="stat clip" id="kavach-stat" data-start="45.3" data-duration="5.2" data-track-index="1">కవచ్ 4.0<small>భారతీయ స్వయంచాలక రైలు రక్షణ వ్యవస్థ</small></div>
+    <div class="caption clip" id="sub" data-start="0" data-duration="90" data-track-index="2" data-layout-allow-caption-zone data-layout-allow-safe-zone aria-label="తెలుగు ఉపశీర్షికలు"></div>
+    <audio id="telugu-voiceover" class="clip" data-start="0" data-duration="90" data-track-index="3" data-volume="0.95" src="assets/audio/narration.mp3"></audio>
+    <audio id="rail-sound-design" class="clip" data-start="0" data-duration="90" data-track-index="4" data-volume="0.72" src="assets/audio/sound-design.wav"></audio>
+  </main>
+  <script type="module" src="./assets/railway-scene.js"></script>
+  <script>
+    const tl=gsap.timeline({paused:true});
+    tl.fromTo('#daily',{opacity:0,y:14,scale:.96},{opacity:1,y:0,scale:1,duration:.42,ease:'power3.out'},.8);
+    tl.to('#daily',{opacity:0,duration:.28,ease:'power2.in'},6.9);
+    tl.fromTo('#kavach-stat',{opacity:0,y:14,scale:.96},{opacity:1,y:0,scale:1,duration:.42,ease:'power3.out'},45.3);
+    tl.to('#kavach-stat',{opacity:0,duration:.28,ease:'power2.in'},50.2);
+    window.__timelines['main']=tl;
+  </script>
+</body></html>

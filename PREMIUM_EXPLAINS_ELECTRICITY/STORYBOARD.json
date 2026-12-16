@@ -1,0 +1,2662 @@
+{
+  "schema_version": "1.0",
+  "episode_id": "PREMIUM_EXPLAINS_ELECTRICITY",
+  "title": "మీ ఇంటికి కరెంట్ ఎలా వస్తుంది? (How Electricity Reaches Your Home)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "caption_style": "tenglish",
+  "duration_sec": 90.0,
+  "total_frames": 2700,
+  "audio_source": "C:\\Users\\HP\\Desktop\\3D Videos\\PREMIUM_EXPLAINS_ELECTRICITY\\AUDIO\\narration.wav",
+  "brand_endcard_start_sec": 85.38,
+  "scenes": [
+    {
+      "scene_id": "01",
+      "title": "The Switch & Room Light",
+      "narration_text": "మీరు స్విచ్ ఆన్ చేయగానే… క్షణాల్లో మీ ఇంట్లో లైట్ వెలుగుతుంది. కానీ ఆ విద్యుత్ మీ ఇంటికి ఎలా చేరుతుంది?",
+      "voice_start": 0.0,
+      "voice_end": 6.6573,
+      "start_time": 0.0,
+      "end_time": 6.933333,
+      "start_frame": 0,
+      "end_frame": 208,
+      "duration_sec": 6.933333,
+      "duration_frames": 208,
+      "visual_description": "Close-up of modular wall switch toggling ON at 1.0s, fast smooth dolly-out revealing the pendant LED bulb glowing bright warm tungsten light across the room, widening to show the incoming conduit.",
+      "main_subject": "Modular wall switch and pendant LED light bulb inside Indian living room",
+      "subject_action": "Wall switch toggles ON and immediately illuminates the pendant bulb across the room",
+      "environment": "Warm Indian living room wall with modular brass-framed rocker switch, circuit conduit, and pendant bulb",
+      "three_group_key": "home",
+      "camera_movement": "Beat 01_a: macro on switch -> rapid dolly-out + tilt up to glowing bulb; Beat 01_b: slow wide hold on illuminated room and wall conduit",
+      "transition": {
+        "in": {
+          "mode": "obsidian",
+          "duration": 0.0,
+          "peak": 0.0
+        }
+      },
+      "on_screen_text": {
+        "hud_id": "ed-01",
+        "text": "TECHNOLOGY DOCUMENTARY · మీ ఇంటికి కరెంట్ ఎలా వస్తుంది?"
+      },
+      "subtitle_text": "Meeru switch on cheyagane… kshanallo mee intlo light velugutundi. Kani aa vidyut mee intiki ela cherutundi?",
+      "subtitle_cues": [
+        {
+          "start": 0.0,
+          "end": 0.887,
+          "text": "Meeru switch on",
+          "words": [
+            [
+              0.0,
+              0.291,
+              "Meeru"
+            ],
+            [
+              0.291,
+              0.771,
+              "switch"
+            ],
+            [
+              0.771,
+              0.897,
+              "on"
+            ]
+          ]
+        },
+        {
+          "start": 0.887,
+          "end": 2.229,
+          "text": "cheyagane… kshanallo mee",
+          "words": [
+            [
+              0.897,
+              1.587,
+              "cheyagane…"
+            ],
+            [
+              1.587,
+              2.106,
+              "kshanallo"
+            ],
+            [
+              2.106,
+              2.239,
+              "mee"
+            ]
+          ]
+        },
+        {
+          "start": 2.229,
+          "end": 3.759,
+          "text": "intlo light velugutundi.",
+          "words": [
+            [
+              2.239,
+              2.493,
+              "intlo"
+            ],
+            [
+              2.493,
+              2.811,
+              "light"
+            ],
+            [
+              2.811,
+              3.579,
+              "velugutundi."
+            ]
+          ]
+        },
+        {
+          "start": 4.049,
+          "end": 4.965,
+          "text": "Kani aa vidyut",
+          "words": [
+            [
+              4.079,
+              4.288,
+              "Kani"
+            ],
+            [
+              4.288,
+              4.387,
+              "aa"
+            ],
+            [
+              4.387,
+              4.975,
+              "vidyut"
+            ]
+          ]
+        },
+        {
+          "start": 4.965,
+          "end": 5.712,
+          "text": "mee intiki",
+          "words": [
+            [
+              4.975,
+              5.366,
+              "mee"
+            ],
+            [
+              5.366,
+              5.722,
+              "intiki"
+            ]
+          ]
+        },
+        {
+          "start": 5.712,
+          "end": 6.837,
+          "text": "ela cherutundi?",
+          "words": [
+            [
+              5.722,
+              5.926,
+              "ela"
+            ],
+            [
+              5.926,
+              6.657,
+              "cherutundi?"
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "grid-home-v2.js:createHomeSwitchRoomV2",
+      "continuity_notes": "Opening hook matching Scene 12 emotional payoff",
+      "factual_accuracy_notes": "Wall switch breaks/completes live phase circuit to ceiling pendant fixture",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "01_a",
+          "narration_text": "మీరు స్విచ్ ఆన్ చేయగానే… క్షణాల్లో మీ ఇంట్లో లైట్ వెలుగుతుంది.",
+          "tenglish_text": "Meeru switch on cheyagane… kshanallo mee intlo light velugutundi.",
+          "voice_start": 0.0,
+          "voice_end": 3.5787,
+          "start_frame": 0,
+          "end_frame": 115,
+          "start_time": 0.0,
+          "end_time": 3.833333,
+          "main_subject": "Wall switch toggling ON and pendant LED light bulb illuminating room",
+          "subject_action": "Rocker switch flips ON (0.75-1.15s) and camera pulls back by 1.8s so glowing pendant bulb is clearly visible as light turns on",
+          "visual_description": "Switch toggles ON then smooth fast dolly-out reveals glowing pendant LED light bulb illuminating wall and credenza",
+          "camera_preset": "dolly_out",
+          "camera_shot": {
+            "fov": 44,
+            "from": [
+              0.1,
+              1.38,
+              -0.45
+            ],
+            "to": [
+              0.28,
+              1.66,
+              0.92
+            ],
+            "lookFrom": [
+              0.0,
+              1.48,
+              -1.08
+            ],
+            "lookTo": [
+              0.0,
+              1.72,
+              -0.82
+            ]
+          },
+          "lighting_preset": "warm_shop",
+          "state_params": {
+            "switchOnStart": 0.72,
+            "switchOnEnd": 1.15,
+            "circuitGlow": 0.35
+          },
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "01_b",
+          "narration_text": "కానీ ఆ విద్యుత్ మీ ఇంటికి ఎలా చేరుతుంది?",
+          "tenglish_text": "Kani aa vidyut mee intiki ela cherutundi?",
+          "voice_start": 4.079,
+          "voice_end": 6.6573,
+          "start_frame": 115,
+          "end_frame": 208,
+          "start_time": 3.833333,
+          "end_time": 6.933333,
+          "main_subject": "Illuminated room and wall electrical conduit leading outward",
+          "subject_action": "Camera widens cleanly framing glowing bulb, switch, and upward wall conduit",
+          "visual_description": "Wide illuminated home shot showing wall switch, energized conduit, and glowing pendant bulb raising the question of origin",
+          "camera_preset": "dolly_out",
+          "camera_shot": {
+            "fov": 46,
+            "from": [
+              0.28,
+              1.66,
+              0.92
+            ],
+            "to": [
+              0.34,
+              1.72,
+              1.38
+            ],
+            "lookFrom": [
+              0.0,
+              1.72,
+              -0.82
+            ],
+            "lookTo": [
+              0.04,
+              1.68,
+              -0.84
+            ]
+          },
+          "lighting_preset": "warm_shop",
+          "state_params": {
+            "switchOnStart": 0.72,
+            "switchOnEnd": 1.15,
+            "circuitGlow": 0.65
+          },
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "02",
+      "title": "Power Generation Station",
+      "narration_text": "ఈ ప్రయాణం మొదలయ్యేది విద్యుత్ ఉత్పత్తి కేంద్రాల్లో.",
+      "voice_start": 7.2153,
+      "voice_end": 10.1401,
+      "start_time": 6.933333,
+      "end_time": 10.4,
+      "start_frame": 208,
+      "end_frame": 312,
+      "duration_sec": 3.466667,
+      "duration_frames": 104,
+      "visual_description": "Aerial establishing glide over Engine 3.0 Indian power station complex showing boiler steel truss, steam pipes to turbine hall, twin cooling towers with rising vapor, and outgoing switchyard gantry.",
+      "main_subject": "Large-scale Indian thermal power station with cooling towers, boiler truss, and switchyard",
+      "subject_action": "Aerial glide over cooling towers venting soft vapor beside boiler house and outgoing gantry",
+      "environment": "Sunlit Indian industrial power station complex with sky cyclorama, concrete apron, twin hyperbolic cooling towers, striped chimneys, and turbine hall",
+      "three_group_key": "plant_v3",
+      "camera_movement": "Aerial dolly-in gliding from elevated wide overview toward turbine hall and cooling towers",
+      "transition": {
+        "in": {
+          "mode": "shutter",
+          "duration": 0.28,
+          "peak": 0.72
+        }
+      },
+      "on_screen_text": {
+        "hud_id": "ed-02",
+        "text": "POWER GENERATION · విద్యుత్ ఉత్పత్తి కేంద్రాలు"
+      },
+      "subtitle_text": "Ee prayanam modalayyedi vidyut utpatti kendrallo.",
+      "subtitle_cues": [
+        {
+          "start": 7.185,
+          "end": 8.311,
+          "text": "Ee prayanam modalayyedi",
+          "words": [
+            [
+              7.215,
+              7.288,
+              "Ee"
+            ],
+            [
+              7.288,
+              7.756,
+              "prayanam"
+            ],
+            [
+              7.756,
+              8.321,
+              "modalayyedi"
+            ]
+          ]
+        },
+        {
+          "start": 8.311,
+          "end": 10.32,
+          "text": "vidyut utpatti kendrallo.",
+          "words": [
+            [
+              8.321,
+              8.871,
+              "vidyut"
+            ],
+            [
+              8.871,
+              9.542,
+              "utpatti"
+            ],
+            [
+              9.542,
+              10.14,
+              "kendrallo."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "power-grid-v3.js:createIndianPowerStationV3",
+      "continuity_notes": "Establishes macro exterior before cutting inside turbine hall in Scene 03",
+      "factual_accuracy_notes": "Boiler steam pipes feed turbine hall; hyperbolic towers condense cooling water",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "02_a",
+          "narration_text": "ఈ ప్రయాణం మొదలయ్యేది విద్యుత్ ఉత్పత్తి కేంద్రాల్లో.",
+          "tenglish_text": "Ee prayanam modalayyedi vidyut utpatti kendrallo.",
+          "voice_start": 7.2153,
+          "voice_end": 10.1401,
+          "start_frame": 208,
+          "end_frame": 312,
+          "start_time": 6.933333,
+          "end_time": 10.4,
+          "main_subject": "Indian power generation station complex with twin cooling towers, coal conveyor, boiler truss, turbine hall, and outgoing switchyard",
+          "subject_action": "Wide-to-medium aerial glide revealing coal conveyor, steam boiler, turbine hall, twin open-throat cooling towers venting vapor, and outgoing energized switchyard lines",
+          "visual_description": "Sunlit aerial shot of full power station complex showing coal yard & conveyor, boiler truss, turbine hall, twin hyperbolic cooling towers with steam puffs, and energized outgoing switchyard",
+          "camera_preset": "dolly_in",
+          "camera_shot": {
+            "fov": 42,
+            "from": [
+              13.0,
+              10.4,
+              20.6
+            ],
+            "to": [
+              8.8,
+              7.6,
+              15.6
+            ],
+            "lookFrom": [
+              -0.4,
+              3.3,
+              -2.0
+            ],
+            "lookTo": [
+              0.2,
+              3.1,
+              -2.2
+            ]
+          },
+          "lighting_preset": "golden_industrial_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "03",
+      "title": "Rotating Turbine & Coupled Synchronous Generator",
+      "narration_text": "బొగ్గు, నీరు, గాలి వంటి శక్తి వనరులతో టర్బైన్లు తిరుగుతాయి. జనరేటర్లు విద్యుత్‌ను ఉత్పత్తి చేస్తాయి.",
+      "voice_start": 10.6581,
+      "voice_end": 17.5698,
+      "start_time": 10.4,
+      "end_time": 17.833333,
+      "start_frame": 312,
+      "end_frame": 535,
+      "duration_sec": 7.433333,
+      "duration_frames": 223,
+      "visual_description": "Two-beat precision engineering cutaway: first close-up on rotating multi-stage brass/steel turbine blades with steam flow, then smooth pan along the coupled shaft onto the synchronous copper-winding generator producing electric current.",
+      "main_subject": "Multi-stage rotating turbine blades mechanically coupled via steel shaft to copper-stator synchronous generator",
+      "subject_action": "Beat 03_a close-up on spinning turbine blades driven by steam; Beat 03_b tracks along coupled shaft to generator copper coils producing AC output",
+      "environment": "Studio-softbox industrial turbine hall cutaway on concrete plinth with machined shaft, beveled turbine rotor discs, helical copper stator windings, and AC busbars",
+      "three_group_key": "gen_v3",
+      "camera_movement": "Beat 03_a: macro close-up orbiting rotating turbine stages; Beat 03_b: horizontal track along coupled shaft onto synchronous generator stator coils",
+      "transition": {
+        "in": {
+          "mode": "obsidian",
+          "duration": 0.26,
+          "peak": 0.68
+        }
+      },
+      "on_screen_text": {
+        "hud_id": "ed-03",
+        "text": "ELECTROMAGNETIC INDUCTION · టర్బైన్లు తిరిగి జనరేటర్లు విద్యుత్‌ను ఉత్పత్తి చేస్తాయి"
+      },
+      "subtitle_text": "Boggu, neeru, gali vanti shakti vanarulatho turbinelu tirugutayi. Generatorlu vidyutnu utpatti chestayi.",
+      "subtitle_cues": [
+        {
+          "start": 10.628,
+          "end": 11.678,
+          "text": "Boggu, neeru, gali",
+          "words": [
+            [
+              10.658,
+              11.071,
+              "Boggu,"
+            ],
+            [
+              11.071,
+              11.498,
+              "neeru,"
+            ],
+            [
+              11.498,
+              11.688,
+              "gali"
+            ]
+          ]
+        },
+        {
+          "start": 11.678,
+          "end": 13.354,
+          "text": "vanti shakti vanarulatho",
+          "words": [
+            [
+              11.688,
+              11.955,
+              "vanti"
+            ],
+            [
+              11.955,
+              12.49,
+              "shakti"
+            ],
+            [
+              12.49,
+              13.364,
+              "vanarulatho"
+            ]
+          ]
+        },
+        {
+          "start": 13.354,
+          "end": 15.065,
+          "text": "turbinelu tirugutayi.",
+          "words": [
+            [
+              13.364,
+              14.155,
+              "turbinelu"
+            ],
+            [
+              14.155,
+              14.885,
+              "tirugutayi."
+            ]
+          ]
+        },
+        {
+          "start": 15.355,
+          "end": 16.38,
+          "text": "Generatorlu vidyutnu",
+          "words": [
+            [
+              15.385,
+              15.915,
+              "Generatorlu"
+            ],
+            [
+              15.915,
+              16.39,
+              "vidyutnu"
+            ]
+          ]
+        },
+        {
+          "start": 16.38,
+          "end": 17.75,
+          "text": "utpatti chestayi.",
+          "words": [
+            [
+              16.39,
+              16.813,
+              "utpatti"
+            ],
+            [
+              16.813,
+              17.57,
+              "chestayi."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "power-grid-v3.js:createTurbineGeneratorV3",
+      "continuity_notes": "Directly aligns turbine rotation to Sentence 1 and generator induction to Sentence 2",
+      "factual_accuracy_notes": "Steam/water/wind turns multi-stage turbine rotor on shared shaft driving rotating field poles inside copper stator windings",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "03_a",
+          "narration_text": "బొగ్గు, నీరు, గాలి వంటి శక్తి వనరులతో టర్బైన్లు తిరుగుతాయి.",
+          "tenglish_text": "Boggu, neeru, gali vanti shakti vanarulatho turbinelu tirugutayi.",
+          "voice_start": 10.6581,
+          "voice_end": 14.8846,
+          "start_frame": 312,
+          "end_frame": 454,
+          "start_time": 10.4,
+          "end_time": 15.133333,
+          "main_subject": "Multi-stage rotating turbine rotor blades with steam inlet and coupled shaft",
+          "subject_action": "Turbine blades spin rapidly inside cutaway casing as steam rings enter from overhead pipe",
+          "visual_description": "Close-up of rotating multi-stage turbine blades driven by steam, with mechanical shaft coupling visibly extending toward generator",
+          "camera_preset": "dolly_in",
+          "camera_shot": {
+            "fov": 34,
+            "from": [
+              -1.55,
+              2.08,
+              3.35
+            ],
+            "to": [
+              -0.62,
+              1.92,
+              3.05
+            ],
+            "lookFrom": [
+              -0.96,
+              1.44,
+              0.0
+            ],
+            "lookTo": [
+              -0.45,
+              1.44,
+              0.0
+            ]
+          },
+          "lighting_preset": "studio_softbox_engineering",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "03_b",
+          "narration_text": "జనరేటర్లు విద్యుత్‌ను ఉత్పత్తి చేస్తాయి.",
+          "tenglish_text": "Generatorlu vidyutnu utpatti chestayi.",
+          "voice_start": 15.3854,
+          "voice_end": 17.5698,
+          "start_frame": 454,
+          "end_frame": 535,
+          "start_time": 15.133333,
+          "end_time": 17.833333,
+          "main_subject": "Coupled shaft and copper-stator synchronous generator producing AC output",
+          "subject_action": "Camera tracks along rotating shaft coupling onto copper stator windings, magnetic flux rings, and outgoing busbar pulses",
+          "visual_description": "Close-up of synchronous generator coupled to turbine shaft with helical copper coils, pulsing magnetic flux, and AC output busbars",
+          "camera_preset": "dolly_in",
+          "camera_shot": {
+            "fov": 35,
+            "from": [
+              0.1,
+              1.98,
+              3.65
+            ],
+            "to": [
+              1.22,
+              1.88,
+              3.68
+            ],
+            "lookFrom": [
+              0.25,
+              1.44,
+              0.0
+            ],
+            "lookTo": [
+              0.95,
+              1.48,
+              0.0
+            ]
+          },
+          "lighting_preset": "studio_softbox_engineering",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "04",
+      "title": "Step-Up Power Transformer",
+      "narration_text": "దూర ప్రాంతాలకు పంపే ముందు, ట్రాన్స్‌ఫార్మర్లు విద్యుత్ వోల్టేజ్‌ను చాలా ఎక్కువగా పెంచుతాయి.",
+      "voice_start": 18.0984,
+      "voice_end": 23.4542,
+      "start_time": 17.833333,
+      "end_time": 23.666667,
+      "start_frame": 535,
+      "end_frame": 710,
+      "duration_sec": 5.833334,
+      "duration_frames": 175,
+      "visual_description": "Close dolly-in revealing 3-phase laminated silicon-steel core, LV primary windings vs dense HV copper secondary windings, cooling fans, and tall porcelain bushings stepping voltage up for long-distance transmission.",
+      "main_subject": "Cutaway step-up transformer with laminated iron core, LV/HV copper windings, and tall porcelain bushings",
+      "subject_action": "Magnetic flux links low-voltage brass primary turns to high-turn copper secondary coils feeding 400 kV HV bushings",
+      "environment": "Industrial transformer substation bay with blast wall, radiator cooling fans, oil conservator drum, 3-limb core cutaway, and tall glazed porcelain bushings",
+      "three_group_key": "xfmr_v3",
+      "camera_movement": "Smooth dolly-in from wide transformer bay onto cutaway core windings and rising HV porcelain bushings",
+      "transition": {
+        "in": {
+          "mode": "flash",
+          "duration": 0.24,
+          "peak": 0.45,
+          "color": "#F5F3EE"
+        }
+      },
+      "on_screen_text": {
+        "hud_id": "ed-04",
+        "text": "STEP-UP TRANSFORMER · 11 kV → 400 kV వోల్టేజ్ పెంపు"
+      },
+      "subtitle_text": "Doora prantalaku pampe mundu, transformerlu vidyut voltage-nu chala ekkuvaga penchutayi.",
+      "subtitle_cues": [
+        {
+          "start": 18.068,
+          "end": 19.322,
+          "text": "Doora prantalaku pampe",
+          "words": [
+            [
+              18.098,
+              18.359,
+              "Doora"
+            ],
+            [
+              18.359,
+              18.991,
+              "prantalaku"
+            ],
+            [
+              18.991,
+              19.332,
+              "pampe"
+            ]
+          ]
+        },
+        {
+          "start": 19.322,
+          "end": 21.054,
+          "text": "mundu, transformerlu vidyut",
+          "words": [
+            [
+              19.332,
+              19.595,
+              "mundu,"
+            ],
+            [
+              19.595,
+              20.547,
+              "transformerlu"
+            ],
+            [
+              20.547,
+              21.064,
+              "vidyut"
+            ]
+          ]
+        },
+        {
+          "start": 21.054,
+          "end": 22.18,
+          "text": "voltage-nu chala",
+          "words": [
+            [
+              21.064,
+              21.673,
+              "voltage-nu"
+            ],
+            [
+              21.673,
+              22.19,
+              "chala"
+            ]
+          ]
+        },
+        {
+          "start": 22.18,
+          "end": 23.634,
+          "text": "ekkuvaga penchutayi.",
+          "words": [
+            [
+              22.19,
+              22.605,
+              "ekkuvaga"
+            ],
+            [
+              22.605,
+              23.454,
+              "penchutayi."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "power-grid-v3.js:createStepUpTransformerV3",
+      "continuity_notes": "Steps generator voltage up before 400 kV transmission corridor in Scene 05",
+      "factual_accuracy_notes": "Higher secondary turns ratio steps 11-25 kV generator output up to 400 kV for EHV transmission",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "04_a",
+          "narration_text": "దూర ప్రాంతాలకు పంపే ముందు, ట్రాన్స్‌ఫార్మర్లు విద్యుత్ వోల్టేజ్‌ను చాలా ఎక్కువగా పెంచుతాయి.",
+          "tenglish_text": "Doora prantalaku pampe mundu, transformerlu vidyut voltage-nu chala ekkuvaga penchutayi.",
+          "voice_start": 18.0984,
+          "voice_end": 23.4542,
+          "start_frame": 535,
+          "end_frame": 710,
+          "start_time": 17.833333,
+          "end_time": 23.666667,
+          "main_subject": "Step-up transformer laminated core, copper windings, cooling fins, and HV porcelain bushings",
+          "subject_action": "Cooling fans spin, flux rings pulse across core limbs, and energy pulses climb from LV busbars to 400 kV HV bushings",
+          "visual_description": "Detailed cutaway of step-up transformer coils, flux rings, radiator fins, and porcelain HV bushings raising voltage",
+          "camera_preset": "dolly_in",
+          "camera_shot": {
+            "fov": 36,
+            "from": [
+              1.75,
+              2.55,
+              6.25
+            ],
+            "to": [
+              -0.35,
+              1.98,
+              4.95
+            ],
+            "lookFrom": [
+              0.0,
+              1.48,
+              0.0
+            ],
+            "lookTo": [
+              0.0,
+              1.42,
+              0.05
+            ]
+          },
+          "lighting_preset": "golden_industrial_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "05",
+      "title": "400 kV High-Voltage Transmission Corridor",
+      "narration_text": "ఎందుకంటే అధిక వోల్టేజ్‌తో అదే విద్యుత్ శక్తిని తక్కువ కరెంట్‌తో పంపవచ్చు. దాంతో వైర్లలో శక్తి నష్టం తగ్గుతుంది.",
+      "voice_start": 23.9022,
+      "voice_end": 31.7436,
+      "start_time": 23.666667,
+      "end_time": 31.966667,
+      "start_frame": 710,
+      "end_frame": 959,
+      "duration_sec": 8.3,
+      "duration_frames": 249,
+      "visual_description": "Aerial tracking flight parallel to 400 kV steel lattice transmission towers and catenary conductors carrying high-voltage power with low resistive I²R heat loss.",
+      "main_subject": "Steel lattice 400 kV transmission towers with glass insulator strings and sagging conductors",
+      "subject_action": "Aerial tracking flight alongside high-voltage conductors carrying directional energy pulses with low current loss",
+      "environment": "Indian countryside transmission corridor with procedural rolling hills, trees, steel lattice pylons, glass suspension discs, and sagging catenary conductors",
+      "three_group_key": "trans_v3",
+      "camera_movement": "Beat 05_a: elevated aerial tracking shot past lattice pylons; Beat 05_b: close parallel glide along energized conductors",
+      "transition": {
+        "in": {
+          "mode": "obsidian",
+          "duration": 0.26,
+          "peak": 0.66
+        }
+      },
+      "on_screen_text": {
+        "hud_id": "ed-05",
+        "text": "EHV TRANSMISSION (400 kV) · తక్కువ కరెంట్ · తక్కువ శక్తి నష్టం (I²R)"
+      },
+      "subtitle_text": "Endukante adhika voltage-tho ade vidyut shaktini takkuva current-tho pampavachu. Dantho wirelalo shakti nashtam taggutundi.",
+      "subtitle_cues": [
+        {
+          "start": 23.872,
+          "end": 25.321,
+          "text": "Endukante adhika voltage-tho",
+          "words": [
+            [
+              23.902,
+              24.316,
+              "Endukante"
+            ],
+            [
+              24.316,
+              24.883,
+              "adhika"
+            ],
+            [
+              24.883,
+              25.331,
+              "voltage-tho"
+            ]
+          ]
+        },
+        {
+          "start": 25.321,
+          "end": 26.449,
+          "text": "ade vidyut shaktini",
+          "words": [
+            [
+              25.331,
+              25.507,
+              "ade"
+            ],
+            [
+              25.507,
+              26.098,
+              "vidyut"
+            ],
+            [
+              26.098,
+              26.459,
+              "shaktini"
+            ]
+          ]
+        },
+        {
+          "start": 26.449,
+          "end": 28.885,
+          "text": "takkuva current-tho pampavachu.",
+          "words": [
+            [
+              26.459,
+              27.04,
+              "takkuva"
+            ],
+            [
+              27.04,
+              27.901,
+              "current-tho"
+            ],
+            [
+              27.901,
+              28.705,
+              "pampavachu."
+            ]
+          ]
+        },
+        {
+          "start": 29.066,
+          "end": 30.369,
+          "text": "Dantho wirelalo shakti",
+          "words": [
+            [
+              29.096,
+              29.449,
+              "Dantho"
+            ],
+            [
+              29.449,
+              30.113,
+              "wirelalo"
+            ],
+            [
+              30.113,
+              30.379,
+              "shakti"
+            ]
+          ]
+        },
+        {
+          "start": 30.369,
+          "end": 31.924,
+          "text": "nashtam taggutundi.",
+          "words": [
+            [
+              30.379,
+              30.928,
+              "nashtam"
+            ],
+            [
+              30.928,
+              31.744,
+              "taggutundi."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "power-grid-v3.js:createTransmissionCorridorV3",
+      "continuity_notes": "Follows stepped-up 400 kV conductors out across countryside toward national grid",
+      "factual_accuracy_notes": "P = V x I; raising voltage lowers current I, cutting resistive wire heat loss I^2 R",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "05_a",
+          "narration_text": "ఎందుకంటే అధిక వోల్టేజ్‌తో అదే విద్యుత్ శక్తిని తక్కువ కరెంట్‌తో పంపవచ్చు.",
+          "tenglish_text": "Endukante adhika voltage-tho ade vidyut shaktini takkuva current-tho pampavachu.",
+          "voice_start": 23.9022,
+          "voice_end": 28.7053,
+          "start_frame": 710,
+          "end_frame": 867,
+          "start_time": 23.666667,
+          "end_time": 28.9,
+          "main_subject": "400 kV steel lattice transmission towers and high-voltage conductors",
+          "subject_action": "Aerial tracking shot flying alongside multi-arm steel lattice pylons and glowing power pulses",
+          "visual_description": "Wide aerial glide along 400 kV transmission corridor showing high-voltage towers and insulators",
+          "camera_preset": "tracking_shot",
+          "camera_shot": {
+            "fov": 36,
+            "from": [
+              6.4,
+              11.8,
+              11.0
+            ],
+            "to": [
+              4.8,
+              11.2,
+              -26.0
+            ],
+            "lookFrom": [
+              0.0,
+              10.6,
+              -16.0
+            ],
+            "lookTo": [
+              0.0,
+              10.2,
+              -52.0
+            ]
+          },
+          "lighting_preset": "golden_industrial_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "05_b",
+          "narration_text": "దాంతో వైర్లలో శక్తి నష్టం తగ్గుతుంది.",
+          "tenglish_text": "Dantho wirelalo shakti nashtam taggutundi.",
+          "voice_start": 29.0955,
+          "voice_end": 31.7436,
+          "start_frame": 867,
+          "end_frame": 959,
+          "start_time": 28.9,
+          "end_time": 31.966667,
+          "main_subject": "High-voltage conductors minimizing resistive I²R wire loss",
+          "subject_action": "Camera glides closer along catenary conductors showing smooth low-loss energy pulses",
+          "visual_description": "Close parallel shot of high-voltage conductors and glass insulator strings demonstrating low resistive loss in wires",
+          "camera_preset": "tracking_shot",
+          "camera_shot": {
+            "fov": 34,
+            "from": [
+              4.8,
+              11.2,
+              -26.0
+            ],
+            "to": [
+              3.6,
+              10.9,
+              -48.0
+            ],
+            "lookFrom": [
+              0.0,
+              10.2,
+              -52.0
+            ],
+            "lookTo": [
+              0.0,
+              10.0,
+              -76.0
+            ]
+          },
+          "lighting_preset": "golden_industrial_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "06",
+      "title": "Interconnected National Grid",
+      "narration_text": "భారీ విద్యుత్ లైన్లు, సబ్‌స్టేషన్లు కలిసి దేశవ్యాప్తంగా అనుసంధానమైన గ్రిడ్‌ను ఏర్పరుస్తాయి.",
+      "voice_start": 32.2119,
+      "voice_end": 38.3855,
+      "start_time": 31.966667,
+      "end_time": 38.633333,
+      "start_frame": 959,
+      "end_frame": 1159,
+      "duration_sec": 6.666666,
+      "duration_frames": 200,
+      "visual_description": "Full portrait-safe overhead glide over India's interconnected national grid map showing regional substations linked by synchronous transmission corridors.",
+      "main_subject": "Architectural 3D map of India's interconnected regional synchronous grid and substation hubs",
+      "subject_action": "Energy packets flow across northern, western, eastern, north-eastern, and southern transmission arcs",
+      "environment": "Dark midnight-navy control table with extruded India relief slab, champagne-gold border, regional grid hubs, and parabolic HVDC transmission arcs",
+      "three_group_key": "grid",
+      "camera_movement": "Controlled elevated dolly-in keeping entire India map cleanly inside portrait safe zone",
+      "transition": {
+        "in": {
+          "mode": "shutter",
+          "duration": 0.28,
+          "peak": 0.7
+        }
+      },
+      "on_screen_text": {
+        "hud_id": "ed-06",
+        "text": "NATIONAL GRID · దేశవ్యాప్త అనుసంధానమైన గ్రిడ్"
+      },
+      "subtitle_text": "Bhari vidyut linelu, sub-stationlu kalisi deshavyaptanga anusandhanamaina grid-nu erparustayi.",
+      "subtitle_cues": [
+        {
+          "start": 32.182,
+          "end": 33.315,
+          "text": "Bhari vidyut linelu,",
+          "words": [
+            [
+              32.212,
+              32.541,
+              "Bhari"
+            ],
+            [
+              32.541,
+              32.949,
+              "vidyut"
+            ],
+            [
+              32.949,
+              33.325,
+              "linelu,"
+            ]
+          ]
+        },
+        {
+          "start": 33.315,
+          "end": 36.027,
+          "text": "sub-stationlu kalisi deshavyaptanga",
+          "words": [
+            [
+              33.325,
+              34.315,
+              "sub-stationlu"
+            ],
+            [
+              34.315,
+              34.794,
+              "kalisi"
+            ],
+            [
+              34.794,
+              36.037,
+              "deshavyaptanga"
+            ]
+          ]
+        },
+        {
+          "start": 36.027,
+          "end": 38.566,
+          "text": "anusandhanamaina grid-nu erparustayi.",
+          "words": [
+            [
+              36.037,
+              37.048,
+              "anusandhanamaina"
+            ],
+            [
+              37.048,
+              37.507,
+              "grid-nu"
+            ],
+            [
+              37.507,
+              38.386,
+              "erparustayi."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "power-grid-v2.js:createNationalGridMapV2",
+      "continuity_notes": "Zooms from national synchronous network down to regional receiving substation in Scene 07",
+      "factual_accuracy_notes": "India operates one synchronous national grid connecting 5 regional grids",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "06_a",
+          "narration_text": "భారీ విద్యుత్ లైన్లు, సబ్‌స్టేషన్లు కలిసి దేశవ్యాప్తంగా అనుసంధానమైన గ్రిడ్‌ను ఏర్పరుస్తాయి.",
+          "tenglish_text": "Bhari vidyut linelu, sub-stationlu kalisi deshavyaptanga anusandhanamaina grid-nu erparustayi.",
+          "voice_start": 32.2119,
+          "voice_end": 38.3855,
+          "start_frame": 959,
+          "end_frame": 1159,
+          "start_time": 31.966667,
+          "end_time": 38.633333,
+          "main_subject": "India interconnected national grid map with regional hubs and transmission arcs",
+          "subject_action": "Directional energy packets pool power across interconnected substations nationwide",
+          "visual_description": "Overhead angled architectural map of India showing all regional grid substations linked by glowing transmission arcs",
+          "camera_preset": "dolly_in",
+          "camera_shot": {
+            "fov": 44,
+            "from": [
+              0.2,
+              6.25,
+              4.55
+            ],
+            "to": [
+              -0.06,
+              5.42,
+              3.92
+            ],
+            "lookFrom": [
+              0.0,
+              0.14,
+              0.08
+            ],
+            "lookTo": [
+              0.0,
+              0.16,
+              0.14
+            ]
+          },
+          "lighting_preset": "cool_datacenter",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "07",
+      "title": "Receiving Substation Step-Down",
+      "narration_text": "మీ ప్రాంతానికి దగ్గరగా ఉన్న సబ్‌స్టేషన్లలో వోల్టేజ్‌ను దశలవారీగా తగ్గిస్తారు.",
+      "voice_start": 38.8538,
+      "voice_end": 43.5922,
+      "start_time": 38.633333,
+      "end_time": 43.8,
+      "start_frame": 1159,
+      "end_frame": 1314,
+      "duration_sec": 5.166667,
+      "duration_frames": 155,
+      "visual_description": "Engine 3.0 outdoor receiving substation switchyard with lattice gantries, porcelain breaker posts, spinning cooling fans on cascaded step-down transformers, live power pulses, and grounded SCADA readout ticking 400/220 kV -> 132 kV -> 33/11 kV.",
+      "main_subject": "Outdoor receiving substation switchyard with lattice steel gantries, SF6 breaker columns, cascaded step-down transformers, and SCADA voltage stage readout",
+      "subject_action": "Sweeping tracking shot moving past 400 kV breakers and twin cooling-fan step-down transformers as live power pulses and SCADA meter step voltage down from 400/220 kV -> 132 kV -> 33/11 kV",
+      "environment": "Crushed-stone substation switchyard with lattice steel portal gantries, tubular aluminum busbars, porcelain SF6 breaker posts, cascaded radiator-finned step-down transformers, perimeter fence, and control house",
+      "three_group_key": "sub_v3",
+      "camera_movement": "Controlled elevated-to-eye-level tracking shot sweeping across Stage 1 & Stage 2 step-down transformers onto the SCADA voltage stage pylon",
+      "transition": {
+        "in": {
+          "mode": "obsidian",
+          "duration": 0.28,
+          "peak": 0.7
+        }
+      },
+      "on_screen_text": {
+        "hud_id": "ed-07",
+        "text": "RECEIVING SUBSTATION · వోల్టేజ్ దశలవారీ తగ్గింపు"
+      },
+      "subtitle_text": "Mee prantaniki daggaraga unna sub-stationlalo voltage-nu dashalavariga taggistaru.",
+      "subtitle_cues": [
+        {
+          "start": 38.824,
+          "end": 40.152,
+          "text": "Mee prantaniki daggaraga",
+          "words": [
+            [
+              38.854,
+              38.969,
+              "Mee"
+            ],
+            [
+              38.969,
+              39.519,
+              "prantaniki"
+            ],
+            [
+              39.519,
+              40.162,
+              "daggaraga"
+            ]
+          ]
+        },
+        {
+          "start": 40.152,
+          "end": 41.952,
+          "text": "unna sub-stationlalo voltage-nu",
+          "words": [
+            [
+              40.162,
+              40.325,
+              "unna"
+            ],
+            [
+              40.325,
+              41.221,
+              "sub-stationlalo"
+            ],
+            [
+              41.221,
+              41.962,
+              "voltage-nu"
+            ]
+          ]
+        },
+        {
+          "start": 41.952,
+          "end": 43.772,
+          "text": "dashalavariga taggistaru.",
+          "words": [
+            [
+              41.962,
+              42.772,
+              "dashalavariga"
+            ],
+            [
+              42.772,
+              43.592,
+              "taggistaru."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "distribution-grid-v3.js:createReceivingSubstationV3",
+      "continuity_notes": "Steps EHV transmission down in stages before 11 kV feeder lines exit in Scene 08",
+      "factual_accuracy_notes": "Substation transformers and SF6 breakers step EHV voltage down safely across intermediate stages",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "07_a",
+          "narration_text": "మీ ప్రాంతానికి దగ్గరగా ఉన్న సబ్‌స్టేషన్లలో వోల్టేజ్‌ను దశలవారీగా తగ్గిస్తారు.",
+          "tenglish_text": "Mee prantaniki daggaraga unna sub-stationlalo voltage-nu dashalavariga taggistaru.",
+          "voice_start": 38.8538,
+          "voice_end": 43.5922,
+          "start_frame": 1159,
+          "end_frame": 1314,
+          "start_time": 38.633333,
+          "end_time": 43.8,
+          "main_subject": "Receiving substation step-down transformers, SF6 breakers, lattice gantries, and progressive SCADA voltage readout",
+          "subject_action": "Camera sweeps across cascaded transformers with spinning cooling fans, animated power flow, and 400 kV -> 132 kV -> 33/11 kV stage indicator",
+          "visual_description": "Engine 3.0 substation switchyard showing lattice gantries, cascaded step-down transformers, energized busbars, and progressive step-down SCADA readout",
+          "camera_preset": "dolly_in",
+          "camera_shot": {
+            "fov": 44,
+            "from": [
+              1.85,
+              2.85,
+              6.45
+            ],
+            "to": [
+              -0.1,
+              2.25,
+              5.1
+            ],
+            "lookFrom": [
+              0.0,
+              1.55,
+              -0.4
+            ],
+            "lookTo": [
+              0.0,
+              1.48,
+              0.25
+            ]
+          },
+          "lighting_preset": "golden_industrial_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "08",
+      "title": "11 kV Distribution Feeder Line",
+      "narration_text": "అక్కడి నుంచి విద్యుత్ మీడియం వోల్టేజ్ పంపిణీ లైన్ల ద్వారా పట్టణాలు, గ్రామాలకు చేరుతుంది.",
+      "voice_start": 43.9989,
+      "voice_end": 49.5744,
+      "start_time": 43.8,
+      "end_time": 49.8,
+      "start_frame": 1314,
+      "end_frame": 1494,
+      "duration_sec": 6.0,
+      "duration_frames": 180,
+      "visual_description": "Engine 3.0 aerial tracking glide following energized 11 kV medium-voltage distribution poles and lines toward Indian town houses and street trees.",
+      "main_subject": "Medium-voltage 11 kV concrete distribution poles, crossarm braces, streetlights, and town homes",
+      "subject_action": "Elevated tracking shot following energized 11 kV distribution lines down a yellow-striped road into an Indian town",
+      "environment": "Sunlit Indian road lined with 11 kV concrete poles, galvanized crossarms, porcelain pin insulators, street trees, and residential town buildings",
+      "three_group_key": "feeder_v3",
+      "camera_movement": "Tracking shot gliding forward alongside 11 kV feeder poles toward town",
+      "transition": {
+        "in": {
+          "mode": "obsidian",
+          "duration": 0.26,
+          "peak": 0.65
+        }
+      },
+      "on_screen_text": {
+        "hud_id": "ed-08",
+        "text": "DISTRIBUTION FEEDER (11 kV) · పట్టణాలు, గ్రామాలకు సరఫరా"
+      },
+      "subtitle_text": "Akkadi nunchi vidyut medium voltage pampini linela dwara pattanalu, gramalaku cherutundi.",
+      "subtitle_cues": [
+        {
+          "start": 43.969,
+          "end": 45.458,
+          "text": "Akkadi nunchi vidyut",
+          "words": [
+            [
+              43.999,
+              44.384,
+              "Akkadi"
+            ],
+            [
+              44.384,
+              45.013,
+              "nunchi"
+            ],
+            [
+              45.013,
+              45.468,
+              "vidyut"
+            ]
+          ]
+        },
+        {
+          "start": 45.458,
+          "end": 46.548,
+          "text": "medium voltage pampini",
+          "words": [
+            [
+              45.468,
+              45.753,
+              "medium"
+            ],
+            [
+              45.753,
+              46.041,
+              "voltage"
+            ],
+            [
+              46.041,
+              46.558,
+              "pampini"
+            ]
+          ]
+        },
+        {
+          "start": 46.548,
+          "end": 48.153,
+          "text": "linela dwara pattanalu,",
+          "words": [
+            [
+              46.558,
+              46.903,
+              "linela"
+            ],
+            [
+              46.903,
+              47.232,
+              "dwara"
+            ],
+            [
+              47.232,
+              48.163,
+              "pattanalu,"
+            ]
+          ]
+        },
+        {
+          "start": 48.153,
+          "end": 49.754,
+          "text": "gramalaku cherutundi.",
+          "words": [
+            [
+              48.163,
+              48.79,
+              "gramalaku"
+            ],
+            [
+              48.79,
+              49.574,
+              "cherutundi."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "distribution-grid-v3.js:createDistributionFeederV3",
+      "continuity_notes": "Leads directly to neighborhood street transformer in Scene 09",
+      "factual_accuracy_notes": "Primary distribution feeders typically carry 11 kV three-phase lines to neighborhoods",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "08_a",
+          "narration_text": "అక్కడి నుంచి విద్యుత్ మీడియం వోల్టేజ్ పంపిణీ లైన్ల ద్వారా పట్టణాలు, గ్రామాలకు చేరుతుంది.",
+          "tenglish_text": "Akkadi nunchi vidyut medium voltage pampini linela dwara pattanalu, gramalaku cherutundi.",
+          "voice_start": 43.9989,
+          "voice_end": 49.5744,
+          "start_frame": 1314,
+          "end_frame": 1494,
+          "start_time": 43.8,
+          "end_time": 49.8,
+          "main_subject": "11 kV distribution feeder poles, crossarms, and overhead lines entering town",
+          "subject_action": "Energized power pulses travel along triple 11 kV lines past street trees and Indian town houses",
+          "visual_description": "Elevated tracking view following 11 kV concrete feeder poles and lines along town road",
+          "camera_preset": "tracking_shot",
+          "camera_shot": {
+            "fov": 42,
+            "from": [
+              -0.25,
+              4.85,
+              5.8
+            ],
+            "to": [
+              -0.85,
+              4.45,
+              -14.5
+            ],
+            "lookFrom": [
+              -1.0,
+              3.9,
+              -12.0
+            ],
+            "lookTo": [
+              -0.7,
+              3.6,
+              -34.0
+            ]
+          },
+          "lighting_preset": "golden_industrial_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "09",
+      "title": "Street Pole Distribution Transformer",
+      "narration_text": "మీ వీధిలో కనిపించే డిస్ట్రిబ్యూషన్ ట్రాన్స్‌ఫార్మర్ వోల్టేజ్‌ను ఇంటి వినియోగానికి అనువుగా తగ్గిస్తుంది.",
+      "voice_start": 50.0045,
+      "voice_end": 55.585,
+      "start_time": 49.8,
+      "end_time": 55.8,
+      "start_frame": 1494,
+      "end_frame": 1674,
+      "duration_sec": 6.0,
+      "duration_frames": 180,
+      "visual_description": "Engine 3.0 street-corner twin-pole distribution transformer with radiator fins, conservator drum, breather, DO fuses, LT feeder box, outgoing 230 V drop cable to house, and live animated 11,000 V -> 230 V readout.",
+      "main_subject": "Twin-pole H-frame street distribution transformer on Indian neighborhood corner stepping 11 kV down to 230 V home cable",
+      "subject_action": "Camera sweeps from street context into H-frame transformer as 11 kV overhead lines feed DO fuses & transformer and 230 V power flows out to nearby house",
+      "environment": "Indian street corner with asphalt road, yellow-striped curb, compound wall, sunlit neighborhood house, street tree, and twin-pole H-frame oil transformer with DO fuses and LT feeder box",
+      "three_group_key": "poleXfmr_v3",
+      "camera_movement": "Context-to-hero dolly-in from angled street corner view framing incoming 11 kV wires and house to centered close-up on transformer and 11,000 V -> 230 V step-down gauge",
+      "transition": {
+        "in": {
+          "mode": "obsidian",
+          "duration": 0.26,
+          "peak": 0.65
+        }
+      },
+      "on_screen_text": {
+        "hud_id": "ed-09",
+        "text": "LOCAL DISTRIBUTION TRANSFORMER · 11 kV → ~230 V"
+      },
+      "subtitle_text": "Mee veedhilo kanipinche distribution transformer voltage-nu inti viniyoganiki anuvuga taggistundi.",
+      "subtitle_cues": [
+        {
+          "start": 49.975,
+          "end": 51.05,
+          "text": "Mee veedhilo kanipinche",
+          "words": [
+            [
+              50.005,
+              50.119,
+              "Mee"
+            ],
+            [
+              50.119,
+              50.482,
+              "veedhilo"
+            ],
+            [
+              50.482,
+              51.06,
+              "kanipinche"
+            ]
+          ]
+        },
+        {
+          "start": 51.05,
+          "end": 53.136,
+          "text": "distribution transformer voltage-nu",
+          "words": [
+            [
+              51.06,
+              51.85,
+              "distribution"
+            ],
+            [
+              51.85,
+              52.607,
+              "transformer"
+            ],
+            [
+              52.607,
+              53.146,
+              "voltage-nu"
+            ]
+          ]
+        },
+        {
+          "start": 53.136,
+          "end": 54.216,
+          "text": "inti viniyoganiki",
+          "words": [
+            [
+              53.146,
+              53.629,
+              "inti"
+            ],
+            [
+              53.629,
+              54.226,
+              "viniyoganiki"
+            ]
+          ]
+        },
+        {
+          "start": 54.216,
+          "end": 55.765,
+          "text": "anuvuga taggistundi.",
+          "words": [
+            [
+              54.226,
+              54.755,
+              "anuvuga"
+            ],
+            [
+              54.755,
+              55.585,
+              "taggistundi."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "distribution-grid-v3.js:createLocalTransformerV3",
+      "continuity_notes": "Steps 11 kV street line down to domestic 230 V supply shown in Scene 10",
+      "factual_accuracy_notes": "Pole-mounted distribution transformers step 11 kV down via DO fuses to 415 V 3-phase / 230 V single-phase LT feeder",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "09_a",
+          "narration_text": "మీ వీధిలో కనిపించే డిస్ట్రిబ్యూషన్ ట్రాన్స్‌ఫార్మర్ వోల్టేజ్‌ను ఇంటి వినియోగానికి అనువుగా తగ్గిస్తుంది.",
+          "tenglish_text": "Mee veedhilo kanipinche distribution transformer voltage-nu inti viniyoganiki anuvuga taggistundi.",
+          "voice_start": 50.0045,
+          "voice_end": 55.585,
+          "start_frame": 1494,
+          "end_frame": 1674,
+          "start_time": 49.8,
+          "end_time": 55.8,
+          "main_subject": "Street pole-mounted distribution transformer stepping 11 kV down to 230 V home supply",
+          "subject_action": "Camera glides from angled Indian street corner onto H-pole oil transformer as 11 kV pulses step down to 230 V flowing into the nearby house",
+          "visual_description": "Authentic Indian street H-pole distribution transformer with radiator fins, DO fuses, LT box, 230V house service drop, and animated 11,000 V -> 230 V readout",
+          "camera_preset": "dolly_in",
+          "camera_shot": {
+            "fov": 42,
+            "from": [
+              2.85,
+              3.15,
+              6.85
+            ],
+            "to": [
+              -0.08,
+              2.82,
+              5.15
+            ],
+            "lookFrom": [
+              0.65,
+              2.55,
+              -1.1
+            ],
+            "lookTo": [
+              0.05,
+              2.58,
+              -0.55
+            ]
+          },
+          "lighting_preset": "golden_industrial_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "10",
+      "title": "Household 230V Single-Phase Supply",
+      "narration_text": "సాధారణ గృహ సింగిల్-ఫేజ్ సరఫరాలో వోల్టేజ్ సుమారు 230 వోల్ట్లు ఉంటుంది.",
+      "voice_start": 56.0046,
+      "voice_end": 61.3005,
+      "start_time": 55.8,
+      "end_time": 61.5,
+      "start_frame": 1674,
+      "end_frame": 1845,
+      "duration_sec": 5.7,
+      "duration_frames": 171,
+      "visual_description": "Crisp dolly-in on residential single-phase 230 V, 50 Hz technical panel showing live Phase, Neutral, and Earth lines.",
+      "main_subject": "Single-phase 230V 50Hz domestic supply schematic showing Phase, Neutral, and Earth",
+      "subject_action": "Animated energy dots travel along Phase (L) and Neutral (N) conductors beside APPROX. 230 VOLTS display",
+      "environment": "Clean residential wall engineering monitor framed in brushed titanium showing Phase/Live, Neutral, and Protective Earth conductors",
+      "three_group_key": "v230",
+      "camera_movement": "Gentle parallel dolly-in framing the 230 V single-phase conductor display",
+      "transition": {
+        "in": {
+          "mode": "shutter",
+          "duration": 0.28,
+          "peak": 0.7
+        }
+      },
+      "on_screen_text": {
+        "hud_id": "ed-10",
+        "text": "HOUSEHOLD SUPPLY · సింగిల్-ఫేజ్ ≈ 230 వోల్ట్లు"
+      },
+      "subtitle_text": "Sadharana gruha single-phase sarafaralo voltage sumaru 230 voltlu untundi.",
+      "subtitle_cues": [
+        {
+          "start": 55.975,
+          "end": 57.792,
+          "text": "Sadharana gruha single-phase",
+          "words": [
+            [
+              56.005,
+              56.581,
+              "Sadharana"
+            ],
+            [
+              56.581,
+              56.925,
+              "gruha"
+            ],
+            [
+              56.925,
+              57.802,
+              "single-phase"
+            ]
+          ]
+        },
+        {
+          "start": 57.792,
+          "end": 59.83,
+          "text": "sarafaralo voltage sumaru",
+          "words": [
+            [
+              57.802,
+              58.788,
+              "sarafaralo"
+            ],
+            [
+              58.788,
+              59.44,
+              "voltage"
+            ],
+            [
+              59.44,
+              59.84,
+              "sumaru"
+            ]
+          ]
+        },
+        {
+          "start": 59.83,
+          "end": 61.48,
+          "text": "230 voltlu untundi.",
+          "words": [
+            [
+              59.84,
+              60.195,
+              "230"
+            ],
+            [
+              60.195,
+              60.695,
+              "voltlu"
+            ],
+            [
+              60.695,
+              61.3,
+              "untundi."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "grid-home-v2.js:createHouseholdVoltageV2",
+      "continuity_notes": "Explains voltage level right before entering service cable & home meter in Scene 11",
+      "factual_accuracy_notes": "Standard Indian residential single-phase supply is nominally 230 V AC at 50 Hz",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "10_a",
+          "narration_text": "సాధారణ గృహ సింగిల్-ఫేజ్ సరఫరాలో వోల్టేజ్ సుమారు 230 వోల్ట్లు ఉంటుంది.",
+          "tenglish_text": "Sadharana gruha single-phase sarafaralo voltage sumaru 230 voltlu untundi.",
+          "voice_start": 56.0046,
+          "voice_end": 61.3005,
+          "start_frame": 1674,
+          "end_frame": 1845,
+          "start_time": 55.8,
+          "end_time": 61.5,
+          "main_subject": "230V 50Hz single-phase household supply board with Phase, Neutral, and Earth",
+          "subject_action": "Active pulses flow across Phase and Neutral conductors under APPROX. 230 VOLTS heading",
+          "visual_description": "Wall-mounted 230 V 50 Hz single-phase cutaway display with Phase, Neutral, and Protective Earth",
+          "camera_preset": "dolly_in",
+          "camera_shot": {
+            "fov": 44,
+            "from": [
+              -0.3,
+              1.54,
+              3.45
+            ],
+            "to": [
+              0.06,
+              1.48,
+              2.95
+            ],
+            "lookFrom": [
+              0.0,
+              1.46,
+              -0.32
+            ],
+            "lookTo": [
+              0.0,
+              1.46,
+              -0.32
+            ]
+          },
+          "lighting_preset": "studio_product",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "11",
+      "title": "Service Line, Digital Meter & Home Wiring",
+      "narration_text": "తర్వాత సర్వీస్ లైన్, మీటర్, ఇంటి ఎలక్ట్రికల్ వైరింగ్ ద్వారా విద్యుత్ మీ ఇంటికి చేరుతుంది.",
+      "voice_start": 61.7245,
+      "voice_end": 67.3347,
+      "start_time": 61.5,
+      "end_time": 67.533333,
+      "start_frame": 1845,
+      "end_frame": 2026,
+      "duration_sec": 6.033333,
+      "duration_frames": 181,
+      "visual_description": "Engine 3.0 connected residential service drop entering weatherhead conduit straight into smart kWh meter, bridging into multi-breaker MCB box and cutaway color-coded home wiring conduits with 3-stage flow banner.",
+      "main_subject": "Connected overhead service drop, weatherhead conduit, smart digital kWh meter, sequential MCB panel, and color-coded cutaway home wiring",
+      "subject_action": "Power pulses travel down the service drop through the weatherhead conduit into the smart kWh meter, snap 5 MCB breakers ON sequentially, and race up color-coded home wiring conduits",
+      "environment": "Textured residential utility alcove with concrete dado, protective awning, galvanized weatherhead & conduit, smart glass-front kWh meter, open MCB board, and recessed cutaway wiring cavity",
+      "three_group_key": "meter_v3",
+      "camera_movement": "Left-to-right tracking shot from incoming overhead service drop & smart kWh meter across sequential MCB breakers to cutaway home wiring conduits",
+      "transition": {
+        "in": {
+          "mode": "obsidian",
+          "duration": 0.26,
+          "peak": 0.65
+        }
+      },
+      "on_screen_text": {
+        "hud_id": "ed-11",
+        "text": "SERVICE & METERING · సర్వీస్ లైన్ · మీటర్ · వైరింగ్"
+      },
+      "subtitle_text": "Tharvatha service line, meter, inti electrical wiring dwara vidyut mee intiki cherutundi.",
+      "subtitle_cues": [
+        {
+          "start": 61.694,
+          "end": 63.189,
+          "text": "Tharvatha service line,",
+          "words": [
+            [
+              61.724,
+              62.193,
+              "Tharvatha"
+            ],
+            [
+              62.193,
+              62.903,
+              "service"
+            ],
+            [
+              62.903,
+              63.199,
+              "line,"
+            ]
+          ]
+        },
+        {
+          "start": 63.189,
+          "end": 64.672,
+          "text": "meter, inti electrical",
+          "words": [
+            [
+              63.199,
+              63.631,
+              "meter,"
+            ],
+            [
+              63.631,
+              63.88,
+              "inti"
+            ],
+            [
+              63.88,
+              64.682,
+              "electrical"
+            ]
+          ]
+        },
+        {
+          "start": 64.672,
+          "end": 65.707,
+          "text": "wiring dwara vidyut",
+          "words": [
+            [
+              64.682,
+              65.107,
+              "wiring"
+            ],
+            [
+              65.107,
+              65.359,
+              "dwara"
+            ],
+            [
+              65.359,
+              65.717,
+              "vidyut"
+            ]
+          ]
+        },
+        {
+          "start": 65.707,
+          "end": 67.515,
+          "text": "mee intiki cherutundi.",
+          "words": [
+            [
+              65.717,
+              66.133,
+              "mee"
+            ],
+            [
+              66.133,
+              66.542,
+              "intiki"
+            ],
+            [
+              66.542,
+              67.335,
+              "cherutundi."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "home-safety-v3.js:createMeterPanelV3",
+      "continuity_notes": "Connects outdoor utility service directly into indoor wall switch in Scene 12",
+      "factual_accuracy_notes": "Service drop passes via weatherhead conduit -> kWh meter -> main isolator & MCBs -> Phase/Neutral/Earth room circuits",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "11_a",
+          "narration_text": "తర్వాత సర్వీస్ లైన్, మీటర్, ఇంటి ఎలక్ట్రికల్ వైరింగ్ ద్వారా విద్యుత్ మీ ఇంటికి చేరుతుంది.",
+          "tenglish_text": "Tharvatha service line, meter, inti electrical wiring dwara vidyut mee intiki cherutundi.",
+          "voice_start": 61.7245,
+          "voice_end": 67.3347,
+          "start_frame": 1845,
+          "end_frame": 2026,
+          "start_time": 61.5,
+          "end_time": 67.533333,
+          "main_subject": "Connected service drop cable, smart kWh meter, sequential MCB breakers, and cutaway home wiring",
+          "subject_action": "Camera tracks from service drop & ticking kWh meter across sequential MCB toggles into color-coded Phase/Neutral/Earth home wiring",
+          "visual_description": "Connected residential utility alcove with service drop -> weatherhead conduit -> smart kWh meter -> MCB panel -> cutaway home wiring conduits",
+          "camera_preset": "dolly_in",
+          "camera_shot": {
+            "fov": 46,
+            "from": [
+              -0.65,
+              1.98,
+              3.32
+            ],
+            "to": [
+              0.58,
+              1.88,
+              3.12
+            ],
+            "lookFrom": [
+              -0.38,
+              1.76,
+              -0.28
+            ],
+            "lookTo": [
+              0.42,
+              1.78,
+              -0.32
+            ]
+          },
+          "lighting_preset": "warm_shop",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "12",
+      "title": "Circuit Completed & Bulb Illuminates",
+      "narration_text": "మీరు స్విచ్ ఆన్ చేసినప్పుడు సర్క్యూట్ పూర్తవుతుంది. కరెంట్ ప్రవహించి బల్బు వెలుగుతుంది.",
+      "voice_start": 67.7506,
+      "voice_end": 72.9899,
+      "start_time": 67.533333,
+      "end_time": 73.2,
+      "start_frame": 2026,
+      "end_frame": 2196,
+      "duration_sec": 5.666667,
+      "duration_frames": 170,
+      "visual_description": "Two-beat payoff: switch toggles ON lighting the golden circuit loop along the conduit, then camera dollies back as current lights up the pendant LED bulb warmly across the room.",
+      "main_subject": "Wall switch, glowing golden circuit conduit, and pendant LED bulb illuminating home",
+      "subject_action": "Beat 12_a switch flips ON completing glowing golden conduit circuit; Beat 12_b current reaches bulb and warmly illuminates the living room",
+      "environment": "Indian living room with modular switch plate, visible conduit path up wall to ceiling pendant LED bulb, and walnut credenza",
+      "three_group_key": "home",
+      "camera_movement": "Beat 12_a: frame switch & glowing circuit conduit; Beat 12_b: dolly-out revealing glowing bulb and illuminated room",
+      "transition": {
+        "in": {
+          "mode": "obsidian",
+          "duration": 0.26,
+          "peak": 0.65
+        }
+      },
+      "on_screen_text": {
+        "hud_id": "ed-12",
+        "text": "CIRCUIT COMPLETE · స్విచ్ ఆన్ → సర్క్యూట్ పూర్తి → వెలుగు"
+      },
+      "subtitle_text": "Meeru switch on chesinappudu circuit poorthavutundi. Current pravahinchi bulb velugutundi.",
+      "subtitle_cues": [
+        {
+          "start": 67.721,
+          "end": 68.364,
+          "text": "Meeru switch on",
+          "words": [
+            [
+              67.751,
+              67.909,
+              "Meeru"
+            ],
+            [
+              67.909,
+              68.317,
+              "switch"
+            ],
+            [
+              68.317,
+              68.377,
+              "on"
+            ]
+          ]
+        },
+        {
+          "start": 68.364,
+          "end": 70.571,
+          "text": "chesinappudu circuit poorthavutundi.",
+          "words": [
+            [
+              68.371,
+              68.946,
+              "chesinappudu"
+            ],
+            [
+              68.946,
+              69.551,
+              "circuit"
+            ],
+            [
+              69.551,
+              70.391,
+              "poorthavutundi."
+            ]
+          ]
+        },
+        {
+          "start": 70.786,
+          "end": 72.147,
+          "text": "Current pravahinchi",
+          "words": [
+            [
+              70.816,
+              71.25,
+              "Current"
+            ],
+            [
+              71.25,
+              72.157,
+              "pravahinchi"
+            ]
+          ]
+        },
+        {
+          "start": 72.147,
+          "end": 73.17,
+          "text": "bulb velugutundi.",
+          "words": [
+            [
+              72.157,
+              72.321,
+              "bulb"
+            ],
+            [
+              72.321,
+              72.99,
+              "velugutundi."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "grid-home-v2.js:createHomeSwitchRoomV2",
+      "continuity_notes": "Closes the narrative loop started in Scene 01",
+      "factual_accuracy_notes": "Closing the switch completes the closed loop allowing current through the LED lamp",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "12_a",
+          "narration_text": "మీరు స్విచ్ ఆన్ చేసినప్పుడు సర్క్యూట్ పూర్తవుతుంది.",
+          "tenglish_text": "Meeru switch on chesinappudu circuit poorthavutundi.",
+          "voice_start": 67.7506,
+          "voice_end": 70.3914,
+          "start_frame": 2026,
+          "end_frame": 2118,
+          "start_time": 67.533333,
+          "end_time": 70.6,
+          "main_subject": "Wall switch completing electrical circuit conduit",
+          "subject_action": "Rocker switch toggles ON (68.3-68.8s) energizing the golden circuit conduit upward toward bulb",
+          "visual_description": "Close-medium view of wall switch flipping ON and illuminating the closed electrical conduit path",
+          "camera_preset": "dolly_out",
+          "camera_shot": {
+            "fov": 45,
+            "from": [
+              0.14,
+              1.48,
+              -0.02
+            ],
+            "to": [
+              0.22,
+              1.58,
+              0.72
+            ],
+            "lookFrom": [
+              0.0,
+              1.54,
+              -0.98
+            ],
+            "lookTo": [
+              0.0,
+              1.66,
+              -0.84
+            ]
+          },
+          "lighting_preset": "warm_shop",
+          "state_params": {
+            "switchOnStart": 68.3,
+            "switchOnEnd": 68.85,
+            "glowStart": 68.7,
+            "glowEnd": 70.35
+          },
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "12_b",
+          "narration_text": "కరెంట్ ప్రవహించి బల్బు వెలుగుతుంది.",
+          "tenglish_text": "Current pravahinchi bulb velugutundi.",
+          "voice_start": 70.8157,
+          "voice_end": 72.9899,
+          "start_frame": 2118,
+          "end_frame": 2196,
+          "start_time": 70.6,
+          "end_time": 73.2,
+          "main_subject": "Current flowing to pendant LED bulb illuminating the room",
+          "subject_action": "Pendant bulb reaches full warm glow lighting the entire Indian living room",
+          "visual_description": "Wide warm view of glowing pendant LED bulb and illuminated living room",
+          "camera_preset": "dolly_out",
+          "camera_shot": {
+            "fov": 46,
+            "from": [
+              0.22,
+              1.58,
+              0.72
+            ],
+            "to": [
+              0.34,
+              1.68,
+              1.42
+            ],
+            "lookFrom": [
+              0.0,
+              1.66,
+              -0.84
+            ],
+            "lookTo": [
+              0.0,
+              1.7,
+              -0.8
+            ]
+          },
+          "lighting_preset": "warm_shop",
+          "state_params": {
+            "switchOnStart": 68.3,
+            "switchOnEnd": 68.85,
+            "glowStart": 68.7,
+            "glowEnd": 70.35
+          },
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "13",
+      "title": "Electrical Safety Precaution",
+      "narration_text": "అయితే గుర్తుంచుకోండి… విద్యుత్ లైన్లు, ట్రాన్స్‌ఫార్మర్లను ఎప్పుడూ తాకకండి. విద్యుత్ పనులను నిపుణులకే వదిలేయండి.",
+      "voice_start": 73.3861,
+      "voice_end": 80.2047,
+      "start_time": 73.2,
+      "end_time": 80.433333,
+      "start_frame": 2196,
+      "end_frame": 2413,
+      "duration_sec": 7.233333,
+      "duration_frames": 217,
+      "visual_description": "Two-beat Engine 3.0 safety bay: live energized overhead conductors above fenced HV transformer with pulsing warning beacon and DANGER plate, panning onto certified lineman hard hat, insulated gloves, and authorized-experts-only advisory.",
+      "main_subject": "Live overhead HV lines, fenced transformer bay with DANGER DO NOT TOUCH barrier, pulsing warning beacon, and lineman PPE stand",
+      "subject_action": "Beat 13_a frames live HV lines & fenced transformer with pulsing beacon & DANGER sign; Beat 13_b pans onto certified lineman helmet, insulated gloves & experts-only panel",
+      "environment": "Gravel substation perimeter with yellow-black painted hazard zone, fenced HV transformer with overhead live lines, amber strobe beacon, and lineman PPE safety stand",
+      "three_group_key": "safety_v3",
+      "camera_movement": "Beat 13_a: high-to-eye-level push across live HV lines & DANGER barricade; Beat 13_b: smooth pan onto insulated lineman PPE stand and safety rules",
+      "transition": {
+        "in": {
+          "mode": "obsidian",
+          "duration": 0.3,
+          "peak": 0.72
+        }
+      },
+      "on_screen_text": {
+        "hud_id": "ed-13",
+        "text": "ELECTRICAL SAFETY · విద్యుత్ భద్రతా నియమాలు"
+      },
+      "subtitle_text": "Ayithe gurtunchukondi… vidyut linelu, transformerlanu eppudu takakandi. Vidyut panulanu nipunulake vadileyandi.",
+      "subtitle_cues": [
+        {
+          "start": 73.356,
+          "end": 75.294,
+          "text": "Ayithe gurtunchukondi… vidyut",
+          "words": [
+            [
+              73.386,
+              73.734,
+              "Ayithe"
+            ],
+            [
+              73.734,
+              74.984,
+              "gurtunchukondi…"
+            ],
+            [
+              74.984,
+              75.304,
+              "vidyut"
+            ]
+          ]
+        },
+        {
+          "start": 75.294,
+          "end": 76.513,
+          "text": "linelu, transformerlanu",
+          "words": [
+            [
+              75.304,
+              75.56,
+              "linelu,"
+            ],
+            [
+              75.56,
+              76.523,
+              "transformerlanu"
+            ]
+          ]
+        },
+        {
+          "start": 76.513,
+          "end": 77.908,
+          "text": "eppudu takakandi.",
+          "words": [
+            [
+              76.523,
+              77.082,
+              "eppudu"
+            ],
+            [
+              77.082,
+              77.728,
+              "takakandi."
+            ]
+          ]
+        },
+        {
+          "start": 78.105,
+          "end": 78.959,
+          "text": "Vidyut panulanu",
+          "words": [
+            [
+              78.135,
+              78.598,
+              "Vidyut"
+            ],
+            [
+              78.598,
+              78.969,
+              "panulanu"
+            ]
+          ]
+        },
+        {
+          "start": 78.959,
+          "end": 80.385,
+          "text": "nipunulake vadileyandi.",
+          "words": [
+            [
+              78.969,
+              79.508,
+              "nipunulake"
+            ],
+            [
+              79.508,
+              80.205,
+              "vadileyandi."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "home-safety-v3.js:createElectricalSafetyV3",
+      "continuity_notes": "Public safety advisory before brand outro",
+      "factual_accuracy_notes": "Maintain safe clearance behind barriers from live HV lines/transformers; leave work to PPE-equipped experts",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "13_a",
+          "narration_text": "అయితే గుర్తుంచుకోండి… విద్యుత్ లైన్లు, ట్రాన్స్‌ఫార్మర్లను ఎప్పుడూ తాకకండి.",
+          "tenglish_text": "Ayithe gurtunchukondi… vidyut linelu, transformerlanu eppudu takakandi.",
+          "voice_start": 73.3861,
+          "voice_end": 77.7275,
+          "start_frame": 2196,
+          "end_frame": 2338,
+          "start_time": 73.2,
+          "end_time": 77.933333,
+          "main_subject": "Live overhead power lines, fenced HV transformer, pulsing beacon, and DANGER DO NOT TOUCH sign",
+          "subject_action": "Camera descends from live overhead HV lines toward fenced transformer bay and pulsing danger beacon",
+          "visual_description": "Live energized HV overhead lines above fenced transformer bay with yellow-black barricade, pulsing beacon, and DANGER DO NOT TOUCH plate",
+          "camera_preset": "dolly_in",
+          "camera_shot": {
+            "fov": 44,
+            "from": [
+              -1.1,
+              2.45,
+              4.15
+            ],
+            "to": [
+              -0.28,
+              1.48,
+              3.15
+            ],
+            "lookFrom": [
+              -0.22,
+              1.55,
+              -1.4
+            ],
+            "lookTo": [
+              -0.22,
+              1.08,
+              -0.45
+            ]
+          },
+          "lighting_preset": "golden_industrial_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "13_b",
+          "narration_text": "విద్యుత్ పనులను నిపుణులకే వదిలేయండి.",
+          "tenglish_text": "Vidyut panulanu nipunulake vadileyandi.",
+          "voice_start": 78.1345,
+          "voice_end": 80.2047,
+          "start_frame": 2338,
+          "end_frame": 2413,
+          "start_time": 77.933333,
+          "end_time": 80.433333,
+          "main_subject": "Certified lineman insulated PPE (helmet & rubber gloves) and AUTHORIZED EXPERTS ONLY stand",
+          "subject_action": "Camera tracks smoothly rightward onto insulated lineman PPE stand and 3-rule safety panel beside the fenced HV bay",
+          "visual_description": "Lineman PPE safety stand featuring yellow hard hat, orange insulated gloves, and AUTHORIZED EXPERTS ONLY rules beside fenced HV bay",
+          "camera_preset": "macro_closeup",
+          "camera_shot": {
+            "fov": 44,
+            "from": [
+              0.78,
+              1.38,
+              2.95
+            ],
+            "to": [
+              1.32,
+              1.28,
+              2.58
+            ],
+            "lookFrom": [
+              0.85,
+              0.9,
+              0.05
+            ],
+            "lookTo": [
+              1.32,
+              0.82,
+              0.25
+            ]
+          },
+          "lighting_preset": "golden_industrial_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "14",
+      "title": "Warm Finale & PREMIUM EXPLAINS Brand Reveal",
+      "narration_text": "ఒక స్విచ్ వెనుక ఇంత పెద్ద వ్యవస్థ ఉంది. ఇదే మన విద్యుత్ ప్రయాణం. మరిన్ని విషయాల కోసం… ప్రీమియం ఎక్స్‌ప్లెయిన్స్.",
+      "voice_start": 80.6465,
+      "voice_end": 88.0926,
+      "start_time": 80.433333,
+      "end_time": 90.0,
+      "start_frame": 2413,
+      "end_frame": 2700,
+      "duration_sec": 9.566667,
+      "duration_frames": 287,
+      "visual_description": "Closing reflection inside the lit home room followed by crisp PREMIUM EXPLAINS brand logo reveal timed precisely to the closing phrase at 85.38s.",
+      "main_subject": "Warm illuminated home room transitioning cleanly to PREMIUM EXPLAINS circular logo endcard",
+      "subject_action": "Beat 14_a/14_b pull back inside illuminated home; Beat 14_c reveals PREMIUM EXPLAINS circular logo & tagline on exact closing phrase",
+      "environment": "Illuminated Indian living room fading into obsidian/midnight-navy radial backdrop with circular golden PREMIUM EXPLAINS logo",
+      "three_group_key": "home",
+      "camera_movement": "Slow warm pullback inside home room transitioning smoothly into centered brand logo card",
+      "transition": {
+        "in": {
+          "mode": "obsidian",
+          "duration": 0.3,
+          "peak": 0.68
+        }
+      },
+      "on_screen_text": {
+        "hud_id": "ed-14",
+        "enabled": false,
+        "text": "PREMIUM EXPLAINS · UNDERSTAND BEYOND HEADLINES."
+      },
+      "subtitle_text": "Oka switch venuka inta pedda vyavastha undi. Ide mana vidyut prayanam. Marinni vishayala kosam… Premium Explains.",
+      "subtitle_cues": [
+        {
+          "start": 80.617,
+          "end": 81.576,
+          "text": "Oka switch venuka",
+          "words": [
+            [
+              80.647,
+              80.804,
+              "Oka"
+            ],
+            [
+              80.804,
+              81.277,
+              "switch"
+            ],
+            [
+              81.277,
+              81.586,
+              "venuka"
+            ]
+          ]
+        },
+        {
+          "start": 81.576,
+          "end": 82.312,
+          "text": "inta pedda",
+          "words": [
+            [
+              81.586,
+              81.912,
+              "inta"
+            ],
+            [
+              81.912,
+              82.322,
+              "pedda"
+            ]
+          ]
+        },
+        {
+          "start": 82.312,
+          "end": 83.366,
+          "text": "vyavastha undi.",
+          "words": [
+            [
+              82.322,
+              82.939,
+              "vyavastha"
+            ],
+            [
+              82.939,
+              83.186,
+              "undi."
+            ]
+          ]
+        },
+        {
+          "start": 83.571,
+          "end": 83.937,
+          "text": "Ide mana",
+          "words": [
+            [
+              83.601,
+              83.78,
+              "Ide"
+            ],
+            [
+              83.78,
+              83.947,
+              "mana"
+            ]
+          ]
+        },
+        {
+          "start": 83.937,
+          "end": 85.355,
+          "text": "vidyut prayanam.",
+          "words": [
+            [
+              83.947,
+              84.531,
+              "vidyut"
+            ],
+            [
+              84.531,
+              85.175,
+              "prayanam."
+            ]
+          ]
+        },
+        {
+          "start": 85.558,
+          "end": 87.042,
+          "text": "Marinni vishayala kosam…",
+          "words": [
+            [
+              85.588,
+              85.883,
+              "Marinni"
+            ],
+            [
+              85.883,
+              86.382,
+              "vishayala"
+            ],
+            [
+              86.382,
+              87.052,
+              "kosam…"
+            ]
+          ]
+        },
+        {
+          "start": 87.042,
+          "end": 89.292,
+          "text": "Premium Explains.",
+          "words": [
+            [
+              87.052,
+              87.308,
+              "Premium"
+            ],
+            [
+              87.308,
+              88.093,
+              "Explains."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "brand-controller.js + createHomeSwitchRoomV2",
+      "continuity_notes": "Endcard starts at 85.38s pause right before 'మరిన్ని విషయాల కోసం… ప్రీమియం ఎక్స్‌ప్లెయిన్స్.'",
+      "factual_accuracy_notes": "Brand lockup clears bottom subtitle zone cleanly",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "14_a",
+          "narration_text": "ఒక స్విచ్ వెనుక ఇంత పెద్ద వ్యవస్థ ఉంది.",
+          "tenglish_text": "Oka switch venuka inta pedda vyavastha undi.",
+          "voice_start": 80.6465,
+          "voice_end": 83.1863,
+          "start_frame": 2413,
+          "end_frame": 2502,
+          "start_time": 80.433333,
+          "end_time": 83.4,
+          "main_subject": "Warm illuminated Indian home switch and glowing pendant light",
+          "subject_action": "Gentle wide pullback showing the illuminated room behind one simple switch",
+          "visual_description": "Warm illuminated living room framing switch and pendant bulb",
+          "camera_preset": "dolly_out",
+          "camera_shot": {
+            "fov": 45,
+            "from": [
+              0.22,
+              1.66,
+              0.95
+            ],
+            "to": [
+              0.3,
+              1.72,
+              1.32
+            ],
+            "lookFrom": [
+              0.0,
+              1.68,
+              -0.7
+            ],
+            "lookTo": [
+              0.0,
+              1.66,
+              -0.74
+            ]
+          },
+          "lighting_preset": "warm_shop",
+          "state_params": {
+            "switchOn": 1.0,
+            "circuitGlow": 0.45
+          },
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "14_b",
+          "narration_text": "ఇదే మన విద్యుత్ ప్రయాణం.",
+          "tenglish_text": "Ide mana vidyut prayanam.",
+          "voice_start": 83.601,
+          "voice_end": 85.1751,
+          "start_frame": 2502,
+          "end_frame": 2561,
+          "start_time": 83.4,
+          "end_time": 85.366667,
+          "main_subject": "Illuminated home summarizing electricity journey",
+          "subject_action": "Continued slow pullback over warm lit living room",
+          "visual_description": "Warm illuminated home room closing the electricity journey story",
+          "camera_preset": "dolly_out",
+          "camera_shot": {
+            "fov": 45,
+            "from": [
+              0.3,
+              1.72,
+              1.32
+            ],
+            "to": [
+              0.34,
+              1.76,
+              1.54
+            ],
+            "lookFrom": [
+              0.0,
+              1.66,
+              -0.74
+            ],
+            "lookTo": [
+              0.0,
+              1.65,
+              -0.75
+            ]
+          },
+          "lighting_preset": "warm_shop",
+          "state_params": {
+            "switchOn": 1.0,
+            "circuitGlow": 0.35
+          },
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "14_c",
+          "narration_text": "మరిన్ని విషయాల కోసం… ప్రీమియం ఎక్స్‌ప్లెయిన్స్.",
+          "tenglish_text": "Marinni vishayala kosam… Premium Explains.",
+          "voice_start": 85.5885,
+          "voice_end": 88.0926,
+          "start_frame": 2561,
+          "end_frame": 2700,
+          "start_time": 85.366667,
+          "end_time": 90.0,
+          "main_subject": "PREMIUM EXPLAINS circular golden logo and brand endcard",
+          "subject_action": "Brand endcard fades in smoothly centered over dimmed home room",
+          "visual_description": "PREMIUM EXPLAINS circular logo, wordmark, gold divider line, and tagline",
+          "camera_preset": "dolly_out",
+          "camera_shot": {
+            "fov": 45,
+            "from": [
+              0.34,
+              1.76,
+              1.54
+            ],
+            "to": [
+              0.36,
+              1.78,
+              1.65
+            ],
+            "lookFrom": [
+              0.0,
+              1.65,
+              -0.75
+            ],
+            "lookTo": [
+              0.0,
+              1.65,
+              -0.75
+            ]
+          },
+          "lighting_preset": "warm_shop",
+          "state_params": {
+            "switchOn": 1.0,
+            "circuitGlow": 0.25
+          },
+          "alignment_confidence": "high"
+        }
+      ]
+    }
+  ]
+}

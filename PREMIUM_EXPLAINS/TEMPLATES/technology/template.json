@@ -1,0 +1,8 @@
+{
+  "template": "technology-documentary",
+  "storyArc": ["HOOK", "CONTEXT", "DISCOVERY", "EXPLANATION", "DETAIL", "CONSEQUENCE", "CONCLUSION"],
+  "recommendedLighting": ["warm_interior", "cool_technology", "dramatic_side", "volumetric_doc"],
+  "recommendedCameras": ["over_shoulder", "portal_push", "product_closeup", "fly_through", "orbit_shot", "dolly_in", "dolly_out"],
+  "requiredAssets": ["real_world_context_env", "hero_device", "system_infrastructure_env", "authentic_operators"],
+  "avoid": ["floating_abstract_spheres_without_context", "pitch_black_voids", "repetitive_hud_boxes"]
+}

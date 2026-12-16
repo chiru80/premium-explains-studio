@@ -1,0 +1,12 @@
+{
+  "brandName": "PREMIUM EXPLAINS",
+  "tagline": "UNDERSTAND BEYOND HEADLINES.",
+  "watermark": {
+    "text": "PREMIUM EXPLAINS",
+    "position": "bottom-right",
+    "color": "#D6B779",
+    "opacity": 0.85,
+    "safeRightPx": 56,
+    "safeBottomPx": 220
+  }
+}

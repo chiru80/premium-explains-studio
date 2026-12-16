@@ -1,0 +1,8 @@
+file 'c:/Users/HP/Desktop/3D Videos/indian-railways-3d/assets/audio/vc_cloned/segment-01.wav'
+file 'c:/Users/HP/Desktop/3D Videos/indian-railways-3d/assets/audio/vc_cloned/segment-02.wav'
+file 'c:/Users/HP/Desktop/3D Videos/indian-railways-3d/assets/audio/vc_cloned/segment-03.wav'
+file 'c:/Users/HP/Desktop/3D Videos/indian-railways-3d/assets/audio/vc_cloned/segment-04.wav'
+file 'c:/Users/HP/Desktop/3D Videos/indian-railways-3d/assets/audio/vc_cloned/segment-05.wav'
+file 'c:/Users/HP/Desktop/3D Videos/indian-railways-3d/assets/audio/vc_cloned/segment-06.wav'
+file 'c:/Users/HP/Desktop/3D Videos/indian-railways-3d/assets/audio/vc_cloned/segment-07.wav'
+file 'c:/Users/HP/Desktop/3D Videos/indian-railways-3d/assets/audio/vc_cloned/segment-08.wav'

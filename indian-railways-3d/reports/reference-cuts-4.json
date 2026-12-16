@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "video": "C:\\Users\\HP\\Desktop\\3D Videos\\Reference videos\\SaveClip.App_AQP31vSS9Ue77Lur1o_JJcy2q-D0UtWEMnH1g9dRvDEdGI9H_A8NW_zLkj0j_9UJFpL2YFcxAh1A8GvfNCQviOzAv01HlZzrghE9xI4.mp4",
+ "start": 0,
+ "end": 143.145,
+ "fps": 30,
+ "cuts": [
+  { "t": 17.267, "frame": 518, "change": 14 }
+ ],
+ "not_cuts": [],
+ "shots": [
+  { "start": 0, "end": 17.267, "seconds": 17.27 },
+  { "start": 17.267, "end": 143.145, "seconds": 125.88 }
+ ],
+ "_meta": { "version": "0.10.11", "latestVersion": "0.10.12", "updateAvailable": true, "checkedAt": "2026-12-04T05:02:41.284Z", "skillsOutdated": 5, "skillsMissing": 0 }
+}

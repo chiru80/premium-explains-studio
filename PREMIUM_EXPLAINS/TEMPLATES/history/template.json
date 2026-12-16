@@ -1,0 +1,8 @@
+{
+  "template": "history-documentary",
+  "storyArc": ["HOOK", "CONTEXT", "DISCOVERY", "EXPLANATION", "DETAIL", "CONSEQUENCE", "CONCLUSION"],
+  "recommendedLighting": ["cinematic_daylight", "warm_interior", "dramatic_side"],
+  "recommendedCameras": ["wide_establishing", "low_angle_hero", "top_down", "dolly_in", "dolly_out"],
+  "requiredAssets": ["period_architecture", "historical_artifact_or_map", "archival_timeline_overlay"],
+  "avoid": ["modern_cyberpunk_grids", "futuristic_neon"]
+}

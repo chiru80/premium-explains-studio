@@ -1,0 +1,8 @@
+{
+  "template": "finance",
+  "storyArc": ["HOOK", "CONTEXT", "DISCOVERY", "EXPLANATION", "DETAIL", "CONSEQUENCE", "CONCLUSION"],
+  "recommendedLighting": ["warm_shop", "studio_product", "cool_datacenter", "bank_vault_branch"],
+  "recommendedCameras": ["product_closeup", "over_shoulder", "tracking_shot", "dolly_in", "orbit_shot", "dolly_out"],
+  "requiredAssets": ["retail_payment_env", "flagship_smartphone", "datacenter_switch_bay", "bank_branch_terminal", "settlement_hall"],
+  "avoid": ["floating_geometric_rings", "blurred_transmission_glass_over_ui", "cropped_landscape_monitors_in_9x16", "crushed_black_lighting"]
+}

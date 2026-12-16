@@ -1,0 +1,371 @@
+1
+00:00:00,000 --> 00:00:01,021
+Meeru computer mundu
+
+2
+00:00:01,021 --> 00:00:01,796
+lekapoyina
+
+3
+00:00:01,873 --> 00:00:02,802
+mee baduluga AI
+
+4
+00:00:02,802 --> 00:00:04,249
+websitelu open chesi
+
+5
+00:00:04,316 --> 00:00:05,256
+formlu nimpi
+
+6
+00:00:05,324 --> 00:00:06,475
+panulu poorthi chesthe
+
+7
+00:00:06,475 --> 00:00:07,014
+ela untundi?
+
+8
+00:00:07,189 --> 00:00:07,759
+Idi science
+
+9
+00:00:07,759 --> 00:00:08,545
+fiction kadu.
+
+10
+00:00:08,657 --> 00:00:09,733
+AI prapanchamlo veganga
+
+11
+00:00:09,733 --> 00:00:10,742
+abhivruddhi chendutunna
+
+12
+00:00:10,742 --> 00:00:12,082
+kotha technology.
+
+13
+00:00:12,167 --> 00:00:12,962
+Deeni pere
+
+14
+00:00:13,039 --> 00:00:14,015
+AI Agents.
+
+15
+00:00:14,199 --> 00:00:15,460
+Sadharananga manam AIni
+
+16
+00:00:15,460 --> 00:00:17,028
+edaina prashna adigutam,
+
+17
+00:00:17,113 --> 00:00:18,017
+adi manaku samadhanam
+
+18
+00:00:18,017 --> 00:00:18,577
+istundi.
+
+19
+00:00:18,689 --> 00:00:19,700
+Kani AI Agent
+
+20
+00:00:19,700 --> 00:00:20,497
+mathram
+
+21
+00:00:20,564 --> 00:00:21,435
+manam cheppina panini
+
+22
+00:00:21,435 --> 00:00:22,188
+poorthi cheyadaniki
+
+23
+00:00:22,188 --> 00:00:23,148
+prayatnistundi.
+
+24
+00:00:23,324 --> 00:00:24,092
+Udaharanaku
+
+25
+00:00:24,168 --> 00:00:24,825
+oka website open
+
+26
+00:00:24,825 --> 00:00:25,786
+cheyamani cheppandi.
+
+27
+00:00:25,907 --> 00:00:26,674
+AI mee screen-nu
+
+28
+00:00:26,674 --> 00:00:27,733
+parishilistundi.
+
+29
+00:00:27,845 --> 00:00:28,705
+Avasaramaina button-nu
+
+30
+00:00:28,705 --> 00:00:29,490
+gurtistundi.
+
+31
+00:00:29,593 --> 00:00:30,227
+Mouse-tho click
+
+32
+00:00:30,227 --> 00:00:30,904
+chestundi.
+
+33
+00:00:31,007 --> 00:00:31,541
+Vivaralanu type
+
+34
+00:00:31,541 --> 00:00:32,372
+chestundi.
+
+35
+00:00:32,538 --> 00:00:33,153
+Anthe kadu,
+
+36
+00:00:33,229 --> 00:00:34,047
+oka panini poorthi
+
+37
+00:00:34,047 --> 00:00:35,023
+cheyadaniki aneka
+
+38
+00:00:35,023 --> 00:00:36,694
+websitelu applicationla madhya
+
+39
+00:00:36,694 --> 00:00:37,919
+kuda pani cheyagaladu.
+
+40
+00:00:38,103 --> 00:00:38,975
+Kani idanta ela
+
+41
+00:00:38,975 --> 00:00:40,091
+sadhyamavutundi?
+
+42
+00:00:40,240 --> 00:00:41,190
+AI mee soochana-lanu
+
+43
+00:00:41,190 --> 00:00:42,544
+ardham chesukuntundi.
+
+44
+00:00:42,647 --> 00:00:43,232
+Screen-pai unna
+
+45
+00:00:43,232 --> 00:00:44,879
+samacharanni parishilistundi.
+
+46
+00:00:44,982 --> 00:00:46,047
+Tharvatha em cheyalo
+
+47
+00:00:46,047 --> 00:00:46,880
+nirnayinchi
+
+48
+00:00:46,938 --> 00:00:48,050
+okko adugu vestundi.
+
+49
+00:00:48,153 --> 00:00:49,117
+Pani poorthayindo ledo
+
+50
+00:00:49,117 --> 00:00:50,575
+kuda thanikhi chestundi.
+
+51
+00:00:50,760 --> 00:00:51,927
+Ayithe oka pramadam
+
+52
+00:00:51,927 --> 00:00:52,459
+kuda undi.
+
+53
+00:00:52,580 --> 00:00:53,041
+AI
+
+54
+00:00:53,099 --> 00:00:53,598
+thappuga click
+
+55
+00:00:53,598 --> 00:00:54,247
+cheyavachu.
+
+56
+00:00:54,351 --> 00:00:55,123
+Thappudu samacharam
+
+57
+00:00:55,123 --> 00:00:56,221
+ardham chesukovachu.
+
+58
+00:00:56,325 --> 00:00:57,617
+Mana vyaktigata samacharanni
+
+59
+00:00:57,617 --> 00:00:58,407
+kuda pramadamloki
+
+60
+00:00:58,407 --> 00:00:59,135
+padeyavachu.
+
+61
+00:00:59,310 --> 00:00:59,772
+Anduke,
+
+62
+00:00:59,848 --> 00:01:00,869
+mukhyamaina panulu,
+
+63
+00:01:00,936 --> 00:01:01,922
+dabbu chellimpulu,
+
+64
+00:01:01,998 --> 00:01:03,089
+filelanu tholaginchadam
+
+65
+00:01:03,089 --> 00:01:04,090
+vanti charyalaku
+
+66
+00:01:04,090 --> 00:01:04,808
+mana anumati,
+
+67
+00:01:04,875 --> 00:01:05,626
+paryavekshana
+
+68
+00:01:05,684 --> 00:01:06,425
+chala avasaram.
+
+69
+00:01:06,601 --> 00:01:06,997
+Okkasari
+
+70
+00:01:06,997 --> 00:01:07,694
+alochinchandi…
+
+71
+00:01:07,798 --> 00:01:08,815
+Bhavishyattulo manam
+
+72
+00:01:08,815 --> 00:01:09,675
+computer-tho pani
+
+73
+00:01:09,675 --> 00:01:10,255
+chestama,
+
+74
+00:01:10,341 --> 00:01:11,309
+leka mana baduluga
+
+75
+00:01:11,309 --> 00:01:11,863
+AI-tho pani
+
+76
+00:01:11,863 --> 00:01:12,799
+cheyistama?
+
+77
+00:01:12,974 --> 00:01:13,967
+Meeru mee computer-nu
+
+78
+00:01:13,967 --> 00:01:15,233
+AI-ki appagistara?
+
+79
+00:01:15,354 --> 00:01:15,753
+Avuna
+
+80
+00:01:15,847 --> 00:01:16,227
+kada?
+
+81
+00:01:16,357 --> 00:01:16,810
+Enduko
+
+82
+00:01:16,877 --> 00:01:17,555
+comment cheyandi.
+
+83
+00:01:17,739 --> 00:01:18,735
+Ilanti asaktikaramaina
+
+84
+00:01:18,735 --> 00:01:19,776
+technology vishayalanu
+
+85
+00:01:19,776 --> 00:01:20,748
+telusukovadaniki
+
+86
+00:01:20,815 --> 00:01:21,635
+Premium Explains-nu
+
+87
+00:01:21,635 --> 00:01:22,388
+follow avvandi.
+
+88
+00:01:22,500 --> 00:01:23,169
+Endukante,
+
+89
+00:01:23,255 --> 00:01:24,339
+technology-ni chudatam
+
+90
+00:01:24,339 --> 00:01:25,071
+mathrame kadu,
+
+91
+00:01:25,156 --> 00:01:25,838
+dani venuka unna
+
+92
+00:01:25,838 --> 00:01:26,689
+asalu vishayanni
+
+93
+00:01:26,689 --> 00:01:27,939
+ardham chesukovali.

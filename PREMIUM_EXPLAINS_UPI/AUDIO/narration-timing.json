@@ -1,0 +1,203 @@
+{
+  "voice": "te-IN-MohanNeural",
+  "file": "C:\\Users\\HP\\Desktop\\3D Videos\\PREMIUM_EXPLAINS_UPI\\AUDIO\\narration.mp3",
+  "duration_seconds": 90.0,
+  "scenes": [
+    {
+      "scene": 1,
+      "start_sec": 0.0,
+      "target_seconds": 6.0,
+      "raw_tts_seconds": 5.568,
+      "tempo_multiplier": 1.0,
+      "spoken_start": 0.18,
+      "spoken_end": 5.848,
+      "text": "మీరు QR కోడ్ స్కాన్ చేసి Pay నొక్కగానే… మీ డబ్బు వెనుక ఏం జరుగుతుంది?",
+      "subtitles": [
+        "మీరు QR కోడ్ స్కాన్ చేసి Pay నొక్కగానే…",
+        "మీ డబ్బు వెనుక ఏం జరుగుతుంది?"
+      ]
+    },
+    {
+      "scene": 2,
+      "start_sec": 6.0,
+      "target_seconds": 5.0,
+      "raw_tts_seconds": 3.888,
+      "tempo_multiplier": 1.0,
+      "spoken_start": 6.18,
+      "spoken_end": 10.168,
+      "text": "ఈ ఒక్క క్లిక్‌తో, ఫోన్ లోపల అసలు ప్రయాణం మొదలవుతుంది.",
+      "subtitles": [
+        "ఈ ఒక్క క్లిక్‌తో, ఫోన్ లోపల",
+        "అసలు ప్రయాణం మొదలవుతుంది."
+      ]
+    },
+    {
+      "scene": 3,
+      "start_sec": 11.0,
+      "target_seconds": 6.0,
+      "raw_tts_seconds": 6.72,
+      "tempo_multiplier": 1.1915,
+      "spoken_start": 11.18,
+      "spoken_end": 16.85,
+      "text": "ఈ QR లో అకౌంట్ నంబర్ ఉండదు. కేవలం షాపు యజమాని UPI ID మాత్రమే ఉంటుంది.",
+      "subtitles": [
+        "ఈ QR లో అకౌంట్ నంబర్ ఉండదు.",
+        "కేవలం షాపు యజమాని UPI ID మాత్రమే ఉంటుంది."
+      ]
+    },
+    {
+      "scene": 4,
+      "start_sec": 17.0,
+      "target_seconds": 7.0,
+      "raw_tts_seconds": 7.008,
+      "tempo_multiplier": 1.0554,
+      "spoken_start": 17.18,
+      "spoken_end": 23.85,
+      "text": "మీరు ₹100 ఎంటర్ చేసి సీక్రెట్ UPI PIN నొక్కగానే, రెండు దశల భద్రతా తనిఖీ మొదలవుతుంది.",
+      "subtitles": [
+        "మీరు ₹100 ఎంటర్ చేసి సీక్రెట్ UPI PIN నొక్కగానే,",
+        "రెండు దశల భద్రతా తనిఖీ మొదలవుతుంది."
+      ]
+    },
+    {
+      "scene": 5,
+      "start_sec": 24.0,
+      "target_seconds": 6.0,
+      "raw_tts_seconds": 6.216,
+      "tempo_multiplier": 1.1021,
+      "spoken_start": 24.18,
+      "spoken_end": 29.85,
+      "text": "ఈ ఎన్‌క్రిప్ట్ అయిన అభ్యర్థన, మీ యాప్‌కు చెందిన PSP బ్యాంక్ ద్వారా UPI నెట్‌వర్క్‌లోకి వెళ్తుంది.",
+      "subtitles": [
+        "ఈ ఎన్‌క్రిప్ట్ అయిన అభ్యర్థన,",
+        "మీ PSP బ్యాంక్ ద్వారా UPI నెట్‌వర్క్‌లోకి వెళ్తుంది."
+      ]
+    },
+    {
+      "scene": 6,
+      "start_sec": 30.0,
+      "target_seconds": 7.0,
+      "raw_tts_seconds": 7.176,
+      "tempo_multiplier": 1.0807,
+      "spoken_start": 30.18,
+      "spoken_end": 36.85,
+      "text": "ఇక్కడే NPCI సెంట్రల్ స్విచ్ పనిచేస్తుంది. ఇది దేశవ్యాప్తంగా బ్యాంకులను కలిపే డిజిటల్ హైవే.",
+      "subtitles": [
+        "ఇక్కడే NPCI సెంట్రల్ స్విచ్ పనిచేస్తుంది.",
+        "ఇది దేశవ్యాప్తంగా బ్యాంకులను కలిపే డిజిటల్ హైవే."
+      ]
+    },
+    {
+      "scene": 7,
+      "start_sec": 37.0,
+      "target_seconds": 6.0,
+      "raw_tts_seconds": 5.808,
+      "tempo_multiplier": 1.0298,
+      "spoken_start": 37.18,
+      "spoken_end": 42.85,
+      "text": "NPCI పంపిన అభ్యర్థనను మీ బ్యాంక్ మాత్రమే అందుకుని, మీ UPI PIN ను సరిచూస్తుంది.",
+      "subtitles": [
+        "NPCI పంపిన అభ్యర్థనను మీ బ్యాంక్ మాత్రమే అందుకుని,",
+        "మీ UPI PIN ను సరిచూస్తుంది."
+      ]
+    },
+    {
+      "scene": 8,
+      "start_sec": 43.0,
+      "target_seconds": 6.0,
+      "raw_tts_seconds": 5.712,
+      "tempo_multiplier": 1.0128,
+      "spoken_start": 43.18,
+      "spoken_end": 48.85,
+      "text": "బ్యాలెన్స్ తనిఖీ పూర్తవగానే, మీ బ్యాంక్ ఖాతా నుండి ₹100 డెబిట్ అవుతుంది.",
+      "subtitles": [
+        "బ్యాలెన్స్ తనిఖీ పూర్తవగానే,",
+        "మీ బ్యాంక్ ఖాతా నుండి ₹100 డెబిట్ అవుతుంది."
+      ]
+    },
+    {
+      "scene": 9,
+      "start_sec": 49.0,
+      "target_seconds": 6.0,
+      "raw_tts_seconds": 5.712,
+      "tempo_multiplier": 1.0128,
+      "spoken_start": 49.18,
+      "spoken_end": 54.85,
+      "text": "వెంటనే ఆ నిర్ధారణ మళ్లీ NPCI స్విచ్ ద్వారా షాపు యజమాని బ్యాంక్ వైపు చేరుతుంది.",
+      "subtitles": [
+        "వెంటనే ఆ నిర్ధారణ మళ్లీ NPCI స్విచ్ ద్వారా",
+        "షాపు యజమాని బ్యాంక్ వైపు చేరుతుంది."
+      ]
+    },
+    {
+      "scene": 10,
+      "start_sec": 55.0,
+      "target_seconds": 6.0,
+      "raw_tts_seconds": 6.12,
+      "tempo_multiplier": 1.0851,
+      "spoken_start": 55.18,
+      "spoken_end": 60.85,
+      "text": "షాపు యజమాని బ్యాంక్ ఆ సమాచారాన్ని అందుకుని, వారి ఖాతాలో ₹100 జమ చేస్తుంది.",
+      "subtitles": [
+        "షాపు యజమాని బ్యాంక్ ఆ సమాచారాన్ని అందుకుని,",
+        "వారి ఖాతాలో ₹100 జమ చేస్తుంది."
+      ]
+    },
+    {
+      "scene": 11,
+      "start_sec": 61.0,
+      "target_seconds": 6.0,
+      "raw_tts_seconds": 6.384,
+      "tempo_multiplier": 1.1319,
+      "spoken_start": 61.18,
+      "spoken_end": 66.85,
+      "text": "క్షణాల్లోనే మీ ఫోన్‌లో పేమెంట్ సక్సెస్ వస్తుంది… షాపులో కూడా కన్ఫర్మేషన్ వినిపిస్తుంది.",
+      "subtitles": [
+        "క్షణాల్లోనే మీ ఫోన్‌లో పేమెంట్ సక్సెస్ వస్తుంది…",
+        "షాపులో కూడా కన్ఫర్మేషన్ వినిపిస్తుంది."
+      ]
+    },
+    {
+      "scene": 12,
+      "start_sec": 67.0,
+      "target_seconds": 8.0,
+      "raw_tts_seconds": 8.904,
+      "tempo_multiplier": 1.1654,
+      "spoken_start": 67.18,
+      "spoken_end": 74.85,
+      "text": "కానీ ఇక్కడొక ముఖ్యమైన విషయం ఉంది. కన్ఫర్మేషన్ వెంటనే వచ్చినా, బ్యాంకుల మధ్య అసలు సెటిల్‌మెంట్ RBI వద్ద జరుగుతుంది.",
+      "subtitles": [
+        "కన్ఫర్మేషన్ వెంటనే వచ్చినా,",
+        "బ్యాంకుల మధ్య అసలు సెటిల్‌మెంట్ RBI వద్ద జరుగుతుంది."
+      ]
+    },
+    {
+      "scene": 13,
+      "start_sec": 75.0,
+      "target_seconds": 8.0,
+      "raw_tts_seconds": 8.352,
+      "tempo_multiplier": 1.0932,
+      "spoken_start": 75.18,
+      "spoken_end": 82.85,
+      "text": "ఒకటి గుర్తుంచుకోండి — UPI PIN కేవలం డబ్బు పంపడానికే. డబ్బు రావడానికి PIN అవసరం లేదు, ఎవరికీ చెప్పకండి.",
+      "subtitles": [
+        "UPI PIN కేవలం డబ్బు పంపడానికే.",
+        "డబ్బు రావడానికి PIN అవసరం లేదు — ఎవరికీ చెప్పకండి."
+      ]
+    },
+    {
+      "scene": 14,
+      "start_sec": 83.0,
+      "target_seconds": 7.0,
+      "raw_tts_seconds": 6.0,
+      "tempo_multiplier": 1.0,
+      "spoken_start": 83.18,
+      "spoken_end": 89.28,
+      "text": "ఒక చిన్న ₹100 స్కాన్ వెనుక… ఇంత అద్భుతమైన వ్యవస్థ పనిచేస్తోంది.",
+      "subtitles": [
+        "ఒక చిన్న ₹100 స్కాన్ వెనుక…",
+        "ఇంత అద్భుతమైన వ్యవస్థ పనిచేస్తోంది."
+      ]
+    }
+  ]
+}

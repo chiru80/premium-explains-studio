@@ -1,0 +1,10 @@
+{
+  "template": "infrastructure-documentary",
+  "storyArc": ["HOOK", "CONTEXT", "DISCOVERY", "EXPLANATION", "DETAIL", "CONSEQUENCE", "CONCLUSION"],
+  "recommendedLighting": ["golden_industrial_daylight", "studio_softbox_engineering", "cool_technology", "volumetric_doc"],
+  "recommendedCameras": ["aerial_shot", "wide_establishing", "tracking_shot", "low_angle_hero", "macro_closeup", "dolly_out"],
+  "recommendedTransitions": ["shutter", "flash", "obsidian", "conduit_follow"],
+  "requiredAssets": ["power-grid-v3", "physical_corridor_or_station", "control_room", "network_map_overlay"],
+  "aspectRatios": ["1080x1920", "1920x1080"],
+  "avoid": ["indoor_studio_blobs", "flat_slides", "primitive_box_machinery"]
+}

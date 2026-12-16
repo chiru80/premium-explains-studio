@@ -1,0 +1,43 @@
+{
+  "brand": {
+    "name": "PREMIUM EXPLAINS",
+    "tagline": "UNDERSTAND BEYOND HEADLINES.",
+    "watermarkPosition": "bottom-right",
+    "safeMargins": {
+      "portrait": { "top": 140, "bottom": 220, "left": 72, "right": 72 },
+      "landscape": { "top": 72, "bottom": 92, "left": 96, "right": 96 }
+    }
+  },
+  "palette": {
+    "obsidian": "#101216",
+    "midnightNavy": "#142238",
+    "electricBlue": "#3B82F6",
+    "champagneGold": "#D6B779",
+    "warmWhite": "#F5F3EE",
+    "mutedGrey": "#9CA3AF",
+    "successEmerald": "#22C55E",
+    "alertAmber": "#F59E0B"
+  },
+  "video": {
+    "presets": {
+      "portrait": { "width": 1080, "height": 1920, "aspectRatio": "9:16" },
+      "landscape": { "width": 1920, "height": 1080, "aspectRatio": "16:9" }
+    },
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16",
+    "fps": 30,
+    "codec": "h264",
+    "audioCodec": "aac",
+    "targetLufs": -14
+  },
+  "typography": {
+    "teluguFont": "DocTelugu",
+    "displayFont": "Montserrat, Segoe UI, sans-serif",
+    "titleSizePx": 48,
+    "sectionSizePx": 42,
+    "subtitleSizePx": 42,
+    "eyebrowSizePx": 20,
+    "watermarkSizePx": 20
+  }
+}

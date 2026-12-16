@@ -1,0 +1,11 @@
+{
+  "template": "isometric-infrastructure-v3",
+  "inspiredBy": ["civic-infra-exploded", "system-arch-iso", "hoog-3d-monolith"],
+  "storyArc": ["SYSTEM_OVERVIEW", "LAYER_EXPLODE", "SIGNAL_FLOW", "SCALE_CONSEQUENCE", "SUMMARY"],
+  "recommendedLighting": ["golden_industrial_daylight", "cool_datacenter", "noir_maquette"],
+  "recommendedCameras": ["aerial_shot", "top_down", "dolly_in", "tracking_shot"],
+  "recommendedTransitions": ["shutter", "iris", "obsidian"],
+  "geometryPrimitives": ["createStrutBatcher", "RoundedBoxGeometry", "createSkyCyclorama"],
+  "aspectRatios": ["1080x1920", "1920x1080"],
+  "avoid": ["flat_void_horizon", "overlapping_callouts"]
+}

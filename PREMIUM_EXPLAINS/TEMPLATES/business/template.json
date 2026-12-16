@@ -1,0 +1,8 @@
+{
+  "template": "business-documentary",
+  "storyArc": ["HOOK", "CONTEXT", "DISCOVERY", "EXPLANATION", "DETAIL", "CONSEQUENCE", "CONCLUSION"],
+  "recommendedLighting": ["cinematic_daylight", "warm_interior", "soft_studio"],
+  "recommendedCameras": ["wide_establishing", "over_shoulder", "tracking_shot", "product_closeup", "dolly_out"],
+  "requiredAssets": ["retail_or_office_env", "human_actors", "market_data_comparison"],
+  "avoid": ["abstract_floating_shapes", "empty_dark_rooms"]
+}

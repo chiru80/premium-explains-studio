@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="te" data-resolution="portrait" data-fps="30">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080,height=1920" />
+  <title>PREMIUM EXPLAINS — How Electricity Reaches Your Home</title>
+  <script src="./assets/vendor/gsap.min.js"></script>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./assets/pe/assets/vendor/three.module.js",
+      "three/addons/": "./assets/pe/assets/vendor/three-jsm/"
+    }
+  }
+  </script>
+  <style>
+    @font-face {
+      font-family: 'DocTelugu';
+      src: url('./assets/fonts/noto-sans-telugu.woff2') format('woff2');
+      font-style: normal;
+      font-weight: 100 900;
+      font-display: block;
+    }
+    :root {
+      --obsidian: #101216;
+      --navy: #142238;
+      --blue: #3B82F6;
+      --gold: #D6B779;
+      --white: #F5F3EE;
+      --emerald: #22C55E;
+      --font: 'DocTelugu', 'Segoe UI', Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: var(--obsidian);
+      color: var(--white);
+      font-family: var(--font);
+    }
+    #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+    #world { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; z-index: 1; }
+    .scrim {
+      position: absolute; inset: 0; z-index: 2; pointer-events: none;
+      background: linear-gradient(180deg, rgba(16,18,22,0.34) 0%, transparent 18%, transparent 72%, rgba(10,12,16,0.58) 88%, rgba(10,12,16,0.84) 100%);
+    }
+    .grain {
+      position: absolute; inset: 0; z-index: 3; pointer-events: none; opacity: 0.024;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.4'/%3E%3C/svg%3E");
+    }
+    #wipe-overlay { position: absolute; inset: 0; z-index: 4; pointer-events: none; opacity: 0; background: var(--obsidian); }
+    #shutter-overlay {
+      position: absolute; top: -10%; bottom: -10%; left: -20%; width: 140%; z-index: 5; pointer-events: none;
+      opacity: 0; transform: translate3d(-130%, 0, 0) skewX(-14deg);
+      background: linear-gradient(90deg, rgba(16,18,22,0) 0%, #101216 18%, #142238 50%, #D6B779 52%, #101216 82%, rgba(16,18,22,0) 100%);
+    }
+    #top-brand {
+      position: absolute; z-index: 6; left: 64px; top: 64px;
+      display: flex; align-items: center; gap: 14px;
+      font-size: 20px; font-weight: 700; letter-spacing: 0.22em;
+      color: rgba(245, 243, 238, 0.88); text-shadow: 0 2px 10px rgba(0,0,0,0.7);
+    }
+    .top-dot { width: 10px; height: 10px; transform: rotate(45deg); background: var(--gold); }
+    #watermark {
+      position: absolute; z-index: 8; right: 56px; bottom: 220px;
+      font-size: 20px; font-weight: 700; letter-spacing: 0.22em;
+      color: rgba(214, 183, 121, 0.86); text-shadow: 0 2px 10px rgba(0,0,0,0.85); pointer-events: none;
+    }
+
+    .ed-block { position: absolute; z-index: 6; opacity: 0; pointer-events: none; text-shadow: 0 3px 14px rgba(0,0,0,0.82); }
+    .ed-hero { left: 56px; top: 120px; text-align: left; }
+    .ed-hero .kicker { font-size: 18px; font-weight: 700; letter-spacing: 0.22em; color: var(--gold); margin-bottom: 4px; }
+    .ed-hero .headline { font-size: 36px; font-weight: 800; line-height: 1.18; }
+    .ed-hero .accent-bar { width: 72px; height: 2px; margin: 10px 0 0; background: var(--gold); }
+    .ed-hero .deck { display: none; }
+
+    /* Engine 2.5 Unobtrusive Glass Micro-Pill Stage Anchors (top sky & landscape remain open!) */
+    .ed-rule-left {
+      left: 56px; top: 124px;
+      display: inline-flex; align-items: center; gap: 12px;
+      padding: 10px 18px; border-radius: 999px;
+      background: rgba(16, 18, 22, 0.62);
+      border: 1px solid rgba(214, 183, 121, 0.36);
+      backdrop-filter: blur(8px);
+    }
+    .ed-rule-left::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); flex: none; }
+    .ed-rule-left.blue { border-color: rgba(59, 130, 246, 0.44); }
+    .ed-rule-left.blue::before { background: var(--blue); }
+    .ed-rule-left.green { border-color: rgba(34, 197, 94, 0.44); }
+    .ed-rule-left.green::before { background: var(--emerald); }
+    .ed-rule-left .kicker { font-size: 18px; font-weight: 700; letter-spacing: 0.14em; color: var(--white); margin: 0; }
+    .ed-rule-left .headline, .ed-rule-left .deck { display: none; }
+
+    #sub { position: absolute; z-index: 10; left: 48px; right: 48px; top: 1465px; text-align: center; opacity: 0; pointer-events: none; }
+    #sub-text {
+      display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: baseline;
+      gap: 6px 18px; max-width: 984px; padding: 0; border: none; background: transparent; box-shadow: none;
+      font-family: 'Inter', var(--font);
+      font-size: 46px; font-weight: 800; line-height: 1.24; letter-spacing: 0.01em; color: #FFFFFF;
+      text-shadow: 0 3px 12px rgba(0,0,0,0.95), 0 1px 4px rgba(0,0,0,0.98);
+    }
+    #sub-text .cap-word {
+      display: inline-block;
+      transform-origin: center center;
+      will-change: transform, color;
+      color: #FFFFFF;
+    }
+    #sub-text .cap-word.is-active {
+      color: #FF7A18;
+      text-shadow: 0 3px 12px rgba(0,0,0,0.96), 0 0 14px rgba(255, 122, 24, 0.28);
+    }
+
+    #endcard-host { position: absolute; inset: 0; z-index: 9; pointer-events: none; }
+    #endcard-inner {
+      position: absolute; inset: 0; opacity: 0; padding-bottom: 220px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+      background: radial-gradient(circle at center, rgba(20,34,56,0.90) 0%, rgba(16,18,22,0.98) 76%);
+    }
+    #end-logo {
+      width: 320px; height: 320px; margin-bottom: 28px; object-fit: contain;
+      filter: drop-shadow(0 12px 34px rgba(214, 183, 121, 0.32));
+      will-change: transform, opacity;
+    }
+    .end-brand { font-size: 48px; font-weight: 800; letter-spacing: 0.24em; color: var(--white); text-indent: 0.24em; }
+    #endcard-line { width: 280px; height: 2px; margin: 22px auto; background: linear-gradient(90deg, transparent, var(--gold), transparent); transform-origin: center; transform: scaleX(0); }
+    .end-tagline { font-size: 23px; font-weight: 600; letter-spacing: 0.26em; color: var(--gold); text-indent: 0.26em; }
+  </style>
+</head>
+<body>
+  <main id="root" data-composition-id="main" data-start="0" data-duration="90" data-width="1080" data-height="1920">
+    <canvas id="world" class="clip" data-start="0" data-duration="90" data-track-index="0" data-layout-allow-overflow aria-label="How Electricity Reaches Your Home 3D"></canvas>
+    <div class="scrim"></div>
+    <div class="grain"></div>
+    <div id="wipe-overlay"></div>
+    <div id="shutter-overlay"></div>
+
+    <div id="top-brand" data-layout-ignore data-layout-allow-safe-zone>
+      <span class="top-dot"></span><span>PREMIUM EXPLAINS</span>
+    </div>
+    <div id="watermark" data-layout-ignore data-layout-allow-safe-zone>PREMIUM EXPLAINS</div>
+
+    <div id="editorial-layer" data-layout-ignore>
+      <div id="ed-01" class="ed-block ed-hero">
+        <div class="kicker">TECHNOLOGY DOCUMENTARY</div>
+        <div class="headline">మీ ఇంటికి కరెంట్ ఎలా వస్తుంది?</div>
+        <div class="accent-bar"></div>
+        <div class="deck">ఒక్క స్విచ్ వెనుక ఉన్న భారీ విద్యుత్ ప్రయాణం</div>
+      </div>
+
+      <div id="ed-02" class="ed-block ed-rule-left">
+        <div class="kicker">POWER GENERATION</div>
+        <div class="headline">విద్యుత్ ఉత్పత్తి కేంద్రాలు</div>
+        <div class="deck">బాయిలర్ · టర్బైన్ · కూలింగ్ టవర్స్</div>
+      </div>
+
+      <div id="ed-03" class="ed-block ed-rule-left blue">
+        <div class="kicker">ELECTROMAGNETIC INDUCTION</div>
+        <div class="headline">టర్బైన్లు తిరిగి జనరేటర్లు విద్యుత్‌ను ఉత్పత్తి చేస్తాయి</div>
+      </div>
+
+      <div id="ed-04" class="ed-block ed-rule-left">
+        <div class="kicker">STEP-UP TRANSFORMER · 11 kV → 400 kV</div>
+        <div class="headline">దూర ప్రయాణానికి వోల్టేజ్ పెంపు</div>
+      </div>
+
+      <div id="ed-05" class="ed-block ed-rule-left blue">
+        <div class="kicker">EHV TRANSMISSION · 400 kV</div>
+        <div class="headline">అధిక వోల్టేజ్ · తక్కువ కరెంట్ · తక్కువ నష్టం (I²R)</div>
+      </div>
+
+      <div id="ed-06" class="ed-block ed-rule-left">
+        <div class="kicker">NATIONAL GRID</div>
+        <div class="headline">దేశవ్యాప్తంగా అనుసంధానమైన గ్రిడ్</div>
+        <div class="deck">రాష్ట్రాలు, ప్రాంతాలను కలిపే విద్యుత్ లైన్లు &amp; సబ్‌స్టేషన్లు</div>
+      </div>
+
+      <div id="ed-07" class="ed-block ed-rule-left blue">
+        <div class="kicker">RECEIVING SUBSTATION</div>
+        <div class="headline">మీ ప్రాంత సబ్‌స్టేషన్లో వోల్టేజ్ దశలవారీ తగ్గింపు</div>
+      </div>
+
+      <div id="ed-08" class="ed-block ed-rule-left">
+        <div class="kicker">DISTRIBUTION FEEDER · 11 kV</div>
+        <div class="headline">పట్టణాలు, గ్రామాలకు మీడియం వోల్టేజ్ లైన్లు</div>
+      </div>
+
+      <div id="ed-09" class="ed-block ed-rule-left blue">
+        <div class="kicker">LOCAL DISTRIBUTION TRANSFORMER</div>
+        <div class="headline">ఇంటి వినియోగానికి అనువుగా వోల్టేజ్ తగ్గింపు</div>
+      </div>
+
+      <div id="ed-10" class="ed-block ed-rule-left green">
+        <div class="kicker">HOUSEHOLD SUPPLY</div>
+        <div class="headline">సింగిల్-ఫేజ్ సరఫరా ≈ 230 వోల్ట్లు</div>
+      </div>
+
+      <div id="ed-11" class="ed-block ed-rule-left">
+        <div class="kicker">SERVICE &amp; METERING</div>
+        <div class="headline">సర్వీస్ లైన్ · మీటర్ · ఇంటి వైరింగ్</div>
+      </div>
+
+      <div id="ed-12" class="ed-block ed-rule-left green">
+        <div class="kicker">CIRCUIT COMPLETE</div>
+        <div class="headline">స్విచ్ ఆన్ → సర్క్యూట్ పూర్తి → ఇంట్లో వెలుగు</div>
+      </div>
+
+      <div id="ed-13" class="ed-block ed-rule-left">
+        <div class="kicker">ELECTRICAL SAFETY</div>
+        <div class="headline">విద్యుత్ భద్రతా నియమాలు</div>
+      </div>
+    </div>
+
+    <div id="sub" class="clip" data-start="0" data-duration="90" data-track-index="2" data-layout-allow-caption-zone data-layout-allow-safe-zone>
+      <span id="sub-text"></span>
+    </div>
+
+    <div id="endcard-host" data-layout-ignore>
+      <div id="endcard-inner">
+        <img id="end-logo" src="./assets/brand/logo.png" alt="Premium Explains Logo" />
+        <div class="end-brand">PREMIUM EXPLAINS</div>
+        <div id="endcard-line"></div>
+        <div class="end-tagline">UNDERSTAND BEYOND HEADLINES.</div>
+      </div>
+    </div>
+
+    <audio id="telugu-voiceover" class="clip" data-start="0" data-duration="90" data-track-index="4" data-volume="0.98" src="assets/audio/narration.mp3"></audio>
+    <audio id="doc-sound-design" class="clip" data-start="0" data-duration="90" data-track-index="5" data-volume="0.65" src="assets/audio/sound-design.wav"></audio>
+  </main>
+
+  <script type="module" src="./main.js"></script>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+    tl.to({}, { duration: 90 }, 0);
+    window.__timelines['main'] = tl;
+  </script>
+</body>
+</html>

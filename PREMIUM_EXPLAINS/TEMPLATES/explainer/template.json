@@ -1,0 +1,8 @@
+{
+  "template": "explainer-documentary",
+  "storyArc": ["HOOK", "CONTEXT", "DISCOVERY", "EXPLANATION", "DETAIL", "CONSEQUENCE", "CONCLUSION"],
+  "recommendedLighting": ["warm_interior", "soft_studio", "cinematic_daylight"],
+  "recommendedCameras": ["over_shoulder", "product_closeup", "dolly_in", "top_down", "dolly_out"],
+  "requiredAssets": ["everyday_human_setting", "step_by_step_physical_props", "clean_editorial_typography"],
+  "avoid": ["repetitive_boxed_cards", "crushed_black_lighting"]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Indian Railways — A Living Network",
+  "duration": 90,
+  "fps": 30,
+  "resolution": [1080, 1920],
+  "language": "Telugu",
+  "scenes": [
+    {"id":"scene-01","start":0,"duration":8,"subject":"Rail network map and approaching locomotive","claim":"About 25,000 trains daily","source":"PIB 2026-03-12"},
+    {"id":"scene-02","start":8,"duration":12,"subject":"Layered dispatch control room","claim":"Operational monitoring and coordination","source":"PIB 2026-03-12"},
+    {"id":"scene-03","start":20,"duration":11,"subject":"Train lanes and timetable markers","claim":"Schedules coordinate operations and maintenance","source":"PIB 2026-03-12"},
+    {"id":"scene-04","start":31,"duration":14,"subject":"Track occupancy and signal interlocking","claim":"Track circuits and axle counters assist train detection","source":"Railway Board manuals"},
+    {"id":"scene-05","start":45,"duration":12,"subject":"Moving route markers and live operations","claim":"Operational information aids decisions","source":"Generic explainer; no unverified metric"},
+    {"id":"scene-06","start":57,"duration":13,"subject":"Kavach train protection shell around locomotive","claim":"2,633 Rkm commissioned by 2026-07-31","source":"PIB 2026-08-05"},
+    {"id":"scene-07","start":70,"duration":12,"subject":"Track crew, gauge and work lights","claim":"Maintenance is performed by railway staff","source":"Generic explainer"},
+    {"id":"scene-08","start":82,"duration":8,"subject":"Return to illuminated route network","claim":"Closing brand line","source":"Editorial"}
+  ]
+}

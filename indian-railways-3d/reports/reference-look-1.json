@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "video": "C:\\Users\\HP\\Desktop\\3D Videos\\Reference videos\\SaveClip.App_AQMtrAQl7zFh9xgqbkAJH76JNBNIHGnrj2OpXrK2MTU51n3Ph_HQsCCRmvx4ijzCaV2CR-xwyqSOwkQnGV8J1tM88hfzY6v9gaihfZA.mp4",
+ "start": 0,
+ "end": 20,
+ "frames": 10,
+ "luma": 115.5,
+ "contrast": 51.1,
+ "saturation": 0.266,
+ "bw_share": 0,
+ "warmth": 21.6,
+ "_meta": { "version": "0.10.11", "latestVersion": "0.10.12", "updateAvailable": true, "checkedAt": "2026-12-04T05:02:41.284Z", "skillsOutdated": 5, "skillsMissing": 0 }
+}

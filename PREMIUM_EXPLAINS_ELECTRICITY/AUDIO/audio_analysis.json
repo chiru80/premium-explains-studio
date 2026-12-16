@@ -1,0 +1,2042 @@
+{
+  "schema_version": "1.0",
+  "episode_dir": "C:\\Users\\HP\\Desktop\\3D Videos\\PREMIUM_EXPLAINS_ELECTRICITY",
+  "audio": {
+    "path": "C:\\Users\\HP\\Desktop\\3D Videos\\PREMIUM_EXPLAINS_ELECTRICITY\\AUDIO\\narration.wav",
+    "duration": 90.0,
+    "bit_rate": 768006,
+    "codec": "pcm_s16le",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  "fps": 30,
+  "total_frames": 2700,
+  "silence_detection": {
+    "noise_db": "-38dB",
+    "min_silence_sec": 0.16,
+    "silence_count": 26,
+    "speech_island_count": 26
+  },
+  "whisperx": {
+    "available": false,
+    "skipped": true
+  },
+  "faster_whisper_vad": {
+    "available": false,
+    "skipped": true
+  },
+  "silences": [
+    {
+      "start": 3.5787,
+      "end": 4.079,
+      "duration": 0.5002,
+      "midpoint": 3.8289
+    },
+    {
+      "start": 6.6573,
+      "end": 7.2153,
+      "duration": 0.558,
+      "midpoint": 6.9363
+    },
+    {
+      "start": 10.1401,
+      "end": 10.6581,
+      "duration": 0.518,
+      "midpoint": 10.3991
+    },
+    {
+      "start": 14.8846,
+      "end": 15.3854,
+      "duration": 0.5009,
+      "midpoint": 15.135
+    },
+    {
+      "start": 17.5698,
+      "end": 18.0984,
+      "duration": 0.5286,
+      "midpoint": 17.8341
+    },
+    {
+      "start": 19.8012,
+      "end": 19.9672,
+      "duration": 0.166,
+      "midpoint": 19.8842
+    },
+    {
+      "start": 23.4542,
+      "end": 23.9022,
+      "duration": 0.448,
+      "midpoint": 23.6782
+    },
+    {
+      "start": 27.1583,
+      "end": 27.3417,
+      "duration": 0.1834,
+      "midpoint": 27.25
+    },
+    {
+      "start": 28.7053,
+      "end": 29.0955,
+      "duration": 0.3902,
+      "midpoint": 28.9004
+    },
+    {
+      "start": 31.7436,
+      "end": 32.2119,
+      "duration": 0.4682,
+      "midpoint": 31.9777
+    },
+    {
+      "start": 38.3855,
+      "end": 38.8538,
+      "duration": 0.4683,
+      "midpoint": 38.6197
+    },
+    {
+      "start": 43.5922,
+      "end": 43.9989,
+      "duration": 0.4067,
+      "midpoint": 43.7955
+    },
+    {
+      "start": 47.5759,
+      "end": 47.7629,
+      "duration": 0.1871,
+      "midpoint": 47.6694
+    },
+    {
+      "start": 49.5744,
+      "end": 50.0045,
+      "duration": 0.4302,
+      "midpoint": 49.7894
+    },
+    {
+      "start": 55.585,
+      "end": 56.0046,
+      "duration": 0.4195,
+      "midpoint": 55.7948
+    },
+    {
+      "start": 61.3005,
+      "end": 61.7245,
+      "duration": 0.424,
+      "midpoint": 61.5125
+    },
+    {
+      "start": 67.3347,
+      "end": 67.7506,
+      "duration": 0.4159,
+      "midpoint": 67.5426
+    },
+    {
+      "start": 70.3914,
+      "end": 70.8157,
+      "duration": 0.4244,
+      "midpoint": 70.6036
+    },
+    {
+      "start": 72.9899,
+      "end": 73.3861,
+      "duration": 0.3962,
+      "midpoint": 73.188
+    },
+    {
+      "start": 74.3093,
+      "end": 74.4857,
+      "duration": 0.1764,
+      "midpoint": 74.3975
+    },
+    {
+      "start": 77.7275,
+      "end": 78.1345,
+      "duration": 0.407,
+      "midpoint": 77.931
+    },
+    {
+      "start": 80.2047,
+      "end": 80.6465,
+      "duration": 0.4418,
+      "midpoint": 80.4256
+    },
+    {
+      "start": 83.1863,
+      "end": 83.601,
+      "duration": 0.4148,
+      "midpoint": 83.3937
+    },
+    {
+      "start": 85.1751,
+      "end": 85.5885,
+      "duration": 0.4133,
+      "midpoint": 85.3818
+    },
+    {
+      "start": 86.6743,
+      "end": 87.0369,
+      "duration": 0.3627,
+      "midpoint": 86.8556
+    },
+    {
+      "start": 88.0926,
+      "end": 90.0,
+      "duration": 1.9074,
+      "midpoint": 89.0463
+    }
+  ],
+  "speech_islands": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 3.5787,
+      "duration": 3.5787
+    },
+    {
+      "index": 1,
+      "start": 4.079,
+      "end": 6.6573,
+      "duration": 2.5783
+    },
+    {
+      "index": 2,
+      "start": 7.2153,
+      "end": 10.1401,
+      "duration": 2.9248
+    },
+    {
+      "index": 3,
+      "start": 10.6581,
+      "end": 14.8846,
+      "duration": 4.2265
+    },
+    {
+      "index": 4,
+      "start": 15.3854,
+      "end": 17.5698,
+      "duration": 2.1844
+    },
+    {
+      "index": 5,
+      "start": 18.0984,
+      "end": 19.8012,
+      "duration": 1.7028
+    },
+    {
+      "index": 6,
+      "start": 19.9672,
+      "end": 23.4542,
+      "duration": 3.487
+    },
+    {
+      "index": 7,
+      "start": 23.9022,
+      "end": 27.1583,
+      "duration": 3.2561
+    },
+    {
+      "index": 8,
+      "start": 27.3417,
+      "end": 28.7053,
+      "duration": 1.3636
+    },
+    {
+      "index": 9,
+      "start": 29.0955,
+      "end": 31.7436,
+      "duration": 2.6481
+    },
+    {
+      "index": 10,
+      "start": 32.2119,
+      "end": 38.3855,
+      "duration": 6.1736
+    },
+    {
+      "index": 11,
+      "start": 38.8538,
+      "end": 43.5922,
+      "duration": 4.7384
+    },
+    {
+      "index": 12,
+      "start": 43.9989,
+      "end": 47.5759,
+      "duration": 3.577
+    },
+    {
+      "index": 13,
+      "start": 47.7629,
+      "end": 49.5744,
+      "duration": 1.8115
+    },
+    {
+      "index": 14,
+      "start": 50.0045,
+      "end": 55.585,
+      "duration": 5.5805
+    },
+    {
+      "index": 15,
+      "start": 56.0046,
+      "end": 61.3005,
+      "duration": 5.2959
+    },
+    {
+      "index": 16,
+      "start": 61.7245,
+      "end": 67.3347,
+      "duration": 5.6102
+    },
+    {
+      "index": 17,
+      "start": 67.7506,
+      "end": 70.3914,
+      "duration": 2.6408
+    },
+    {
+      "index": 18,
+      "start": 70.8157,
+      "end": 72.9899,
+      "duration": 2.1742
+    },
+    {
+      "index": 19,
+      "start": 73.3861,
+      "end": 74.3093,
+      "duration": 0.9232
+    },
+    {
+      "index": 20,
+      "start": 74.4857,
+      "end": 77.7275,
+      "duration": 3.2418
+    },
+    {
+      "index": 21,
+      "start": 78.1345,
+      "end": 80.2047,
+      "duration": 2.0702
+    },
+    {
+      "index": 22,
+      "start": 80.6465,
+      "end": 83.1863,
+      "duration": 2.5398
+    },
+    {
+      "index": 23,
+      "start": 83.601,
+      "end": 85.1751,
+      "duration": 1.5741
+    },
+    {
+      "index": 24,
+      "start": 85.5885,
+      "end": 86.6743,
+      "duration": 1.0858
+    },
+    {
+      "index": 25,
+      "start": 87.0369,
+      "end": 88.0926,
+      "duration": 1.0557
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "01",
+      "title": "The switch",
+      "narration_text": "మీరు స్విచ్ ఆన్ చేయగానే… క్షణాల్లో మీ ఇంట్లో లైట్ వెలుగుతుంది. కానీ ఆ విద్యుత్ మీ ఇంటికి ఎలా చేరుతుంది?",
+      "voice_start": 0.0,
+      "voice_end": 6.6573,
+      "speech_duration": 6.6573,
+      "speech_islands": [
+        {
+          "index": 0,
+          "start": 0.0,
+          "end": 3.5787,
+          "duration": 3.5787
+        },
+        {
+          "index": 1,
+          "start": 4.079,
+          "end": 6.6573,
+          "duration": 2.5783
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "01_a",
+          "text": "మీరు స్విచ్ ఆన్ చేయగానే… క్షణాల్లో మీ ఇంట్లో లైట్ వెలుగుతుంది.",
+          "voice_start": 0.0,
+          "voice_end": 3.5787,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "మీరు",
+              "start": 0.0,
+              "end": 0.245,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "స్విచ్",
+              "start": 0.245,
+              "end": 0.745,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఆన్",
+              "start": 0.745,
+              "end": 0.939,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "చేయగానే…",
+              "start": 0.939,
+              "end": 1.41,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "క్షణాల్లో",
+              "start": 1.41,
+              "end": 2.133,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మీ",
+              "start": 2.133,
+              "end": 2.235,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఇంట్లో",
+              "start": 2.235,
+              "end": 2.613,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "లైట్",
+              "start": 2.613,
+              "end": 2.827,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వెలుగుతుంది.",
+              "start": 2.827,
+              "end": 3.579,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "01_b",
+          "text": "కానీ ఆ విద్యుత్ మీ ఇంటికి ఎలా చేరుతుంది?",
+          "voice_start": 4.079,
+          "voice_end": 6.6573,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "కానీ",
+              "start": 4.079,
+              "end": 4.286,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఆ",
+              "start": 4.286,
+              "end": 4.395,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "విద్యుత్",
+              "start": 4.395,
+              "end": 5.082,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మీ",
+              "start": 5.082,
+              "end": 5.426,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఇంటికి",
+              "start": 5.426,
+              "end": 5.829,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఎలా",
+              "start": 5.829,
+              "end": 6.036,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "చేరుతుంది?",
+              "start": 6.036,
+              "end": 6.657,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 0,
+      "window_start": 0.0,
+      "window_end_frame": 208,
+      "window_end": 6.933333
+    },
+    {
+      "scene_id": "02",
+      "title": "Power station",
+      "narration_text": "ఈ ప్రయాణం మొదలయ్యేది విద్యుత్ ఉత్పత్తి కేంద్రాల్లో.",
+      "voice_start": 7.2153,
+      "voice_end": 10.1401,
+      "speech_duration": 2.9248,
+      "speech_islands": [
+        {
+          "index": 2,
+          "start": 7.2153,
+          "end": 10.1401,
+          "duration": 2.9248
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "02_a",
+          "text": "ఈ ప్రయాణం మొదలయ్యేది విద్యుత్ ఉత్పత్తి కేంద్రాల్లో.",
+          "voice_start": 7.2153,
+          "voice_end": 10.1401,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "ఈ",
+              "start": 7.215,
+              "end": 7.286,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ప్రయాణం",
+              "start": 7.286,
+              "end": 7.699,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మొదలయ్యేది",
+              "start": 7.699,
+              "end": 8.188,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "విద్యుత్",
+              "start": 8.188,
+              "end": 8.799,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఉత్పత్తి",
+              "start": 8.799,
+              "end": 9.532,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కేంద్రాల్లో.",
+              "start": 9.532,
+              "end": 10.14,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 208,
+      "window_start": 6.933333,
+      "window_end_frame": 312,
+      "window_end": 10.4
+    },
+    {
+      "scene_id": "03",
+      "title": "Generator",
+      "narration_text": "బొగ్గు, నీరు, గాలి వంటి శక్తి వనరులతో టర్బైన్లు తిరుగుతాయి. జనరేటర్లు విద్యుత్‌ను ఉత్పత్తి చేస్తాయి.",
+      "voice_start": 10.6581,
+      "voice_end": 17.5698,
+      "speech_duration": 6.9117,
+      "speech_islands": [
+        {
+          "index": 3,
+          "start": 10.6581,
+          "end": 14.8846,
+          "duration": 4.2265
+        },
+        {
+          "index": 4,
+          "start": 15.3854,
+          "end": 17.5698,
+          "duration": 2.1844
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "03_a",
+          "text": "బొగ్గు, నీరు, గాలి వంటి శక్తి వనరులతో టర్బైన్లు తిరుగుతాయి.",
+          "voice_start": 10.6581,
+          "voice_end": 14.8846,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "బొగ్గు,",
+              "start": 10.658,
+              "end": 11.13,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "నీరు,",
+              "start": 11.13,
+              "end": 11.532,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "గాలి",
+              "start": 11.532,
+              "end": 11.729,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వంటి",
+              "start": 11.729,
+              "end": 11.962,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "శక్తి",
+              "start": 11.962,
+              "end": 12.491,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వనరులతో",
+              "start": 12.491,
+              "end": 13.265,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "టర్బైన్లు",
+              "start": 13.265,
+              "end": 14.108,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "తిరుగుతాయి.",
+              "start": 14.108,
+              "end": 14.885,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "03_b",
+          "text": "జనరేటర్లు విద్యుత్‌ను ఉత్పత్తి చేస్తాయి.",
+          "voice_start": 15.3854,
+          "voice_end": 17.5698,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "జనరేటర్లు",
+              "start": 15.385,
+              "end": 15.794,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "విద్యుత్‌ను",
+              "start": 15.794,
+              "end": 16.413,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఉత్పత్తి",
+              "start": 16.413,
+              "end": 16.859,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "చేస్తాయి.",
+              "start": 16.859,
+              "end": 17.57,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 312,
+      "window_start": 10.4,
+      "window_end_frame": 535,
+      "window_end": 17.833333
+    },
+    {
+      "scene_id": "04",
+      "title": "Step-up transformer",
+      "narration_text": "దూర ప్రాంతాలకు పంపే ముందు, ట్రాన్స్‌ఫార్మర్లు విద్యుత్ వోల్టేజ్‌ను చాలా ఎక్కువగా పెంచుతాయి.",
+      "voice_start": 18.0984,
+      "voice_end": 23.4542,
+      "speech_duration": 5.3558,
+      "speech_islands": [
+        {
+          "index": 5,
+          "start": 18.0984,
+          "end": 19.8012,
+          "duration": 1.7028
+        },
+        {
+          "index": 6,
+          "start": 19.9672,
+          "end": 23.4542,
+          "duration": 3.487
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "04_a",
+          "text": "దూర ప్రాంతాలకు పంపే ముందు, ట్రాన్స్‌ఫార్మర్లు విద్యుత్ వోల్టేజ్‌ను చాలా ఎక్కువగా పెంచుతాయి.",
+          "voice_start": 18.0984,
+          "voice_end": 23.4542,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "దూర",
+              "start": 18.098,
+              "end": 18.294,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ప్రాంతాలకు",
+              "start": 18.294,
+              "end": 18.817,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పంపే",
+              "start": 18.817,
+              "end": 19.111,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ముందు,",
+              "start": 19.111,
+              "end": 19.351,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ట్రాన్స్‌ఫార్మర్లు",
+              "start": 19.351,
+              "end": 20.547,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "విద్యుత్",
+              "start": 20.547,
+              "end": 21.134,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వోల్టేజ్‌ను",
+              "start": 21.134,
+              "end": 21.885,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "చాలా",
+              "start": 21.885,
+              "end": 22.328,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఎక్కువగా",
+              "start": 22.328,
+              "end": 22.843,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పెంచుతాయి.",
+              "start": 22.843,
+              "end": 23.454,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 535,
+      "window_start": 17.833333,
+      "window_end_frame": 710,
+      "window_end": 23.666667
+    },
+    {
+      "scene_id": "05",
+      "title": "Transmission towers",
+      "narration_text": "ఎందుకంటే అధిక వోల్టేజ్‌తో అదే విద్యుత్ శక్తిని తక్కువ కరెంట్‌తో పంపవచ్చు. దాంతో వైర్లలో శక్తి నష్టం తగ్గుతుంది.",
+      "voice_start": 23.9022,
+      "voice_end": 31.7436,
+      "speech_duration": 7.8414,
+      "speech_islands": [
+        {
+          "index": 7,
+          "start": 23.9022,
+          "end": 27.1583,
+          "duration": 3.2561
+        },
+        {
+          "index": 8,
+          "start": 27.3417,
+          "end": 28.7053,
+          "duration": 1.3636
+        },
+        {
+          "index": 9,
+          "start": 29.0955,
+          "end": 31.7436,
+          "duration": 2.6481
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "05_a",
+          "text": "ఎందుకంటే అధిక వోల్టేజ్‌తో అదే విద్యుత్ శక్తిని తక్కువ కరెంట్‌తో పంపవచ్చు.",
+          "voice_start": 23.9022,
+          "voice_end": 28.7053,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "ఎందుకంటే",
+              "start": 23.902,
+              "end": 24.278,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అధిక",
+              "start": 24.278,
+              "end": 24.795,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వోల్టేజ్‌తో",
+              "start": 24.795,
+              "end": 25.311,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అదే",
+              "start": 25.311,
+              "end": 25.507,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "విద్యుత్",
+              "start": 25.507,
+              "end": 26.217,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "శక్తిని",
+              "start": 26.217,
+              "end": 26.584,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "తక్కువ",
+              "start": 26.584,
+              "end": 27.105,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కరెంట్‌తో",
+              "start": 27.105,
+              "end": 27.948,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పంపవచ్చు.",
+              "start": 27.948,
+              "end": 28.705,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "05_b",
+          "text": "దాంతో వైర్లలో శక్తి నష్టం తగ్గుతుంది.",
+          "voice_start": 29.0955,
+          "voice_end": 31.7436,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "దాంతో",
+              "start": 29.096,
+              "end": 29.351,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వైర్లలో",
+              "start": 29.351,
+              "end": 30.089,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "శక్తి",
+              "start": 30.089,
+              "end": 30.364,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "నష్టం",
+              "start": 30.364,
+              "end": 30.883,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "తగ్గుతుంది.",
+              "start": 30.883,
+              "end": 31.744,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 710,
+      "window_start": 23.666667,
+      "window_end_frame": 959,
+      "window_end": 31.966667
+    },
+    {
+      "scene_id": "06",
+      "title": "National grid",
+      "narration_text": "భారీ విద్యుత్ లైన్లు, సబ్‌స్టేషన్లు కలిసి దేశవ్యాప్తంగా అనుసంధానమైన గ్రిడ్‌ను ఏర్పరుస్తాయి.",
+      "voice_start": 32.2119,
+      "voice_end": 38.3855,
+      "speech_duration": 6.1736,
+      "speech_islands": [
+        {
+          "index": 10,
+          "start": 32.2119,
+          "end": 38.3855,
+          "duration": 6.1736
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "06_a",
+          "text": "భారీ విద్యుత్ లైన్లు, సబ్‌స్టేషన్లు కలిసి దేశవ్యాప్తంగా అనుసంధానమైన గ్రిడ్‌ను ఏర్పరుస్తాయి.",
+          "voice_start": 32.2119,
+          "voice_end": 38.3855,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "భారీ",
+              "start": 32.212,
+              "end": 32.483,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "విద్యుత్",
+              "start": 32.483,
+              "end": 32.959,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "లైన్లు,",
+              "start": 32.959,
+              "end": 33.321,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "సబ్‌స్టేషన్లు",
+              "start": 33.321,
+              "end": 34.399,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కలిసి",
+              "start": 34.399,
+              "end": 34.838,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "దేశవ్యాప్తంగా",
+              "start": 34.838,
+              "end": 35.912,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అనుసంధానమైన",
+              "start": 35.912,
+              "end": 36.833,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "గ్రిడ్‌ను",
+              "start": 36.833,
+              "end": 37.317,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఏర్పరుస్తాయి.",
+              "start": 37.317,
+              "end": 38.386,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 959,
+      "window_start": 31.966667,
+      "window_end_frame": 1159,
+      "window_end": 38.633333
+    },
+    {
+      "scene_id": "07",
+      "title": "Receiving substation",
+      "narration_text": "మీ ప్రాంతానికి దగ్గరగా ఉన్న సబ్‌స్టేషన్లలో వోల్టేజ్‌ను దశలవారీగా తగ్గిస్తారు.",
+      "voice_start": 38.8538,
+      "voice_end": 43.5922,
+      "speech_duration": 4.7384,
+      "speech_islands": [
+        {
+          "index": 11,
+          "start": 38.8538,
+          "end": 43.5922,
+          "duration": 4.7384
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "07_a",
+          "text": "మీ ప్రాంతానికి దగ్గరగా ఉన్న సబ్‌స్టేషన్లలో వోల్టేజ్‌ను దశలవారీగా తగ్గిస్తారు.",
+          "voice_start": 38.8538,
+          "voice_end": 43.5922,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "మీ",
+              "start": 38.854,
+              "end": 38.933,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ప్రాంతానికి",
+              "start": 38.933,
+              "end": 39.47,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "దగ్గరగా",
+              "start": 39.47,
+              "end": 40.064,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఉన్న",
+              "start": 40.064,
+              "end": 40.275,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "సబ్‌స్టేషన్లలో",
+              "start": 40.275,
+              "end": 41.228,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వోల్టేజ్‌ను",
+              "start": 41.228,
+              "end": 42.057,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "దశలవారీగా",
+              "start": 42.057,
+              "end": 42.737,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "తగ్గిస్తారు.",
+              "start": 42.737,
+              "end": 43.592,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 1159,
+      "window_start": 38.633333,
+      "window_end_frame": 1314,
+      "window_end": 43.8
+    },
+    {
+      "scene_id": "08",
+      "title": "Distribution feeder",
+      "narration_text": "అక్కడి నుంచి విద్యుత్ మీడియం వోల్టేజ్ పంపిణీ లైన్ల ద్వారా పట్టణాలు, గ్రామాలకు చేరుతుంది.",
+      "voice_start": 43.9989,
+      "voice_end": 49.5744,
+      "speech_duration": 5.5755,
+      "speech_islands": [
+        {
+          "index": 12,
+          "start": 43.9989,
+          "end": 47.5759,
+          "duration": 3.577
+        },
+        {
+          "index": 13,
+          "start": 47.7629,
+          "end": 49.5744,
+          "duration": 1.8115
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "08_a",
+          "text": "అక్కడి నుంచి విద్యుత్ మీడియం వోల్టేజ్ పంపిణీ లైన్ల ద్వారా పట్టణాలు, గ్రామాలకు చేరుతుంది.",
+          "voice_start": 43.9989,
+          "voice_end": 49.5744,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "అక్కడి",
+              "start": 43.999,
+              "end": 44.428,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "నుంచి",
+              "start": 44.428,
+              "end": 44.696,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "విద్యుత్",
+              "start": 44.696,
+              "end": 45.533,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మీడియం",
+              "start": 45.533,
+              "end": 45.8,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వోల్టేజ్",
+              "start": 45.8,
+              "end": 46.127,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పంపిణీ",
+              "start": 46.127,
+              "end": 46.647,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "లైన్ల",
+              "start": 46.647,
+              "end": 46.925,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ద్వారా",
+              "start": 46.925,
+              "end": 47.323,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పట్టణాలు,",
+              "start": 47.323,
+              "end": 48.233,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "గ్రామాలకు",
+              "start": 48.233,
+              "end": 48.862,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "చేరుతుంది.",
+              "start": 48.862,
+              "end": 49.574,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 1314,
+      "window_start": 43.8,
+      "window_end_frame": 1494,
+      "window_end": 49.8
+    },
+    {
+      "scene_id": "09",
+      "title": "Local transformer",
+      "narration_text": "మీ వీధిలో కనిపించే డిస్ట్రిబ్యూషన్ ట్రాన్స్‌ఫార్మర్ వోల్టేజ్‌ను ఇంటి వినియోగానికి అనువుగా తగ్గిస్తుంది.",
+      "voice_start": 50.0045,
+      "voice_end": 55.585,
+      "speech_duration": 5.5805,
+      "speech_islands": [
+        {
+          "index": 14,
+          "start": 50.0045,
+          "end": 55.585,
+          "duration": 5.5805
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "09_a",
+          "text": "మీ వీధిలో కనిపించే డిస్ట్రిబ్యూషన్ ట్రాన్స్‌ఫార్మర్ వోల్టేజ్‌ను ఇంటి వినియోగానికి అనువుగా తగ్గిస్తుంది.",
+          "voice_start": 50.0045,
+          "voice_end": 55.585,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "మీ",
+              "start": 50.005,
+              "end": 50.081,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వీధిలో",
+              "start": 50.081,
+              "end": 50.326,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కనిపించే",
+              "start": 50.326,
+              "end": 50.608,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "డిస్ట్రిబ్యూషన్",
+              "start": 50.608,
+              "end": 51.621,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ట్రాన్స్‌ఫార్మర్",
+              "start": 51.621,
+              "end": 52.62,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వోల్టేజ్‌ను",
+              "start": 52.62,
+              "end": 53.552,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఇంటి",
+              "start": 53.552,
+              "end": 53.725,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వినియోగానికి",
+              "start": 53.725,
+              "end": 54.241,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అనువుగా",
+              "start": 54.241,
+              "end": 54.76,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "తగ్గిస్తుంది.",
+              "start": 54.76,
+              "end": 55.585,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 1494,
+      "window_start": 49.8,
+      "window_end_frame": 1674,
+      "window_end": 55.8
+    },
+    {
+      "scene_id": "10",
+      "title": "Household supply",
+      "narration_text": "సాధారణ గృహ సింగిల్-ఫేజ్ సరఫరాలో వోల్టేజ్ సుమారు 230 వోల్ట్లు ఉంటుంది.",
+      "voice_start": 56.0046,
+      "voice_end": 61.3005,
+      "speech_duration": 5.2959,
+      "speech_islands": [
+        {
+          "index": 15,
+          "start": 56.0046,
+          "end": 61.3005,
+          "duration": 5.2959
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "10_a",
+          "text": "సాధారణ గృహ సింగిల్-ఫేజ్ సరఫరాలో వోల్టేజ్ సుమారు 230 వోల్ట్లు ఉంటుంది.",
+          "voice_start": 56.0046,
+          "voice_end": 61.3005,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "సాధారణ",
+              "start": 56.005,
+              "end": 56.479,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "గృహ",
+              "start": 56.479,
+              "end": 56.733,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "సింగిల్-ఫేజ్",
+              "start": 56.733,
+              "end": 57.442,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "సరఫరాలో",
+              "start": 57.442,
+              "end": 58.153,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వోల్టేజ్",
+              "start": 58.153,
+              "end": 58.911,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "సుమారు",
+              "start": 58.911,
+              "end": 59.509,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "230",
+              "start": 59.509,
+              "end": 60.117,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వోల్ట్లు",
+              "start": 60.117,
+              "end": 60.739,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఉంటుంది.",
+              "start": 60.739,
+              "end": 61.3,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 1674,
+      "window_start": 55.8,
+      "window_end_frame": 1845,
+      "window_end": 61.5
+    },
+    {
+      "scene_id": "11",
+      "title": "Electricity meter",
+      "narration_text": "తర్వాత సర్వీస్ లైన్, మీటర్, ఇంటి ఎలక్ట్రికల్ వైరింగ్ ద్వారా విద్యుత్ మీ ఇంటికి చేరుతుంది.",
+      "voice_start": 61.7245,
+      "voice_end": 67.3347,
+      "speech_duration": 5.6102,
+      "speech_islands": [
+        {
+          "index": 16,
+          "start": 61.7245,
+          "end": 67.3347,
+          "duration": 5.6102
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "11_a",
+          "text": "తర్వాత సర్వీస్ లైన్, మీటర్, ఇంటి ఎలక్ట్రికల్ వైరింగ్ ద్వారా విద్యుత్ మీ ఇంటికి చేరుతుంది.",
+          "voice_start": 61.7245,
+          "voice_end": 67.3347,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "తర్వాత",
+              "start": 61.724,
+              "end": 62.086,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "సర్వీస్",
+              "start": 62.086,
+              "end": 62.823,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "లైన్,",
+              "start": 62.823,
+              "end": 63.091,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మీటర్,",
+              "start": 63.091,
+              "end": 63.562,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఇంటి",
+              "start": 63.562,
+              "end": 63.801,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఎలక్ట్రికల్",
+              "start": 63.801,
+              "end": 64.699,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వైరింగ్",
+              "start": 64.699,
+              "end": 65.137,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ద్వారా",
+              "start": 65.137,
+              "end": 65.456,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "విద్యుత్",
+              "start": 65.456,
+              "end": 66.135,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మీ",
+              "start": 66.135,
+              "end": 66.246,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఇంటికి",
+              "start": 66.246,
+              "end": 66.635,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "చేరుతుంది.",
+              "start": 66.635,
+              "end": 67.335,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 1845,
+      "window_start": 61.5,
+      "window_end_frame": 2026,
+      "window_end": 67.533333
+    },
+    {
+      "scene_id": "12",
+      "title": "Switch on",
+      "narration_text": "మీరు స్విచ్ ఆన్ చేసినప్పుడు సర్క్యూట్ పూర్తవుతుంది. కరెంట్ ప్రవహించి బల్బు వెలుగుతుంది.",
+      "voice_start": 67.7506,
+      "voice_end": 72.9899,
+      "speech_duration": 5.2393,
+      "speech_islands": [
+        {
+          "index": 17,
+          "start": 67.7506,
+          "end": 70.3914,
+          "duration": 2.6408
+        },
+        {
+          "index": 18,
+          "start": 70.8157,
+          "end": 72.9899,
+          "duration": 2.1742
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "12_a",
+          "text": "మీరు స్విచ్ ఆన్ చేసినప్పుడు సర్క్యూట్ పూర్తవుతుంది.",
+          "voice_start": 67.7506,
+          "voice_end": 70.3914,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "మీరు",
+              "start": 67.751,
+              "end": 67.867,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "స్విచ్",
+              "start": 67.867,
+              "end": 68.198,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఆన్",
+              "start": 68.198,
+              "end": 68.383,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "చేసినప్పుడు",
+              "start": 68.383,
+              "end": 68.939,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "సర్క్యూట్",
+              "start": 68.939,
+              "end": 69.606,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పూర్తవుతుంది.",
+              "start": 69.606,
+              "end": 70.391,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "12_b",
+          "text": "కరెంట్ ప్రవహించి బల్బు వెలుగుతుంది.",
+          "voice_start": 70.8157,
+          "voice_end": 72.9899,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "కరెంట్",
+              "start": 70.816,
+              "end": 71.21,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ప్రవహించి",
+              "start": 71.21,
+              "end": 71.722,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "బల్బు",
+              "start": 71.722,
+              "end": 72.327,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వెలుగుతుంది.",
+              "start": 72.327,
+              "end": 72.99,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 2026,
+      "window_start": 67.533333,
+      "window_end_frame": 2196,
+      "window_end": 73.2
+    },
+    {
+      "scene_id": "13",
+      "title": "Safety",
+      "narration_text": "అయితే గుర్తుంచుకోండి… విద్యుత్ లైన్లు, ట్రాన్స్‌ఫార్మర్లను ఎప్పుడూ తాకకండి. విద్యుత్ పనులను నిపుణులకే వదిలేయండి.",
+      "voice_start": 73.3861,
+      "voice_end": 80.2047,
+      "speech_duration": 6.8186,
+      "speech_islands": [
+        {
+          "index": 19,
+          "start": 73.3861,
+          "end": 74.3093,
+          "duration": 0.9232
+        },
+        {
+          "index": 20,
+          "start": 74.4857,
+          "end": 77.7275,
+          "duration": 3.2418
+        },
+        {
+          "index": 21,
+          "start": 78.1345,
+          "end": 80.2047,
+          "duration": 2.0702
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "13_a",
+          "text": "అయితే గుర్తుంచుకోండి… విద్యుత్ లైన్లు, ట్రాన్స్‌ఫార్మర్లను ఎప్పుడూ తాకకండి.",
+          "voice_start": 73.3861,
+          "voice_end": 77.7275,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "అయితే",
+              "start": 73.386,
+              "end": 73.7,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "గుర్తుంచుకోండి…",
+              "start": 73.7,
+              "end": 74.806,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "విద్యుత్",
+              "start": 74.806,
+              "end": 75.217,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "లైన్లు,",
+              "start": 75.217,
+              "end": 75.449,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ట్రాన్స్‌ఫార్మర్లను",
+              "start": 75.449,
+              "end": 76.592,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఎప్పుడూ",
+              "start": 76.592,
+              "end": 77.184,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "తాకకండి.",
+              "start": 77.184,
+              "end": 77.728,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "13_b",
+          "text": "విద్యుత్ పనులను నిపుణులకే వదిలేయండి.",
+          "voice_start": 78.1345,
+          "voice_end": 80.2047,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "విద్యుత్",
+              "start": 78.135,
+              "end": 78.698,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పనులను",
+              "start": 78.698,
+              "end": 79.035,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "నిపుణులకే",
+              "start": 79.035,
+              "end": 79.616,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వదిలేయండి.",
+              "start": 79.616,
+              "end": 80.205,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 2196,
+      "window_start": 73.2,
+      "window_end_frame": 2413,
+      "window_end": 80.433333
+    },
+    {
+      "scene_id": "14",
+      "title": "Brand ending",
+      "narration_text": "ఒక స్విచ్ వెనుక ఇంత పెద్ద వ్యవస్థ ఉంది. ఇదే మన విద్యుత్ ప్రయాణం. మరిన్ని విషయాల కోసం… ప్రీమియం ఎక్స్‌ప్లెయిన్స్.",
+      "voice_start": 80.6465,
+      "voice_end": 88.0926,
+      "speech_duration": 7.4461,
+      "speech_islands": [
+        {
+          "index": 22,
+          "start": 80.6465,
+          "end": 83.1863,
+          "duration": 2.5398
+        },
+        {
+          "index": 23,
+          "start": 83.601,
+          "end": 85.1751,
+          "duration": 1.5741
+        },
+        {
+          "index": 24,
+          "start": 85.5885,
+          "end": 86.6743,
+          "duration": 1.0858
+        },
+        {
+          "index": 25,
+          "start": 87.0369,
+          "end": 88.0926,
+          "duration": 1.0557
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "14_a",
+          "text": "ఒక స్విచ్ వెనుక ఇంత పెద్ద వ్యవస్థ ఉంది.",
+          "voice_start": 80.6465,
+          "voice_end": 83.1863,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "ఒక",
+              "start": 80.647,
+              "end": 80.811,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "స్విచ్",
+              "start": 80.811,
+              "end": 81.284,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వెనుక",
+              "start": 81.284,
+              "end": 81.581,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఇంత",
+              "start": 81.581,
+              "end": 81.895,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పెద్ద",
+              "start": 81.895,
+              "end": 82.336,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వ్యవస్థ",
+              "start": 82.336,
+              "end": 82.936,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఉంది.",
+              "start": 82.936,
+              "end": 83.186,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "14_b",
+          "text": "ఇదే మన విద్యుత్ ప్రయాణం.",
+          "voice_start": 83.601,
+          "voice_end": 85.1751,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "ఇదే",
+              "start": 83.601,
+              "end": 83.793,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మన",
+              "start": 83.793,
+              "end": 83.908,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "విద్యుత్",
+              "start": 83.908,
+              "end": 84.621,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ప్రయాణం.",
+              "start": 84.621,
+              "end": 85.175,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "14_c",
+          "text": "మరిన్ని విషయాల కోసం… ప్రీమియం ఎక్స్‌ప్లెయిన్స్.",
+          "voice_start": 85.5885,
+          "voice_end": 88.0926,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "మరిన్ని",
+              "start": 85.588,
+              "end": 85.857,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "విషయాల",
+              "start": 85.857,
+              "end": 86.148,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కోసం…",
+              "start": 86.148,
+              "end": 86.308,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ప్రీమియం",
+              "start": 86.308,
+              "end": 87.089,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఎక్స్‌ప్లెయిన్స్.",
+              "start": 87.089,
+              "end": 88.093,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 2413,
+      "window_start": 80.433333,
+      "window_end_frame": 2700,
+      "window_end": 90.0
+    }
+  ]
+}

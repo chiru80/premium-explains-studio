@@ -1,0 +1,11 @@
+{
+  "template": "engineering-cutaway-v3",
+  "inspiredBy": ["lesics-engineering-3d", "industrial-flow-cutaway", "branch-hardware-3d"],
+  "storyArc": ["HOOK_ESTABLISH", "INTERNAL_MECHANISM", "ENERGY_CONVERSION", "FLOW_ROUTING", "CONCLUSION"],
+  "recommendedLighting": ["studio_softbox_engineering", "golden_industrial_daylight"],
+  "recommendedCameras": ["macro_closeup", "dolly_in", "orbit_shot", "tracking_shot"],
+  "recommendedTransitions": ["shutter", "flash", "obsidian"],
+  "geometryPrimitives": ["createBeveledRingGeo", "HelicalWindingCurve", "createPorcelainBushingGeo", "addHexBolt"],
+  "aspectRatios": ["1080x1920", "1920x1080"],
+  "avoid": ["primitive_box_machinery", "floating_torus_without_core", "specular_bloom_blowout"]
+}

@@ -1,0 +1,8 @@
+{
+  "template": "science-documentary",
+  "storyArc": ["HOOK", "CONTEXT", "DISCOVERY", "EXPLANATION", "DETAIL", "CONSEQUENCE", "CONCLUSION"],
+  "recommendedLighting": ["cinematic_daylight", "soft_studio", "volumetric_doc"],
+  "recommendedCameras": ["wide_establishing", "macro_closeup", "orbit_shot", "dolly_in", "dolly_out"],
+  "requiredAssets": ["laboratory_or_natural_env", "anatomical_or_physical_specimen", "labeled_micro_diagram"],
+  "avoid": ["generic_fintech_servers", "unrelated_neon_grids"]
+}

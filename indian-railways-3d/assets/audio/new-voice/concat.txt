@@ -1,0 +1,8 @@
+file 'C:\Users\HP\Desktop\3D Videos\indian-railways-3d\assets\audio\new-voice\segment-01-fitted.wav'
+file 'C:\Users\HP\Desktop\3D Videos\indian-railways-3d\assets\audio\new-voice\segment-02-fitted.wav'
+file 'C:\Users\HP\Desktop\3D Videos\indian-railways-3d\assets\audio\new-voice\segment-03-fitted.wav'
+file 'C:\Users\HP\Desktop\3D Videos\indian-railways-3d\assets\audio\new-voice\segment-04-fitted.wav'
+file 'C:\Users\HP\Desktop\3D Videos\indian-railways-3d\assets\audio\new-voice\segment-05-fitted.wav'
+file 'C:\Users\HP\Desktop\3D Videos\indian-railways-3d\assets\audio\new-voice\segment-06-fitted.wav'
+file 'C:\Users\HP\Desktop\3D Videos\indian-railways-3d\assets\audio\new-voice\segment-07-fitted.wav'
+file 'C:\Users\HP\Desktop\3D Videos\indian-railways-3d\assets\audio\new-voice\segment-08-fitted.wav'

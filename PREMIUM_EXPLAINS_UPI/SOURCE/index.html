@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="te" data-resolution="portrait" data-fps="30">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080,height=1920" />
+  <title>PREMIUM EXPLAINS — UPI పేమెంట్స్ ఎలా పనిచేస్తాయి?</title>
+  <script src="./assets/vendor/gsap.min.js"></script>
+  <style>
+    @font-face {
+      font-family: 'DocTelugu';
+      src: url('./assets/fonts/noto-sans-telugu.woff2') format('woff2');
+      font-style: normal;
+      font-weight: 100 900;
+      font-display: block;
+    }
+    :root {
+      --obsidian: #0a0b0e;
+      --navy: #0d1b2a;
+      --blue: #2979ff;
+      --gold: #d4af37;
+      --white: #f4f6f9;
+      --cyan: #38bdf8;
+      --emerald: #22c55e;
+      --font: 'DocTelugu', 'Segoe UI', Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: var(--obsidian);
+      color: var(--white);
+      font-family: var(--font);
+    }
+    #root {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 35%, #112238 0%, #0a0b0e 78%);
+    }
+    #world {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      display: block;
+      z-index: 1;
+    }
+    .vignette {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      background:
+        linear-gradient(180deg, rgba(10,11,14,0.52) 0%, transparent 22%, transparent 66%, rgba(10,11,14,0.82) 100%),
+        radial-gradient(ellipse at center, transparent 52%, rgba(10,11,14,0.55) 100%);
+    }
+    .top-brand {
+      position: absolute;
+      z-index: 5;
+      left: 64px;
+      top: 66px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      color: rgba(244,246,249,0.78);
+    }
+    .top-dot {
+      width: 10px;
+      height: 10px;
+      transform: rotate(45deg);
+      background: var(--gold);
+      box-shadow: 0 0 12px rgba(212,175,55,0.85);
+    }
+    .watermark {
+      position: absolute;
+      z-index: 8;
+      right: 54px;
+      bottom: 224px;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      color: rgba(212, 175, 55, 0.82);
+      text-shadow: 0 2px 10px rgba(0,0,0,0.85);
+      pointer-events: none;
+    }
+    #hud-layer {
+      position: absolute;
+      inset: 0;
+      z-index: 6;
+      pointer-events: none;
+    }
+    .hud-card {
+      position: absolute;
+      left: 86px;
+      right: 86px;
+      top: 170px;
+      opacity: 0;
+      padding: 26px 32px;
+      border-radius: 22px;
+      background: linear-gradient(135deg, rgba(13,27,42,0.84), rgba(10,11,14,0.86));
+      border: 1px solid rgba(212,175,55,0.34);
+      box-shadow: 0 22px 48px rgba(0,0,0,0.55);
+      backdrop-filter: blur(10px);
+    }
+    .hud-eyebrow {
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      color: var(--cyan);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .hud-title {
+      font-size: 40px;
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--white);
+    }
+    .hud-title .gold { color: var(--gold); }
+    .hud-title .blue { color: #6ba8ff; }
+    .hud-title .green { color: var(--emerald); }
+    .hud-sub {
+      margin-top: 10px;
+      font-size: 28px;
+      line-height: 1.38;
+      color: rgba(244,246,249,0.86);
+    }
+    .hud-list {
+      margin: 14px 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 28px;
+      font-weight: 600;
+    }
+    .hud-list li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: rgba(255,255,255,0.04);
+      border-left: 4px solid var(--gold);
+    }
+    #sub {
+      position: absolute;
+      z-index: 10;
+      left: 72px;
+      right: 72px;
+      top: 1375px;
+      text-align: center;
+      opacity: 0;
+      pointer-events: none;
+    }
+    #sub-text {
+      display: inline-block;
+      padding: 16px 28px;
+      border-radius: 18px;
+      background: rgba(10, 11, 14, 0.78);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+      font-size: 38px;
+      font-weight: 700;
+      line-height: 1.42;
+      color: var(--white);
+    }
+    #sub-text .em {
+      color: var(--gold);
+      font-weight: 800;
+    }
+    #endcard-host {
+      position: absolute;
+      inset: 0;
+      z-index: 9;
+      pointer-events: none;
+    }
+    #endcard-inner {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      padding-bottom: 140px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: radial-gradient(circle at center, rgba(13,27,42,0.82) 0%, rgba(10,11,14,0.97) 75%);
+    }
+    .end-mark {
+      width: 96px;
+      height: 96px;
+      margin-bottom: 34px;
+      transform: rotate(45deg);
+      border: 3px solid var(--gold);
+      background: rgba(13,27,42,0.75);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 36px rgba(212,175,55,0.35);
+    }
+    .end-mark-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+    .end-brand {
+      font-size: 54px;
+      font-weight: 800;
+      letter-spacing: 0.24em;
+      color: var(--white);
+      text-indent: 0.24em;
+    }
+    #endcard-line {
+      width: 280px;
+      height: 2px;
+      margin: 26px auto;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      transform-origin: center;
+      transform: scaleX(0);
+    }
+    .end-tagline {
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: 0.26em;
+      color: var(--gold);
+      text-indent: 0.26em;
+    }
+  </style>
+</head>
+<body>
+  <main id="root" data-composition-id="main" data-start="0" data-duration="90" data-width="1080" data-height="1920">
+    <canvas id="world" class="clip" data-start="0" data-duration="90" data-track-index="0" data-layout-allow-overflow aria-label="3D UPI Payment Documentary"></canvas>
+    <div class="vignette"></div>
+
+    <div class="top-brand" data-layout-ignore data-layout-allow-safe-zone>
+      <span class="top-dot"></span>
+      <span>PREMIUM EXPLAINS</span>
+    </div>
+
+    <div class="watermark" data-layout-ignore data-layout-allow-safe-zone>PREMIUM EXPLAINS</div>
+
+    <div id="hud-layer" data-layout-ignore>
+      <div id="hud-01" class="hud-card">
+        <div class="hud-eyebrow">FINTECH DOCUMENTARY</div>
+        <div class="hud-title">UPI పేమెంట్స్ <span class="gold">ఎలా పనిచేస్తాయి?</span></div>
+        <div class="hud-sub">ఒక్క ₹100 QR స్కాన్ వెనుక ఉన్న రియల్-టైమ్ వ్యవస్థ</div>
+      </div>
+
+      <div id="hud-03" class="hud-card">
+        <div class="hud-eyebrow">QR CODE ABSTRACTION</div>
+        <div class="hud-title">Virtual Payment Address (<span class="gold">UPI ID</span>)</div>
+        <div class="hud-sub">షాపు యజమాని: Sri Lakshmi Kirana · అకౌంట్ నంబర్ దాచబడింది</div>
+      </div>
+
+      <div id="hud-04" class="hud-card">
+        <div class="hud-eyebrow">TWO-FACTOR AUTHENTICATION</div>
+        <div class="hud-title"><span class="gold">₹100</span> · Device Binding + <span class="blue">UPI PIN</span></div>
+        <div class="hud-sub">ఎన్‌క్రిప్ట్ చేయబడిన అభ్యర్థన (PIN ఎక్కడా సేవ్ కాదు)</div>
+      </div>
+
+      <div id="hud-05" class="hud-card">
+        <div class="hud-eyebrow">STEP 01 · PAYER SIDE</div>
+        <div class="hud-title"><span class="blue">Payer PSP</span> Gateway</div>
+        <div class="hud-sub">మీ UPI యాప్ బ్యాంక్ ద్వారా సురక్షిత నెట్‌వర్క్ ప్రవేశం</div>
+      </div>
+
+      <div id="hud-06" class="hud-card">
+        <div class="hud-eyebrow">CORE INFRASTRUCTURE</div>
+        <div class="hud-title"><span class="gold">NPCI</span> Central Switch &amp; Mapper</div>
+        <div class="hud-sub">UPI ID ను అసలు బ్యాంకు ఖాతాకు అనుసంధానించే సెంట్రల్ హబ్</div>
+      </div>
+
+      <div id="hud-07" class="hud-card">
+        <div class="hud-eyebrow">STEP 02 · AUTHENTICATION</div>
+        <div class="hud-title"><span class="blue">Remitter Bank</span> (మీ బ్యాంక్)</div>
+        <div class="hud-sub">మీ UPI PIN ను కేవలం మీ బ్యాంక్ మాత్రమే సరిచూస్తుంది</div>
+      </div>
+
+      <div id="hud-08" class="hud-card">
+        <div class="hud-eyebrow">ACCOUNT DEBIT</div>
+        <div class="hud-title">మీ ఖాతా నుండి <span class="gold" id="debit-val">- ₹100</span></div>
+        <div class="hud-sub">బ్యాలెన్స్ నిర్ధారణ తర్వాత తక్షణ డెబిట్</div>
+      </div>
+
+      <div id="hud-09" class="hud-card">
+        <div class="hud-eyebrow">STEP 03 · INTERBANK ROUTING</div>
+        <div class="hud-title">NPCI <span class="gold">→</span> Beneficiary Bank</div>
+        <div class="hud-sub">డెబిట్ నిర్ధారణ షాపు యజమాని బ్యాంకుకు చేరుతుంది</div>
+      </div>
+
+      <div id="hud-10" class="hud-card">
+        <div class="hud-eyebrow">ACCOUNT CREDIT</div>
+        <div class="hud-title">షాపు ఖాతాలో <span class="green" id="credit-val">+ ₹100</span></div>
+        <div class="hud-sub">Beneficiary Bank ద్వారా రియల్-టైమ్ జమ</div>
+      </div>
+
+      <div id="hud-11" class="hud-card">
+        <div class="hud-eyebrow">INSTANT CONFIRMATION</div>
+        <div class="hud-title"><span class="green">✓</span> ఇరువైపులా తక్షణ నిర్ధారణ</div>
+        <div class="hud-sub">కస్టమర్ ఫోన్ &amp; షాపు సౌండ్‌బాక్స్‌లో వెంటనే సక్సెస్</div>
+      </div>
+
+      <div id="hud-12" class="hud-card">
+        <div class="hud-eyebrow">BEHIND THE SCENES</div>
+        <div class="hud-title"><span class="gold">RBI</span> Interbank Settlement</div>
+        <div class="hud-sub">కన్ఫర్మేషన్ వెంటనే వస్తుంది · బ్యాంకుల నెట్ సెటిల్‌మెంట్ RBI ఖాతాల ద్వారా జరుగుతుంది</div>
+      </div>
+
+      <div id="hud-13" class="hud-card">
+        <div class="hud-eyebrow">UPI SAFETY RULES</div>
+        <div class="hud-title">సురక్షిత UPI వినియోగం</div>
+        <ul class="hud-list">
+          <li>1. డబ్బు పంపడానికి మాత్రమే UPI PIN అవసరం</li>
+          <li>2. డబ్బు స్వీకరించడానికి PIN ఎప్పుడూ అడగరు</li>
+          <li>3. UPI PIN లేదా OTP ఎవరితోనూ పంచుకోవద్దు</li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="sub" class="clip" data-start="0" data-duration="90" data-track-index="2" data-layout-allow-caption-zone data-layout-allow-safe-zone>
+      <span id="sub-text"></span>
+    </div>
+
+    <div id="endcard-host" data-layout-ignore>
+      <div id="endcard-inner">
+        <div class="end-mark"><div class="end-mark-dot"></div></div>
+        <div class="end-brand">PREMIUM EXPLAINS</div>
+        <div id="endcard-line"></div>
+        <div class="end-tagline">UNDERSTAND BEYOND HEADLINES.</div>
+      </div>
+    </div>
+
+    <audio id="telugu-voiceover" class="clip" data-start="0" data-duration="90" data-track-index="4" data-volume="0.98" src="assets/audio/narration.mp3"></audio>
+    <audio id="doc-sound-design" class="clip" data-start="0" data-duration="90" data-track-index="5" data-volume="0.72" src="assets/audio/sound-design.wav"></audio>
+  </main>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

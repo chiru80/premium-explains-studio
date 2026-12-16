@@ -1,0 +1,10 @@
+{
+  "template": "map-network-documentary-v3",
+  "inspiredBy": ["3d-globe-network", "spotlight-map-flyover", "vox-halftone"],
+  "storyArc": ["GEOGRAPHIC_HOOK", "CORRIDOR_ZOOM", "BOTTLENECK_OR_HUB", "NETWORK_ARC", "CONCLUSION"],
+  "recommendedLighting": ["noir_maquette", "cool_datacenter", "golden_industrial_daylight"],
+  "recommendedCameras": ["aerial_shot", "top_down", "fly_through"],
+  "recommendedTransitions": ["obsidian", "shutter", "flash"],
+  "aspectRatios": ["1080x1920", "1920x1080"],
+  "avoid": ["ungrounded_floating_pins", "cluttered_map_labels"]
+}

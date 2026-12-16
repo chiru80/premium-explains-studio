@@ -1,0 +1,98 @@
+{
+  "schema": "premium-explains-scene-presets/1.0",
+  "brand": {
+    "name": "PREMIUM EXPLAINS",
+    "tagline": "UNDERSTAND BEYOND HEADLINES.",
+    "colors": {
+      "obsidian": "#101216",
+      "midnightNavy": "#142238",
+      "electricBlue": "#3B82F6",
+      "champagneGold": "#D6B779",
+      "warmWhite": "#F5F3EE",
+      "mutedGrey": "#9CA3AF"
+    },
+    "colorRule": "Real-world subjects retain authentic physical colors; brand colors govern typography, graphics, transitions, watermarks, and outros."
+  },
+  "presets": {
+    "opening_hook": {
+      "role": "Immediate curiosity hook (0.0s - 3.5s)",
+      "preferredLighting": "studio_product",
+      "camera": { "preset": "dolly_in", "fovFrom": 42, "fovTo": 36, "driftAmp": 0.015 },
+      "transition": { "mode": "obsidian", "duration": 0.24 },
+      "typeBudget": "One crisp corner pill + dynamic caption hook; unobstructed physical mystery subject.",
+      "pacingSec": [3.5, 7.5]
+    },
+    "main_documentary_scene": {
+      "role": "Grounded real-world location establishing context",
+      "preferredLighting": "golden_industrial_daylight",
+      "camera": { "preset": "wide_establishing", "fovFrom": 38, "fovTo": 34, "driftAmp": 0.02 },
+      "transition": { "mode": "shutter", "duration": 0.28 },
+      "typeBudget": "Small location stamp pill top-left; zero center dashboard clutter.",
+      "pacingSec": [4.5, 8.0]
+    },
+    "3d_object_explanation": {
+      "role": "Single hero machine/device focal demonstration",
+      "preferredLighting": "studio_softbox_engineering",
+      "camera": { "preset": "product_orbit", "fovFrom": 34, "fovTo": 30, "driftAmp": 0.012 },
+      "transition": { "mode": "flash", "duration": 0.22 },
+      "typeBudget": "Short object title + single key technical value cleanly clear of caption band.",
+      "pacingSec": [4.5, 7.5]
+    },
+    "technical_cutaway": {
+      "role": "Cross-section internals (turbines, silicon core, transformers, bank ledger)",
+      "preferredLighting": "studio_softbox_engineering",
+      "camera": { "preset": "macro_telephoto", "fovFrom": 28, "fovTo": 24, "driftAmp": 0.008 },
+      "transition": { "mode": "shutter", "duration": 0.26 },
+      "typeBudget": "Minimal projected callouts or tabular numeric pill; highlight internal physical motion.",
+      "pacingSec": [4.5, 8.0]
+    },
+    "geographic_visualization": {
+      "role": "National grids, railway routes, regional flows, globe networks",
+      "preferredLighting": "cool_datacenter",
+      "camera": { "preset": "aerial_tracking", "fovFrom": 40, "fovTo": 35, "driftAmp": 0.015 },
+      "transition": { "mode": "iris", "duration": 0.28 },
+      "typeBudget": "Accurate geographic silhouette + minimal hub labels + smooth conduit energy flow.",
+      "pacingSec": [4.5, 7.5]
+    },
+    "data_visualization": {
+      "role": "Ranked charts, growth curves, efficiency comparisons, stats",
+      "preferredLighting": "studio_product",
+      "camera": { "preset": "locked_editorial", "fovFrom": 35, "fovTo": 35, "driftAmp": 0.004 },
+      "transition": { "mode": "shutter", "duration": 0.24 },
+      "typeBudget": "Tabular numeric hierarchy (`clamp(1,4)` labels max) using InfographicSystem.",
+      "pacingSec": [4.0, 8.0]
+    },
+    "comparison_scene": {
+      "role": "Contrast before/after, Q&A vs Agent, High-V vs Low-V, old vs new",
+      "preferredLighting": "studio_softbox_engineering",
+      "camera": { "preset": "split_pan", "fovFrom": 39, "fovTo": 37, "driftAmp": 0.01 },
+      "transition": { "mode": "flash", "duration": 0.22 },
+      "typeBudget": "Symmetric two-column contrast or animated comparison wipe line.",
+      "pacingSec": [5.0, 9.0]
+    },
+    "dramatic_transition": {
+      "role": "Risk reveal, failure warning, urgent tension pivot",
+      "preferredLighting": "warm_shop",
+      "camera": { "preset": "punch_in", "fovFrom": 40, "fovTo": 34, "driftAmp": 0.025 },
+      "transition": { "mode": "flash", "duration": 0.20 },
+      "typeBudget": "Amber/crimson risk highlight + masked privacy tags (zero real PII).",
+      "pacingSec": [3.5, 6.5]
+    },
+    "conclusion": {
+      "role": "Takeaway reflection, human-in-the-loop insight, interactive audience CTA",
+      "preferredLighting": "golden_industrial_daylight",
+      "camera": { "preset": "slow_pullback", "fovFrom": 36, "fovTo": 42, "driftAmp": 0.015 },
+      "transition": { "mode": "obsidian", "duration": 0.30 },
+      "typeBudget": "Focused Telugu takeaway or YES/NO poll cleanly centered above caption band.",
+      "pacingSec": [4.5, 7.5]
+    },
+    "brand_outro": {
+      "role": "Closing signature brand lock (final 2.0s - 3.0s)",
+      "preferredLighting": "studio_softbox_engineering",
+      "camera": { "preset": "locked_editorial", "fovFrom": 40, "fovTo": 40, "driftAmp": 0 },
+      "transition": { "mode": "obsidian", "duration": 0.35 },
+      "typeBudget": "Circular PE emblem, gold hairline, PREMIUM EXPLAINS, UNDERSTAND BEYOND HEADLINES.",
+      "pacingSec": [2.0, 3.2]
+    }
+  }
+}

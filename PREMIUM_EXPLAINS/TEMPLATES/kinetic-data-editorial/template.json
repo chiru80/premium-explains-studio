@@ -1,0 +1,10 @@
+{
+  "template": "kinetic-data-editorial-v3",
+  "inspiredBy": ["swiss-kinetic", "stat-chart-race", "lemmino-noir-dossier", "coldfusion-empire"],
+  "storyArc": ["PARADOX_HOOK", "KEY_METRIC", "COMPARATIVE_EVIDENCE", "TURNING_POINT", "VERDICT"],
+  "recommendedLighting": ["noir_maquette", "studio_product"],
+  "recommendedCameras": ["dolly_in", "macro_closeup", "dolly_out"],
+  "recommendedTransitions": ["shutter", "flash", "obsidian"],
+  "aspectRatios": ["1080x1920", "1920x1080"],
+  "avoid": ["repetitive_card_boxes", "text_overlap_above_32pct"]
+}

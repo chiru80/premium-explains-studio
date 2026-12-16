@@ -1,0 +1,235 @@
+1
+00:00:00,000 --> 00:00:00,887
+Meeru switch on
+
+2
+00:00:00,887 --> 00:00:02,229
+cheyagane… kshanallo mee
+
+3
+00:00:02,229 --> 00:00:03,759
+intlo light velugutundi.
+
+4
+00:00:04,049 --> 00:00:04,965
+Kani aa vidyut
+
+5
+00:00:04,965 --> 00:00:05,712
+mee intiki
+
+6
+00:00:05,712 --> 00:00:06,837
+ela cherutundi?
+
+7
+00:00:07,185 --> 00:00:08,311
+Ee prayanam modalayyedi
+
+8
+00:00:08,311 --> 00:00:10,320
+vidyut utpatti kendrallo.
+
+9
+00:00:10,628 --> 00:00:11,678
+Boggu, neeru, gali
+
+10
+00:00:11,678 --> 00:00:13,354
+vanti shakti vanarulatho
+
+11
+00:00:13,354 --> 00:00:15,065
+turbinelu tirugutayi.
+
+12
+00:00:15,355 --> 00:00:16,380
+Generatorlu vidyutnu
+
+13
+00:00:16,380 --> 00:00:17,750
+utpatti chestayi.
+
+14
+00:00:18,068 --> 00:00:19,322
+Doora prantalaku pampe
+
+15
+00:00:19,322 --> 00:00:21,054
+mundu, transformerlu vidyut
+
+16
+00:00:21,054 --> 00:00:22,180
+voltage-nu chala
+
+17
+00:00:22,180 --> 00:00:23,634
+ekkuvaga penchutayi.
+
+18
+00:00:23,872 --> 00:00:25,321
+Endukante adhika voltage-tho
+
+19
+00:00:25,321 --> 00:00:26,449
+ade vidyut shaktini
+
+20
+00:00:26,449 --> 00:00:28,885
+takkuva current-tho pampavachu.
+
+21
+00:00:29,066 --> 00:00:30,369
+Dantho wirelalo shakti
+
+22
+00:00:30,369 --> 00:00:31,924
+nashtam taggutundi.
+
+23
+00:00:32,182 --> 00:00:33,315
+Bhari vidyut linelu,
+
+24
+00:00:33,315 --> 00:00:36,027
+sub-stationlu kalisi deshavyaptanga
+
+25
+00:00:36,027 --> 00:00:38,566
+anusandhanamaina grid-nu erparustayi.
+
+26
+00:00:38,824 --> 00:00:40,152
+Mee prantaniki daggaraga
+
+27
+00:00:40,152 --> 00:00:41,952
+unna sub-stationlalo voltage-nu
+
+28
+00:00:41,952 --> 00:00:43,772
+dashalavariga taggistaru.
+
+29
+00:00:43,969 --> 00:00:45,458
+Akkadi nunchi vidyut
+
+30
+00:00:45,458 --> 00:00:46,548
+medium voltage pampini
+
+31
+00:00:46,548 --> 00:00:48,153
+linela dwara pattanalu,
+
+32
+00:00:48,153 --> 00:00:49,754
+gramalaku cherutundi.
+
+33
+00:00:49,975 --> 00:00:51,050
+Mee veedhilo kanipinche
+
+34
+00:00:51,050 --> 00:00:53,136
+distribution transformer voltage-nu
+
+35
+00:00:53,136 --> 00:00:54,216
+inti viniyoganiki
+
+36
+00:00:54,216 --> 00:00:55,765
+anuvuga taggistundi.
+
+37
+00:00:55,975 --> 00:00:57,792
+Sadharana gruha single-phase
+
+38
+00:00:57,792 --> 00:00:59,830
+sarafaralo voltage sumaru
+
+39
+00:00:59,830 --> 00:01:01,480
+230 voltlu untundi.
+
+40
+00:01:01,694 --> 00:01:03,189
+Tharvatha service line,
+
+41
+00:01:03,189 --> 00:01:04,672
+meter, inti electrical
+
+42
+00:01:04,672 --> 00:01:05,707
+wiring dwara vidyut
+
+43
+00:01:05,707 --> 00:01:07,515
+mee intiki cherutundi.
+
+44
+00:01:07,721 --> 00:01:08,364
+Meeru switch on
+
+45
+00:01:08,364 --> 00:01:10,571
+chesinappudu circuit poorthavutundi.
+
+46
+00:01:10,786 --> 00:01:12,147
+Current pravahinchi
+
+47
+00:01:12,147 --> 00:01:13,170
+bulb velugutundi.
+
+48
+00:01:13,356 --> 00:01:15,294
+Ayithe gurtunchukondi… vidyut
+
+49
+00:01:15,294 --> 00:01:16,513
+linelu, transformerlanu
+
+50
+00:01:16,513 --> 00:01:17,908
+eppudu takakandi.
+
+51
+00:01:18,105 --> 00:01:18,959
+Vidyut panulanu
+
+52
+00:01:18,959 --> 00:01:20,385
+nipunulake vadileyandi.
+
+53
+00:01:20,617 --> 00:01:21,576
+Oka switch venuka
+
+54
+00:01:21,576 --> 00:01:22,312
+inta pedda
+
+55
+00:01:22,312 --> 00:01:23,366
+vyavastha undi.
+
+56
+00:01:23,571 --> 00:01:23,937
+Ide mana
+
+57
+00:01:23,937 --> 00:01:25,355
+vidyut prayanam.
+
+58
+00:01:25,558 --> 00:01:27,042
+Marinni vishayala kosam…
+
+59
+00:01:27,042 --> 00:01:29,292
+Premium Explains.

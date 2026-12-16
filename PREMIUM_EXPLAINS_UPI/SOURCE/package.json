@@ -1,0 +1,9 @@
+{
+  "name": "premium-explains-upi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "hyperframes check --json",
+    "render": "hyperframes render . -o ../RENDER/PREMIUM_EXPLAINS_UPI_FINAL.mp4 -f 30 -q delivery"
+  }
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "scene": "01",
+    "windowStart": 0.0,
+    "windowEnd": 7.0,
+    "voiceStart": 0.14,
+    "voiceEnd": 6.801,
+    "tempo": 1.077
+  },
+  {
+    "scene": "02",
+    "windowStart": 7.0,
+    "windowEnd": 11.4,
+    "voiceStart": 7.14,
+    "voiceEnd": 10.225,
+    "tempo": 1.0
+  },
+  {
+    "scene": "03",
+    "windowStart": 11.4,
+    "windowEnd": 19.0,
+    "voiceStart": 11.54,
+    "voiceEnd": 18.804,
+    "tempo": 1.039
+  },
+  {
+    "scene": "04",
+    "windowStart": 19.0,
+    "windowEnd": 25.0,
+    "voiceStart": 19.14,
+    "voiceEnd": 24.803,
+    "tempo": 1.014
+  },
+  {
+    "scene": "05",
+    "windowStart": 25.0,
+    "windowEnd": 32.0,
+    "voiceStart": 25.14,
+    "voiceEnd": 31.806,
+    "tempo": 1.22
+  },
+  {
+    "scene": "06",
+    "windowStart": 32.0,
+    "windowEnd": 38.0,
+    "voiceStart": 32.14,
+    "voiceEnd": 37.809,
+    "tempo": 1.02
+  },
+  {
+    "scene": "07",
+    "windowStart": 38.0,
+    "windowEnd": 44.0,
+    "voiceStart": 38.14,
+    "voiceEnd": 42.799,
+    "tempo": 1.0
+  },
+  {
+    "scene": "08",
+    "windowStart": 44.0,
+    "windowEnd": 50.0,
+    "voiceStart": 44.14,
+    "voiceEnd": 49.509,
+    "tempo": 1.0
+  },
+  {
+    "scene": "09",
+    "windowStart": 50.0,
+    "windowEnd": 57.0,
+    "voiceStart": 50.14,
+    "voiceEnd": 55.814,
+    "tempo": 1.0
+  },
+  {
+    "scene": "10",
+    "windowStart": 57.0,
+    "windowEnd": 63.0,
+    "voiceStart": 57.14,
+    "voiceEnd": 62.623,
+    "tempo": 1.0
+  },
+  {
+    "scene": "11",
+    "windowStart": 63.0,
+    "windowEnd": 69.0,
+    "voiceStart": 63.14,
+    "voiceEnd": 68.809,
+    "tempo": 1.035
+  },
+  {
+    "scene": "12",
+    "windowStart": 69.0,
+    "windowEnd": 75.5,
+    "voiceStart": 69.14,
+    "voiceEnd": 75.04,
+    "tempo": 1.0
+  },
+  {
+    "scene": "13",
+    "windowStart": 75.5,
+    "windowEnd": 82.6,
+    "voiceStart": 75.64,
+    "voiceEnd": 82.398,
+    "tempo": 1.168
+  },
+  {
+    "scene": "14",
+    "windowStart": 82.6,
+    "windowEnd": 89.5,
+    "voiceStart": 82.74,
+    "voiceEnd": 89.297,
+    "tempo": 1.216
+  }
+]

@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "video_inspected": "C:\\Users\\HP\\Desktop\\3D Videos\\PREMIUM_EXPLAINS_ELECTRICITY\\RENDER\\PREMIUM_EXPLAINS_ELECTRICITY_FINAL.mp4",
+  "scenes_inspected": 14,
+  "approved_count": 14,
+  "needs_human_review": [],
+  "contact_sheets": {
+    "midscenes": "C:\\Users\\HP\\Desktop\\3D Videos\\PREMIUM_EXPLAINS_ELECTRICITY\\RENDER\\sync_validation\\contact_sheet_midscenes.jpg",
+    "boundaries": "C:\\Users\\HP\\Desktop\\3D Videos\\PREMIUM_EXPLAINS_ELECTRICITY\\RENDER\\sync_validation\\contact_sheet_boundaries.jpg"
+  },
+  "scenes": [
+    {
+      "scene_id": "01",
+      "start_time": 0.0,
+      "end_time": 6.933333,
+      "narration_text": "మీరు స్విచ్ ఆన్ చేయగానే… క్షణాల్లో మీ ఇంట్లో లైట్ వెలుగుతుంది. కానీ ఆ విద్యుత్ మీ ఇంటికి ఎలా చేరుతుంది?",
+      "main_subject": "Modular wall switch and pendant LED light bulb inside Indian living room",
+      "subject_action": "Wall switch toggles ON and immediately illuminates the pendant bulb across the room",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 1.0,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "02",
+      "start_time": 6.933333,
+      "end_time": 10.4,
+      "narration_text": "ఈ ప్రయాణం మొదలయ్యేది విద్యుత్ ఉత్పత్తి కేంద్రాల్లో.",
+      "main_subject": "Large-scale Indian thermal power station with cooling towers, boiler truss, and switchyard",
+      "subject_action": "Aerial glide over cooling towers venting soft vapor beside boiler house and outgoing gantry",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 1.0,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "03",
+      "start_time": 10.4,
+      "end_time": 17.833333,
+      "narration_text": "బొగ్గు, నీరు, గాలి వంటి శక్తి వనరులతో టర్బైన్లు తిరుగుతాయి. జనరేటర్లు విద్యుత్‌ను ఉత్పత్తి చేస్తాయి.",
+      "main_subject": "Multi-stage rotating turbine blades mechanically coupled via steel shaft to copper-stator synchronous generator",
+      "subject_action": "Beat 03_a close-up on spinning turbine blades driven by steam; Beat 03_b tracks along coupled shaft to generator copper coils producing AC output",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 1.0,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "04",
+      "start_time": 17.833333,
+      "end_time": 23.666667,
+      "narration_text": "దూర ప్రాంతాలకు పంపే ముందు, ట్రాన్స్‌ఫార్మర్లు విద్యుత్ వోల్టేజ్‌ను చాలా ఎక్కువగా పెంచుతాయి.",
+      "main_subject": "Cutaway step-up transformer with laminated iron core, LV/HV copper windings, and tall porcelain bushings",
+      "subject_action": "Magnetic flux links low-voltage brass primary turns to high-turn copper secondary coils feeding 400 kV HV bushings",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 1.0,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "05",
+      "start_time": 23.666667,
+      "end_time": 31.966667,
+      "narration_text": "ఎందుకంటే అధిక వోల్టేజ్‌తో అదే విద్యుత్ శక్తిని తక్కువ కరెంట్‌తో పంపవచ్చు. దాంతో వైర్లలో శక్తి నష్టం తగ్గుతుంది.",
+      "main_subject": "Steel lattice 400 kV transmission towers with glass insulator strings and sagging conductors",
+      "subject_action": "Aerial tracking flight alongside high-voltage conductors carrying directional energy pulses with low current loss",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 1.0,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "06",
+      "start_time": 31.966667,
+      "end_time": 38.633333,
+      "narration_text": "భారీ విద్యుత్ లైన్లు, సబ్‌స్టేషన్లు కలిసి దేశవ్యాప్తంగా అనుసంధానమైన గ్రిడ్‌ను ఏర్పరుస్తాయి.",
+      "main_subject": "Architectural 3D map of India's interconnected regional synchronous grid and substation hubs",
+      "subject_action": "Energy packets flow across northern, western, eastern, north-eastern, and southern transmission arcs",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 1.0,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "07",
+      "start_time": 38.633333,
+      "end_time": 43.8,
+      "narration_text": "మీ ప్రాంతానికి దగ్గరగా ఉన్న సబ్‌స్టేషన్లలో వోల్టేజ్‌ను దశలవారీగా తగ్గిస్తారు.",
+      "main_subject": "Outdoor receiving substation switchyard with lattice steel gantries, SF6 breaker columns, cascaded step-down transformers, and SCADA voltage stage readout",
+      "subject_action": "Sweeping tracking shot moving past 400 kV breakers and twin cooling-fan step-down transformers as live power pulses and SCADA meter step voltage down from 400/220 kV -> 132 kV -> 33/11 kV",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 1.0,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "08",
+      "start_time": 43.8,
+      "end_time": 49.8,
+      "narration_text": "అక్కడి నుంచి విద్యుత్ మీడియం వోల్టేజ్ పంపిణీ లైన్ల ద్వారా పట్టణాలు, గ్రామాలకు చేరుతుంది.",
+      "main_subject": "Medium-voltage 11 kV concrete distribution poles, crossarm braces, streetlights, and town homes",
+      "subject_action": "Elevated tracking shot following energized 11 kV distribution lines down a yellow-striped road into an Indian town",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 1.0,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "09",
+      "start_time": 49.8,
+      "end_time": 55.8,
+      "narration_text": "మీ వీధిలో కనిపించే డిస్ట్రిబ్యూషన్ ట్రాన్స్‌ఫార్మర్ వోల్టేజ్‌ను ఇంటి వినియోగానికి అనువుగా తగ్గిస్తుంది.",
+      "main_subject": "Twin-pole H-frame street distribution transformer on Indian neighborhood corner stepping 11 kV down to 230 V home cable",
+      "subject_action": "Camera sweeps from street context into H-frame transformer as 11 kV overhead lines feed DO fuses & transformer and 230 V power flows out to nearby house",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 1.0,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "10",
+      "start_time": 55.8,
+      "end_time": 61.5,
+      "narration_text": "సాధారణ గృహ సింగిల్-ఫేజ్ సరఫరాలో వోల్టేజ్ సుమారు 230 వోల్ట్లు ఉంటుంది.",
+      "main_subject": "Single-phase 230V 50Hz domestic supply schematic showing Phase, Neutral, and Earth",
+      "subject_action": "Animated energy dots travel along Phase (L) and Neutral (N) conductors beside APPROX. 230 VOLTS display",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 1.0,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "11",
+      "start_time": 61.5,
+      "end_time": 67.533333,
+      "narration_text": "తర్వాత సర్వీస్ లైన్, మీటర్, ఇంటి ఎలక్ట్రికల్ వైరింగ్ ద్వారా విద్యుత్ మీ ఇంటికి చేరుతుంది.",
+      "main_subject": "Connected overhead service drop, weatherhead conduit, smart digital kWh meter, sequential MCB panel, and color-coded cutaway home wiring",
+      "subject_action": "Power pulses travel down the service drop through the weatherhead conduit into the smart kWh meter, snap 5 MCB breakers ON sequentially, and race up color-coded home wiring conduits",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 1.0,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "12",
+      "start_time": 67.533333,
+      "end_time": 73.2,
+      "narration_text": "మీరు స్విచ్ ఆన్ చేసినప్పుడు సర్క్యూట్ పూర్తవుతుంది. కరెంట్ ప్రవహించి బల్బు వెలుగుతుంది.",
+      "main_subject": "Wall switch, glowing golden circuit conduit, and pendant LED bulb illuminating home",
+      "subject_action": "Beat 12_a switch flips ON completing glowing golden conduit circuit; Beat 12_b current reaches bulb and warmly illuminates the living room",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 1.0,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "13",
+      "start_time": 73.2,
+      "end_time": 80.433333,
+      "narration_text": "అయితే గుర్తుంచుకోండి… విద్యుత్ లైన్లు, ట్రాన్స్‌ఫార్మర్లను ఎప్పుడూ తాకకండి. విద్యుత్ పనులను నిపుణులకే వదిలేయండి.",
+      "main_subject": "Live overhead HV lines, fenced transformer bay with DANGER DO NOT TOUCH barrier, pulsing warning beacon, and lineman PPE stand",
+      "subject_action": "Beat 13_a frames live HV lines & fenced transformer with pulsing beacon & DANGER sign; Beat 13_b pans onto certified lineman helmet, insulated gloves & experts-only panel",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 1.0,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "14",
+      "start_time": 80.433333,
+      "end_time": 90.0,
+      "narration_text": "ఒక స్విచ్ వెనుక ఇంత పెద్ద వ్యవస్థ ఉంది. ఇదే మన విద్యుత్ ప్రయాణం. మరిన్ని విషయాల కోసం… ప్రీమియం ఎక్స్‌ప్లెయిన్స్.",
+      "main_subject": "Warm illuminated home room transitioning cleanly to PREMIUM EXPLAINS circular logo endcard",
+      "subject_action": "Beat 14_a/14_b pull back inside illuminated home; Beat 14_c reveals PREMIUM EXPLAINS circular logo & tagline on exact closing phrase",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 1.0,
+      "flags": [],
+      "validation_status": "approved"
+    }
+  ]
+}
