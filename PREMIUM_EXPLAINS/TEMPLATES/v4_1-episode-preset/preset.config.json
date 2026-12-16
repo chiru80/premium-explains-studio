@@ -1,0 +1,59 @@
+{
+  "engineVersion": "4.1.0",
+  "status": "DEFAULT_PRODUCTION_ENGINE",
+  "brand": {
+    "name": "PREMIUM EXPLAINS",
+    "tagline": "UNDERSTAND BEYOND HEADLINES.",
+    "tokensPath": "../../DESIGN_SYSTEM/DESIGN_TOKENS.json",
+    "watermarkPosition": "bottom-right",
+    "endcardMinHoldSec": 2.4
+  },
+  "video": {
+    "defaultAspect": "9:16",
+    "portrait": { "width": 1080, "height": 1920, "fps": 30 },
+    "landscape": { "width": 1920, "height": 1080, "fps": 30 },
+    "codec": "h264",
+    "audioCodec": "aac",
+    "quality": "high",
+    "safeZones": {
+      "editorial": { "leftMinPx": 145, "rightMaxPx": 785, "topMinPx": 160, "bottomMaxPx": 1200 },
+      "subtitle": { "topPx": 1120, "leftPx": 145, "widthPx": 635, "minFontPx": 28, "defaultFontPx": 40 }
+    }
+  },
+  "audio": {
+    "preserveOriginalTempo": 1.0,
+    "targetLUFS": -14.0,
+    "truePeakDBTP": -1.5,
+    "sampleRateHz": 48000,
+    "teluguAlignment": {
+      "primaryMethod": "torchaudio-mms-fa-telugu-ctc",
+      "module": "../../ENGINE/sync/audio_analyzer.py",
+      "minMeanWordProb": 0.45,
+      "minSingleWordProb": 0.25,
+      "fallbackMode": "sentence",
+      "fontFamily": "Noto Sans Telugu"
+    }
+  },
+  "threejs": {
+    "rendererModule": "../../ENGINE/three/cinematic-renderer.js",
+    "materialsModule": "../../ENGINE/materials/pbr-materials.js",
+    "lightingModule": "../../ENGINE/lighting/lighting-presets.js",
+    "cameraModule": "../../ENGINE/camera/continuous-rig.js",
+    "shadersModule": "../../ENGINE/three/cinema-shaders.js",
+    "templateSelector": "../../ENGINE/templates/template-selector.js",
+    "scenePresets": "../../DESIGN_SYSTEM/SCENE_PRESETS.json",
+    "optimizationsV41": [
+      "Per-stage visibility culling (stageX.visible with +/-0.45s transition cushion)",
+      "Skip Canvas2D draw & tex.needsUpdate when parent stage is hidden",
+      "Shared MeshPhysicalMaterial instances across repeated studio props",
+      "Pre-compile scene shaders once via renderer.compile(scene, camera)",
+      "Skip Three.js renderFrame once brand-endcard reaches opacity=1.0"
+    ]
+  },
+  "qaGates": [
+    "node ENGINE/quality-control/scene-qa-gate.mjs",
+    "npx hyperframes check . --json (0 errors, 0 warnings across lint, runtime, layout, contrast, craft, audio)",
+    "ffmpeg blackdetect & freezedetect + loudnorm validation",
+    "Multi-scene MP4 contact sheet visual inspection"
+  ]
+}

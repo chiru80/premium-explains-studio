@@ -257,6 +257,150 @@ def try_whisperx_align(
         return {"available": False, "reason": str(exc)}
 
 
+def try_mms_fa_align(
+    wav_path: Path,
+    scenes: list[dict[str, Any]],
+    min_word_prob: float = 0.35,
+    min_island_prob: float = 0.45,
+) -> dict[str, Any]:
+    """Run free local torchaudio.pipelines.MMS_FA forced phoneme alignment on Telugu speech."""
+    try:
+        import torch
+        import torchaudio
+    except Exception as exc:
+        return {"available": False, "reason": f"torch/torchaudio unavailable: {exc}"}
+
+    indep_vowels = {
+        "\u0c05": "a", "\u0c06": "a", "\u0c07": "i", "\u0c08": "i",
+        "\u0c09": "u", "\u0c0a": "u", "\u0c0b": "ru", "\u0c0e": "e",
+        "\u0c0f": "e", "\u0c10": "ai", "\u0c12": "o", "\u0c13": "o", "\u0c14": "au",
+    }
+    consonants = {
+        "\u0c15": "k", "\u0c16": "kh", "\u0c17": "g", "\u0c18": "gh", "\u0c19": "ng",
+        "\u0c1a": "c", "\u0c1b": "ch", "\u0c1c": "j", "\u0c1d": "jh", "\u0c1e": "ny",
+        "\u0c1f": "t", "\u0c20": "th", "\u0c21": "d", "\u0c22": "dh", "\u0c23": "n",
+        "\u0c24": "t", "\u0c25": "th", "\u0c26": "d", "\u0c27": "dh", "\u0c28": "n",
+        "\u0c2a": "p", "\u0c2b": "ph", "\u0c2c": "b", "\u0c2d": "bh", "\u0c2e": "m",
+        "\u0c2f": "y", "\u0c30": "r", "\u0c31": "r", "\u0c32": "l", "\u0c33": "l",
+        "\u0c35": "v", "\u0c36": "sh", "\u0c37": "sh", "\u0c38": "s", "\u0c39": "h",
+    }
+    matras = {
+        "\u0c3e": "a", "\u0c3f": "i", "\u0c40": "i", "\u0c41": "u", "\u0c42": "u",
+        "\u0c43": "ru", "\u0c46": "e", "\u0c47": "e", "\u0c48": "ai",
+        "\u0c4a": "o", "\u0c4b": "o", "\u0c4c": "au",
+    }
+    loan_map = {"ఏఐ": "ai", "ఏఐని": "aini", "ఏఐకి": "aiki", "ఏఐతో": "aito"}
+
+    def to_uroman(word: str) -> str:
+        clean = re.sub(r"[.,…—?!\-\"'()]", "", word).strip()
+        if clean in loan_map:
+            return loan_map[clean]
+        out: list[str] = []
+        chars = [c for c in clean if c not in ("\u200c", "\u200d")]
+        i = 0
+        while i < len(chars):
+            ch = chars[i]
+            if ch in indep_vowels:
+                out.append(indep_vowels[ch])
+                i += 1
+            elif ch in consonants:
+                base = consonants[ch]
+                nxt = chars[i + 1] if i + 1 < len(chars) else ""
+                if nxt == "\u0c4d":
+                    out.append(base)
+                    i += 2
+                elif nxt in matras:
+                    out.append(base + matras[nxt])
+                    i += 2
+                else:
+                    out.append(base + "a")
+                    i += 1
+            elif ch == "\u0c02":
+                out.append("m")
+                i += 1
+            elif ch == "\u0c03":
+                out.append("h")
+                i += 1
+            elif ch == "\u0c01":
+                out.append("n")
+                i += 1
+            elif "a" <= ch.lower() <= "z" or ch == "'":
+                out.append(ch.lower())
+                i += 1
+            else:
+                i += 1
+        res = re.sub(r"[^a-z']", "", "".join(out))
+        return res or "a"
+
+    try:
+        bundle = torchaudio.pipelines.MMS_FA
+        model = bundle.get_model().eval()
+        tokenizer = bundle.get_tokenizer()
+        aligner = bundle.get_aligner()
+        with wave.open(str(wav_path), "rb") as w:
+            sr = w.getframerate()
+            nch = w.getnchannels()
+            raw = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
+            if nch == 2:
+                raw = raw.reshape(-1, 2).mean(axis=1)
+        waveform = torch.from_numpy(raw).unsqueeze(0)
+        if sr != 16000:
+            waveform = torchaudio.functional.resample(waveform, sr, 16000)
+        total_sec = waveform.shape[1] / 16000.0
+
+        aligned_scenes = 0
+        fallback_scenes = 0
+        with torch.inference_mode():
+            for sc in scenes:
+                st = float(sc.get("voice_start", sc.get("start_time", 0.0)))
+                en = float(sc.get("voice_end", sc.get("end_time", total_sec)))
+                pad_s = max(0.0, st - 0.12)
+                pad_e = min(total_sec, en + 0.12)
+                chunk = waveform[:, int(pad_s * 16000):int(pad_e * 16000)]
+                words = [w for w in sc.get("narration_text", "").split() if w]
+                if chunk.shape[1] < 400 or not words:
+                    continue
+                emission, _ = model(chunk)
+                frame_dur = (pad_e - pad_s) / max(1, emission.shape[1])
+                uroman_words = [to_uroman(w) for w in words]
+                spans_list = aligner(emission[0], tokenizer(uroman_words))
+                word_entries = []
+                scores = []
+                for w_orig, spans in zip(words, spans_list):
+                    if not spans:
+                        word_entries.append({"word": w_orig, "start": st, "end": en, "score": 0.0, "confidence": "low"})
+                        scores.append(0.0)
+                        continue
+                    ws = max(round(st - 0.02, 3), round(pad_s + spans[0].start * frame_dur, 3))
+                    we = min(round(en + 0.04, 3), max(ws + 0.04, round(pad_s + spans[-1].end * frame_dur, 3)))
+                    sc_val = float(sum(sp.score for sp in spans) / len(spans))
+                    scores.append(sc_val)
+                    word_entries.append({
+                        "word": w_orig,
+                        "start": ws,
+                        "end": we,
+                        "score": round(sc_val, 3),
+                        "confidence": "high" if sc_val >= min_word_prob else "low",
+                    })
+                mean_p = float(np.mean(scores)) if scores else 0.0
+                if mean_p >= min_island_prob and min(scores, default=0.0) >= 0.25:
+                    sc["mms_fa_words"] = word_entries
+                    sc["alignment_mode"] = "ctc_word_verified"
+                    aligned_scenes += 1
+                else:
+                    sc["alignment_mode"] = "sentence_fallback"
+                    sc["needs_review"] = True
+                    fallback_scenes += 1
+        return {
+            "available": True,
+            "model": "torchaudio.pipelines.MMS_FA (ctc_alignment_mling_uroman)",
+            "aligned_scenes": aligned_scenes,
+            "fallback_scenes": fallback_scenes,
+        }
+    except Exception as exc:
+        return {"available": False, "reason": str(exc)}
+
+
 def run_faster_whisper_vad(wav_path: Path) -> dict[str, Any]:
     """Run faster-whisper VAD/segmentation for speech-boundary verification (ignoring noisy ASR text)."""
     try:
@@ -454,6 +598,10 @@ def analyze_audio(
                     sc["whisperx_partial"] = True
                     sc["needs_review"] = True
 
+    mms_fa_status: dict[str, Any] = {"available": False, "skipped": True}
+    if not whisperx_status.get("available") and scenes:
+        mms_fa_status = try_mms_fa_align(wav_path, scenes)
+
     vad_status: dict[str, Any] = {"available": False, "skipped": not use_faster_whisper}
     if use_faster_whisper:
         vad_status = run_faster_whisper_vad(wav_path)
@@ -476,6 +624,7 @@ def analyze_audio(
             "speech_island_count": len(islands),
         },
         "whisperx": {k: v for k, v in whisperx_status.items() if k != "result"},
+        "mms_fa": mms_fa_status,
         "faster_whisper_vad": vad_status,
         "silences": silences,
         "speech_islands": islands,

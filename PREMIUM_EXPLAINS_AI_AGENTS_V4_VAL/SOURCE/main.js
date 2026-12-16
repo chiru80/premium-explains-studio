@@ -100,10 +100,10 @@ const initPromise = (async () => {
     },
     {
       start: s04.start_time, end: s04.end_time,
-      posPoints: [[-0.16, 1.22, 1.72], [0.02, 1.18, 1.56], [0.12, 1.16, 1.48]],
-      lookPoints: [[0.0, 1.15, -0.22], [0.02, 1.15, -0.22], [0.04, 1.14, -0.22]],
-      fovStart: 38, fovEnd: 36,
-      lighting: 'warm_interior', focus: [0, 1.0, 0], focusRadius: 2.6,
+      posPoints: [[-0.08, 1.19, 2.28], [0.0, 1.17, 2.20], [0.05, 1.16, 2.15]],
+      lookPoints: [[0.0, 1.15, -0.22], [0.0, 1.15, -0.22], [0.02, 1.15, -0.22]],
+      fovStart: 41, fovEnd: 39,
+      lighting: 'warm_interior', focus: [0, 1.0, 0], focusRadius: 2.8,
     },
     {
       start: s05.start_time, end: s05.end_time,
@@ -121,16 +121,16 @@ const initPromise = (async () => {
     },
     {
       start: s07.start_time, end: s07.end_time,
-      posPoints: [[-0.28, 1.24, 1.56], [0.06, 1.18, 1.36], [0.24, 1.14, 1.28]],
+      posPoints: [[-0.10, 1.24, 2.28], [0.00, 1.18, 2.16], [0.04, 1.15, 2.10]],
       lookPoints: [[0.0, 1.14, -0.22], [0.0, 1.14, -0.22], [0.0, 1.14, -0.22]],
-      fovStart: 38, fovEnd: 35,
+      fovStart: 40, fovEnd: 39,
       lighting: 'high_contrast', focus: [0, 1.0, 0], focusRadius: 2.5,
     },
     {
       start: s08.start_time, end: s08.end_time,
-      posPoints: [[0.55, 1.18, 1.32], [0.42, 1.12, 1.22], [0.22, 1.15, 1.26]],
-      lookPoints: [[0.42, 0.96, 0.04], [0.22, 1.06, -0.10], [0.05, 1.12, -0.18]],
-      fovStart: 36, fovEnd: 34,
+      posPoints: [[0.52, 1.18, 1.42], [0.34, 1.14, 1.68], [0.06, 1.15, 2.05]],
+      lookPoints: [[0.42, 0.96, 0.04], [0.18, 1.08, -0.10], [0.0, 1.14, -0.20]],
+      fovStart: 38, fovEnd: 39,
       lighting: 'warm_interior', focus: [0.3, 0.95, 0], focusRadius: 2.5,
     },
     {
@@ -197,6 +197,7 @@ const initPromise = (async () => {
   ];
 
   let activeLighting = '';
+  let activeShadowKey = '';
 
   function applyTime(rawT) {
     const t = Math.max(0, Math.min(DURATION, rawT));
@@ -218,7 +219,11 @@ const initPromise = (async () => {
           lighting.apply(seg.lighting, 0);
         }
         if (seg.focus) {
-          lighting.setShadowFocus(seg.focus[0], seg.focus[1], seg.focus[2], seg.focusRadius || 3.0);
+          const sk = `${seg.focus[0]},${seg.focus[1]},${seg.focus[2]},${seg.focusRadius || 3.0}`;
+          if (sk !== activeShadowKey) {
+            activeShadowKey = sk;
+            lighting.setShadowFocus(seg.focus[0], seg.focus[1], seg.focus[2], seg.focusRadius || 3.0);
+          }
         }
       },
     });
@@ -262,9 +267,12 @@ const initPromise = (async () => {
     transitions.update(t);
     subtitles.update(t);
     brandCtrl.update(t);
-    cinematic.renderFrame();
+    if (t < 107.35) {
+      cinematic.renderFrame();
+    }
   }
 
+  cinematic.renderer.compile(cinematic.scene, cinematic.camera);
   applySeek = applyTime;
   applyTime(0);
 })();

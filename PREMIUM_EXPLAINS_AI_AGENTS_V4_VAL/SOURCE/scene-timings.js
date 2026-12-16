@@ -26,7 +26,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "మీరు కంప్యూటర్",
             "ముందు లేకపోయినా"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.8553
         },
         {
           "island_id": 2,
@@ -37,7 +39,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "మీ బదులుగా ఏఐ",
             "వెబ్‌సైట్లు ఓపెన్ చేసి"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.7006
         },
         {
           "island_id": 3,
@@ -47,7 +51,9 @@ export const SCENE_TIMINGS = {
           "telugu": "ఫారమ్‌లు నింపి",
           "chunks": [
             "ఫారమ్‌లు నింపి"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.7381
         },
         {
           "island_id": 4,
@@ -58,7 +64,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "పనులు పూర్తి చేస్తే",
             "ఎలా ఉంటుంది?"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.8705
         }
       ],
       "start_frame": 0,
@@ -88,7 +96,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "ఇది సైన్స్",
             "ఫిక్షన్ కాదు."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.8498
         },
         {
           "island_id": 6,
@@ -100,7 +110,9 @@ export const SCENE_TIMINGS = {
             "ఏఐ ప్రపంచంలో వేగంగా",
             "అభివృద్ధి చెందుతున్న",
             "కొత్త టెక్నాలజీ."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.7977
         },
         {
           "island_id": 7,
@@ -110,7 +122,9 @@ export const SCENE_TIMINGS = {
           "telugu": "దీని పేరే",
           "chunks": [
             "దీని పేరే"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.9483
         },
         {
           "island_id": 8,
@@ -120,7 +134,9 @@ export const SCENE_TIMINGS = {
           "telugu": "ఏఐ ఏజెంట్స్.",
           "chunks": [
             "ఏఐ ఏజెంట్స్."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.5196
         }
       ],
       "start_frame": 245,
@@ -150,7 +166,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "సాధారణంగా మనం ఏఐని",
             "ఏదైనా ప్రశ్న అడుగుతాం,"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.8134
         },
         {
           "island_id": 10,
@@ -161,7 +179,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "అది మనకు",
             "సమాధానం ఇస్తుంది."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.8757
         },
         {
           "island_id": 11,
@@ -172,7 +192,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "కానీ ఏఐ",
             "ఏజెంట్ మాత్రం"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.685
         },
         {
           "island_id": 12,
@@ -183,7 +205,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "మనం చెప్పిన పనిని",
             "పూర్తి చేయడానికి ప్రయత్నిస్తుంది."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.9505
         }
       ],
       "start_frame": 511,
@@ -214,7 +238,9 @@ export const SCENE_TIMINGS = {
           "telugu": "ఉదాహరణకు",
           "chunks": [
             "ఉదాహరణకు"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.9362
         },
         {
           "island_id": 14,
@@ -225,7 +251,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "ఒక వెబ్‌సైట్ ఓపెన్",
             "చేయమని చెప్పండి."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.7147
         },
         {
           "island_id": 15,
@@ -236,7 +264,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "ఏఐ మీ",
             "స్క్రీన్‌ను పరిశీలిస్తుంది."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.7593
         },
         {
           "island_id": 16,
@@ -246,7 +276,9 @@ export const SCENE_TIMINGS = {
           "telugu": "అవసరమైన బటన్‌ను గుర్తిస్తుంది.",
           "chunks": [
             "అవసరమైన బటన్‌ను గుర్తిస్తుంది."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.885
         },
         {
           "island_id": 17,
@@ -256,7 +288,9 @@ export const SCENE_TIMINGS = {
           "telugu": "మౌస్‌తో క్లిక్ చేస్తుంది.",
           "chunks": [
             "మౌస్‌తో క్లిక్ చేస్తుంది."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.8671
         },
         {
           "island_id": 18,
@@ -266,7 +300,9 @@ export const SCENE_TIMINGS = {
           "telugu": "వివరాలను టైప్ చేస్తుంది.",
           "chunks": [
             "వివరాలను టైప్ చేస్తుంది."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.9574
         }
       ],
       "start_frame": 845,
@@ -293,7 +329,9 @@ export const SCENE_TIMINGS = {
           "telugu": "అంతే కాదు,",
           "chunks": [
             "అంతే కాదు,"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.9758
         },
         {
           "island_id": 20,
@@ -306,7 +344,9 @@ export const SCENE_TIMINGS = {
             "చేయడానికి అనేక వెబ్‌సైట్లు",
             "అప్లికేషన్ల మధ్య కూడా",
             "పని చేయగలదు."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.909
         }
       ],
       "start_frame": 1189,
@@ -338,7 +378,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "కానీ ఇదంతా",
             "ఎలా సాధ్యమవుతుంది?"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.7065
         },
         {
           "island_id": 22,
@@ -349,7 +391,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "ఏఐ మీ సూచనలను",
             "అర్థం చేసుకుంటుంది."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.7715
         },
         {
           "island_id": 23,
@@ -360,7 +404,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "స్క్రీన్‌పై ఉన్న",
             "సమాచారాన్ని పరిశీలిస్తుంది."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.9123
         },
         {
           "island_id": 24,
@@ -371,7 +417,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "తర్వాత ఏం",
             "చేయాలో నిర్ణయించి"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.7285
         },
         {
           "island_id": 25,
@@ -381,7 +429,9 @@ export const SCENE_TIMINGS = {
           "telugu": "ఒక్కో అడుగు వేస్తుంది.",
           "chunks": [
             "ఒక్కో అడుగు వేస్తుంది."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.9327
         },
         {
           "island_id": 26,
@@ -392,7 +442,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "పని పూర్తయిందో లేదో",
             "కూడా తనిఖీ చేస్తుంది."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.8929
         }
       ],
       "start_frame": 1386,
@@ -423,7 +475,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "అయితే ఒక ప్రమాదం",
             "కూడా ఉంది."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.9242
         },
         {
           "island_id": 28,
@@ -433,7 +487,9 @@ export const SCENE_TIMINGS = {
           "telugu": "ఏఐ",
           "chunks": [
             "ఏఐ"
-          ]
+          ],
+          "alignment_mode": "sentence_fallback",
+          "mean_prob": 0.2068
         },
         {
           "island_id": 29,
@@ -443,7 +499,9 @@ export const SCENE_TIMINGS = {
           "telugu": "తప్పుగా క్లిక్ చేయవచ్చు.",
           "chunks": [
             "తప్పుగా క్లిక్ చేయవచ్చు."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.8779
         },
         {
           "island_id": 30,
@@ -454,7 +512,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "తప్పుడు సమాచారం",
             "అర్థం చేసుకోవచ్చు."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.8792
         },
         {
           "island_id": 31,
@@ -465,7 +525,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "మన వ్యక్తిగత సమాచారాన్ని",
             "కూడా ప్రమాదంలో పడేయవచ్చు."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.9284
         }
       ],
       "start_frame": 1851,
@@ -496,7 +558,9 @@ export const SCENE_TIMINGS = {
           "telugu": "అందుకే,",
           "chunks": [
             "అందుకే,"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.9716
         },
         {
           "island_id": 33,
@@ -506,7 +570,9 @@ export const SCENE_TIMINGS = {
           "telugu": "ముఖ్యమైన పనులు,",
           "chunks": [
             "ముఖ్యమైన పనులు,"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.8937
         },
         {
           "island_id": 34,
@@ -516,7 +582,9 @@ export const SCENE_TIMINGS = {
           "telugu": "డబ్బు చెల్లింపులు,",
           "chunks": [
             "డబ్బు చెల్లింపులు,"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.8797
         },
         {
           "island_id": 35,
@@ -527,7 +595,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "ఫైళ్లను తొలగించడం వంటి",
             "చర్యలకు మన అనుమతి,"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.9381
         },
         {
           "island_id": 36,
@@ -537,7 +607,9 @@ export const SCENE_TIMINGS = {
           "telugu": "పర్యవేక్షణ",
           "chunks": [
             "పర్యవేక్షణ"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.8971
         },
         {
           "island_id": 37,
@@ -547,7 +619,9 @@ export const SCENE_TIMINGS = {
           "telugu": "చాలా అవసరం.",
           "chunks": [
             "చాలా అవసరం."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.7455
         }
       ],
       "start_frame": 2163,
@@ -575,7 +649,9 @@ export const SCENE_TIMINGS = {
           "telugu": "ఒక్కసారి ఆలోచించండి…",
           "chunks": [
             "ఒక్కసారి ఆలోచించండి…"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.927
         },
         {
           "island_id": 39,
@@ -586,7 +662,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "భవిష్యత్తులో మనం కంప్యూటర్‌తో",
             "పని చేస్తామా,"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.8303
         },
         {
           "island_id": 40,
@@ -597,7 +675,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "లేక మన బదులుగా",
             "ఏఐతో పని చేయిస్తామా?"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.8841
         }
       ],
       "start_frame": 2426,
@@ -628,7 +708,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "మీరు మీ కంప్యూటర్‌ను",
             "ఏఐకి అప్పగిస్తారా?"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.8243
         },
         {
           "island_id": 42,
@@ -638,7 +720,9 @@ export const SCENE_TIMINGS = {
           "telugu": "అవునా",
           "chunks": [
             "అవునా"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.6622
         },
         {
           "island_id": 43,
@@ -648,7 +732,9 @@ export const SCENE_TIMINGS = {
           "telugu": "కాదా?",
           "chunks": [
             "కాదా?"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.6991
         },
         {
           "island_id": 44,
@@ -658,7 +744,9 @@ export const SCENE_TIMINGS = {
           "telugu": "ఎందుకో",
           "chunks": [
             "ఎందుకో"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.8922
         },
         {
           "island_id": 45,
@@ -668,7 +756,9 @@ export const SCENE_TIMINGS = {
           "telugu": "కామెంట్ చేయండి.",
           "chunks": [
             "కామెంట్ చేయండి."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.6856
         }
       ],
       "start_frame": 2657,
@@ -699,7 +789,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "ఇలాంటి ఆసక్తికరమైన టెక్నాలజీ",
             "విషయాలను తెలుసుకోవడానికి"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.9193
         },
         {
           "island_id": 47,
@@ -710,7 +802,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "ప్రీమియం ఎక్స్‌ప్లెయిన్స్‌ను",
             "ఫాలో అవ్వండి."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.6938
         },
         {
           "island_id": 48,
@@ -720,7 +814,9 @@ export const SCENE_TIMINGS = {
           "telugu": "ఎందుకంటే,",
           "chunks": [
             "ఎందుకంటే,"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.9397
         },
         {
           "island_id": 49,
@@ -731,7 +827,9 @@ export const SCENE_TIMINGS = {
           "chunks": [
             "టెక్నాలజీని చూడటం",
             "మాత్రమే కాదు,"
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.9203
         },
         {
           "island_id": 50,
@@ -743,7 +841,9 @@ export const SCENE_TIMINGS = {
             "దాని వెనుక ఉన్న",
             "అసలు విషయాన్ని",
             "అర్థం చేసుకోవాలి."
-          ]
+          ],
+          "alignment_mode": "ctc_word_verified",
+          "mean_prob": 0.9046
         }
       ],
       "start_frame": 2845,
@@ -763,7 +863,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "మీరు కంప్యూటర్",
         "ముందు లేకపోయినా"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.8553
     },
     {
       "island_id": 2,
@@ -774,7 +876,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "మీ బదులుగా ఏఐ",
         "వెబ్‌సైట్లు ఓపెన్ చేసి"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.7006
     },
     {
       "island_id": 3,
@@ -784,7 +888,9 @@ export const SCENE_TIMINGS = {
       "telugu": "ఫారమ్‌లు నింపి",
       "chunks": [
         "ఫారమ్‌లు నింపి"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.7381
     },
     {
       "island_id": 4,
@@ -795,7 +901,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "పనులు పూర్తి చేస్తే",
         "ఎలా ఉంటుంది?"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.8705
     },
     {
       "island_id": 5,
@@ -806,7 +914,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "ఇది సైన్స్",
         "ఫిక్షన్ కాదు."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.8498
     },
     {
       "island_id": 6,
@@ -818,7 +928,9 @@ export const SCENE_TIMINGS = {
         "ఏఐ ప్రపంచంలో వేగంగా",
         "అభివృద్ధి చెందుతున్న",
         "కొత్త టెక్నాలజీ."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.7977
     },
     {
       "island_id": 7,
@@ -828,7 +940,9 @@ export const SCENE_TIMINGS = {
       "telugu": "దీని పేరే",
       "chunks": [
         "దీని పేరే"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.9483
     },
     {
       "island_id": 8,
@@ -838,7 +952,9 @@ export const SCENE_TIMINGS = {
       "telugu": "ఏఐ ఏజెంట్స్.",
       "chunks": [
         "ఏఐ ఏజెంట్స్."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.5196
     },
     {
       "island_id": 9,
@@ -849,7 +965,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "సాధారణంగా మనం ఏఐని",
         "ఏదైనా ప్రశ్న అడుగుతాం,"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.8134
     },
     {
       "island_id": 10,
@@ -860,7 +978,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "అది మనకు",
         "సమాధానం ఇస్తుంది."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.8757
     },
     {
       "island_id": 11,
@@ -871,7 +991,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "కానీ ఏఐ",
         "ఏజెంట్ మాత్రం"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.685
     },
     {
       "island_id": 12,
@@ -882,7 +1004,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "మనం చెప్పిన పనిని",
         "పూర్తి చేయడానికి ప్రయత్నిస్తుంది."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.9505
     },
     {
       "island_id": 13,
@@ -892,7 +1016,9 @@ export const SCENE_TIMINGS = {
       "telugu": "ఉదాహరణకు",
       "chunks": [
         "ఉదాహరణకు"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.9362
     },
     {
       "island_id": 14,
@@ -903,7 +1029,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "ఒక వెబ్‌సైట్ ఓపెన్",
         "చేయమని చెప్పండి."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.7147
     },
     {
       "island_id": 15,
@@ -914,7 +1042,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "ఏఐ మీ",
         "స్క్రీన్‌ను పరిశీలిస్తుంది."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.7593
     },
     {
       "island_id": 16,
@@ -924,7 +1054,9 @@ export const SCENE_TIMINGS = {
       "telugu": "అవసరమైన బటన్‌ను గుర్తిస్తుంది.",
       "chunks": [
         "అవసరమైన బటన్‌ను గుర్తిస్తుంది."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.885
     },
     {
       "island_id": 17,
@@ -934,7 +1066,9 @@ export const SCENE_TIMINGS = {
       "telugu": "మౌస్‌తో క్లిక్ చేస్తుంది.",
       "chunks": [
         "మౌస్‌తో క్లిక్ చేస్తుంది."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.8671
     },
     {
       "island_id": 18,
@@ -944,7 +1078,9 @@ export const SCENE_TIMINGS = {
       "telugu": "వివరాలను టైప్ చేస్తుంది.",
       "chunks": [
         "వివరాలను టైప్ చేస్తుంది."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.9574
     },
     {
       "island_id": 19,
@@ -954,7 +1090,9 @@ export const SCENE_TIMINGS = {
       "telugu": "అంతే కాదు,",
       "chunks": [
         "అంతే కాదు,"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.9758
     },
     {
       "island_id": 20,
@@ -967,7 +1105,9 @@ export const SCENE_TIMINGS = {
         "చేయడానికి అనేక వెబ్‌సైట్లు",
         "అప్లికేషన్ల మధ్య కూడా",
         "పని చేయగలదు."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.909
     },
     {
       "island_id": 21,
@@ -978,7 +1118,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "కానీ ఇదంతా",
         "ఎలా సాధ్యమవుతుంది?"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.7065
     },
     {
       "island_id": 22,
@@ -989,7 +1131,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "ఏఐ మీ సూచనలను",
         "అర్థం చేసుకుంటుంది."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.7715
     },
     {
       "island_id": 23,
@@ -1000,7 +1144,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "స్క్రీన్‌పై ఉన్న",
         "సమాచారాన్ని పరిశీలిస్తుంది."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.9123
     },
     {
       "island_id": 24,
@@ -1011,7 +1157,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "తర్వాత ఏం",
         "చేయాలో నిర్ణయించి"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.7285
     },
     {
       "island_id": 25,
@@ -1021,7 +1169,9 @@ export const SCENE_TIMINGS = {
       "telugu": "ఒక్కో అడుగు వేస్తుంది.",
       "chunks": [
         "ఒక్కో అడుగు వేస్తుంది."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.9327
     },
     {
       "island_id": 26,
@@ -1032,7 +1182,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "పని పూర్తయిందో లేదో",
         "కూడా తనిఖీ చేస్తుంది."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.8929
     },
     {
       "island_id": 27,
@@ -1043,7 +1195,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "అయితే ఒక ప్రమాదం",
         "కూడా ఉంది."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.9242
     },
     {
       "island_id": 28,
@@ -1053,7 +1207,9 @@ export const SCENE_TIMINGS = {
       "telugu": "ఏఐ",
       "chunks": [
         "ఏఐ"
-      ]
+      ],
+      "alignment_mode": "sentence_fallback",
+      "mean_prob": 0.2068
     },
     {
       "island_id": 29,
@@ -1063,7 +1219,9 @@ export const SCENE_TIMINGS = {
       "telugu": "తప్పుగా క్లిక్ చేయవచ్చు.",
       "chunks": [
         "తప్పుగా క్లిక్ చేయవచ్చు."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.8779
     },
     {
       "island_id": 30,
@@ -1074,7 +1232,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "తప్పుడు సమాచారం",
         "అర్థం చేసుకోవచ్చు."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.8792
     },
     {
       "island_id": 31,
@@ -1085,7 +1245,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "మన వ్యక్తిగత సమాచారాన్ని",
         "కూడా ప్రమాదంలో పడేయవచ్చు."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.9284
     },
     {
       "island_id": 32,
@@ -1095,7 +1257,9 @@ export const SCENE_TIMINGS = {
       "telugu": "అందుకే,",
       "chunks": [
         "అందుకే,"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.9716
     },
     {
       "island_id": 33,
@@ -1105,7 +1269,9 @@ export const SCENE_TIMINGS = {
       "telugu": "ముఖ్యమైన పనులు,",
       "chunks": [
         "ముఖ్యమైన పనులు,"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.8937
     },
     {
       "island_id": 34,
@@ -1115,7 +1281,9 @@ export const SCENE_TIMINGS = {
       "telugu": "డబ్బు చెల్లింపులు,",
       "chunks": [
         "డబ్బు చెల్లింపులు,"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.8797
     },
     {
       "island_id": 35,
@@ -1126,7 +1294,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "ఫైళ్లను తొలగించడం వంటి",
         "చర్యలకు మన అనుమతి,"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.9381
     },
     {
       "island_id": 36,
@@ -1136,7 +1306,9 @@ export const SCENE_TIMINGS = {
       "telugu": "పర్యవేక్షణ",
       "chunks": [
         "పర్యవేక్షణ"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.8971
     },
     {
       "island_id": 37,
@@ -1146,7 +1318,9 @@ export const SCENE_TIMINGS = {
       "telugu": "చాలా అవసరం.",
       "chunks": [
         "చాలా అవసరం."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.7455
     },
     {
       "island_id": 38,
@@ -1156,7 +1330,9 @@ export const SCENE_TIMINGS = {
       "telugu": "ఒక్కసారి ఆలోచించండి…",
       "chunks": [
         "ఒక్కసారి ఆలోచించండి…"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.927
     },
     {
       "island_id": 39,
@@ -1167,7 +1343,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "భవిష్యత్తులో మనం కంప్యూటర్‌తో",
         "పని చేస్తామా,"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.8303
     },
     {
       "island_id": 40,
@@ -1178,7 +1356,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "లేక మన బదులుగా",
         "ఏఐతో పని చేయిస్తామా?"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.8841
     },
     {
       "island_id": 41,
@@ -1189,7 +1369,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "మీరు మీ కంప్యూటర్‌ను",
         "ఏఐకి అప్పగిస్తారా?"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.8243
     },
     {
       "island_id": 42,
@@ -1199,7 +1381,9 @@ export const SCENE_TIMINGS = {
       "telugu": "అవునా",
       "chunks": [
         "అవునా"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.6622
     },
     {
       "island_id": 43,
@@ -1209,7 +1393,9 @@ export const SCENE_TIMINGS = {
       "telugu": "కాదా?",
       "chunks": [
         "కాదా?"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.6991
     },
     {
       "island_id": 44,
@@ -1219,7 +1405,9 @@ export const SCENE_TIMINGS = {
       "telugu": "ఎందుకో",
       "chunks": [
         "ఎందుకో"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.8922
     },
     {
       "island_id": 45,
@@ -1229,7 +1417,9 @@ export const SCENE_TIMINGS = {
       "telugu": "కామెంట్ చేయండి.",
       "chunks": [
         "కామెంట్ చేయండి."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.6856
     },
     {
       "island_id": 46,
@@ -1240,7 +1430,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "ఇలాంటి ఆసక్తికరమైన టెక్నాలజీ",
         "విషయాలను తెలుసుకోవడానికి"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.9193
     },
     {
       "island_id": 47,
@@ -1251,7 +1443,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "ప్రీమియం ఎక్స్‌ప్లెయిన్స్‌ను",
         "ఫాలో అవ్వండి."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.6938
     },
     {
       "island_id": 48,
@@ -1261,7 +1455,9 @@ export const SCENE_TIMINGS = {
       "telugu": "ఎందుకంటే,",
       "chunks": [
         "ఎందుకంటే,"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.9397
     },
     {
       "island_id": 49,
@@ -1272,7 +1468,9 @@ export const SCENE_TIMINGS = {
       "chunks": [
         "టెక్నాలజీని చూడటం",
         "మాత్రమే కాదు,"
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.9203
     },
     {
       "island_id": 50,
@@ -1284,7 +1482,9 @@ export const SCENE_TIMINGS = {
         "దాని వెనుక ఉన్న",
         "అసలు విషయాన్ని",
         "అర్థం చేసుకోవాలి."
-      ]
+      ],
+      "alignment_mode": "ctc_word_verified",
+      "mean_prob": 0.9046
     }
   ]
 };

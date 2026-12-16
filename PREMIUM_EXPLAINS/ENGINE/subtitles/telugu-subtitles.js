@@ -56,24 +56,31 @@ export function createTeluguSubtitles({ containerEl, textEl, cues }) {
       containerEl.style.opacity = env.toFixed(3);
       containerEl.style.transform = `translate3d(0, ${baseY.toFixed(2)}px, 0)`;
 
-      // Reference-style active-word highlighter: crisp white phrase + active word lit bright orange
+      // Sentence fallback mode: display stable uniform text with zero unreliable per-word jump
+      if (c.mode === 'sentence') {
+        for (let i = 0; i < wordNodes.length; i++) {
+          wordNodes[i].classList.remove('is-active');
+        }
+        return;
+      }
+
+      // Acoustic-verified word highlighter: strictly wait for verified onset w0 (never jump early)
       let activeIdx = -1;
       for (let i = 0; i < activeWords.length; i++) {
         const [w0, w1] = activeWords[i];
-        if (t >= w0 - 0.03 && t <= w1 + 0.03) {
+        if (t >= w0 && t <= w1 + 0.025) {
           activeIdx = i;
           break;
         }
       }
-      // Hold nearest spoken word cleanly during micro-pauses inside the chunk
+      // Hold already-spoken word cleanly across micro-pauses until the next word onset w0 arrives
       if (activeIdx < 0 && activeWords.length > 0) {
         for (let i = activeWords.length - 1; i >= 0; i--) {
-          if (t >= activeWords[i][0] - 0.03) {
+          if (t >= activeWords[i][0]) {
             activeIdx = i;
             break;
           }
         }
-        if (activeIdx < 0) activeIdx = 0;
       }
 
       for (let i = 0; i < wordNodes.length; i++) {

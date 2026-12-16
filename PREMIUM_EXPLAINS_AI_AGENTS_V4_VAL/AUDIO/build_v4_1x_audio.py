@@ -206,12 +206,20 @@ def build_unaltered_1x_vo():
     hop = int(sr_f * 0.01)
     rms = np.sqrt(np.mean(fpcm[: len(fpcm) // hop * hop].reshape(-1, hop) ** 2, axis=1))
 
+    ctc_report_p = AUDIO_DIR / "telugu_alignment_report.json"
+    ctc_map = {}
+    if ctc_report_p.exists():
+        for entry in json.loads(ctc_report_p.read_text(encoding="utf-8")):
+            ctc_map[int(entry["island_id"])] = entry
+
     final_islands = []
     cues = []
     scenes: dict[str, dict] = {}
+    ctc_diffs = []
 
     for idx, ((st, en), (sid, te_txt)) in enumerate(zip(islands, ISLAND_DEFS)):
         chunks = split_telugu_chunks(te_txt, max_words=3)
+        ctc_entry = ctc_map.get(idx + 1)
         final_islands.append({
             "island_id": idx + 1,
             "scene_id": sid,
@@ -219,6 +227,8 @@ def build_unaltered_1x_vo():
             "end": en,
             "telugu": te_txt,
             "chunks": chunks,
+            "alignment_mode": ctc_entry["alignment_mode"] if ctc_entry else "sentence_fallback",
+            "mean_prob": ctc_entry.get("mean_prob") if ctc_entry else None,
         })
 
         if sid not in scenes:
@@ -245,30 +255,52 @@ def build_unaltered_1x_vo():
         chunk_weights = [sum(phonetic_weight(w) for w in ch.split()) for ch in chunks]
         tot_w = sum(chunk_weights)
         acc = 0.0
+
+        use_ctc_words = (
+            ctc_entry is not None
+            and ctc_entry.get("alignment_mode") == "ctc_word_verified"
+            and len(ctc_entry.get("words", [])) == len(te_txt.strip().split())
+        )
+        ctc_words_flat = ctc_entry["words"] if use_ctc_words else []
+        w_cursor = 0
+
         for c_idx, (ch, cw) in enumerate(zip(chunks, chunk_weights)):
+            words_txt = ch.split()
             u0 = acc / tot_w
             acc += cw
             u1 = acc / tot_w
-            cs = round(float(np.interp(u0, np.concatenate([[0.0], cdf]), np.concatenate([[st], t_grid]))), 3)
-            ce = round(float(np.interp(u1, np.concatenate([[0.0], cdf]), np.concatenate([[st], t_grid]))), 3)
-            if c_idx == 0:
-                cs = round(max(0.0, st - 0.02), 3)
-            if c_idx == len(chunks) - 1:
-                ce = round(min(TARGET_DUR, en + 0.10), 3)
+            rms_cs = round(float(np.interp(u0, np.concatenate([[0.0], cdf]), np.concatenate([[st], t_grid]))), 3)
+            rms_ce = round(float(np.interp(u1, np.concatenate([[0.0], cdf]), np.concatenate([[st], t_grid]))), 3)
 
-            words_txt = ch.split()
-            w_wts = [phonetic_weight(w) for w in words_txt]
-            w_tot = sum(w_wts)
-            wa = 0.0
-            word_items = []
-            for w_txt, ww in zip(words_txt, w_wts):
-                wu0 = wa / w_tot
-                wa += ww
-                wu1 = wa / w_tot
-                ws = round(cs + (ce - cs) * wu0, 3)
-                we = round(cs + (ce - cs) * wu1, 3)
-                word_items.append({"t": w_txt, "s": ws, "e": we})
-            cues.append({"s": cs, "e": ce, "sid": sid, "words": word_items})
+            if use_ctc_words:
+                w_slice = ctc_words_flat[w_cursor : w_cursor + len(words_txt)]
+                w_cursor += len(words_txt)
+                cs = round(max(0.0, w_slice[0]["s"] - 0.015), 3)
+                ce = round(min(TARGET_DUR, w_slice[-1]["e"] + 0.06), 3)
+                word_items = [{"t": ww["t"], "s": ww["s"], "e": ww["e"]} for ww in w_slice]
+                # Measure phonetic_weight estimate vs actual CTC speech timing
+                w_wts = [phonetic_weight(w) for w in words_txt]
+                w_tot = sum(w_wts)
+                wa = 0.0
+                for ww, p_wt in zip(w_slice, w_wts):
+                    est_s = rms_cs + (rms_ce - rms_cs) * (wa / w_tot)
+                    wa += p_wt
+                    ctc_diffs.append(abs(ww["s"] - est_s))
+                c_mode = "word"
+            else:
+                cs = rms_cs
+                ce = rms_ce
+                if c_idx == 0:
+                    cs = round(max(0.0, st - 0.02), 3)
+                if c_idx == len(chunks) - 1:
+                    ce = round(min(TARGET_DUR, en + 0.10), 3)
+                word_items = [{"t": w_txt, "s": cs, "e": ce} for w_txt in words_txt]
+                c_mode = "sentence"
+
+            cues.append({"s": cs, "e": ce, "sid": sid, "mode": c_mode, "words": word_items})
+
+    if ctc_diffs:
+        print(f"Alignment Delta (RMS+phonetic vs Telugu CTC on {len(ctc_diffs)} words): MAE={np.mean(ctc_diffs)*1000:.1f}ms, P95={np.percentile(ctc_diffs,95)*1000:.1f}ms, Max={np.max(ctc_diffs)*1000:.1f}ms")
 
     # Coalesce ultra-short cues within the same scene so no phrase flashes < 1.05s ("line_unread" gate)
     merged: list[dict] = []
@@ -280,6 +312,8 @@ def build_unaltered_1x_vo():
             and (c["s"] - merged[-1]["e"] <= 0.65)
         ):
             merged[-1]["e"] = c["e"]
+            if merged[-1]["mode"] == "sentence" or c["mode"] == "sentence":
+                merged[-1]["mode"] = "sentence"
             merged[-1]["words"].extend(c["words"])
         else:
             merged.append(c)
@@ -318,7 +352,7 @@ def build_unaltered_1x_vo():
     for c in cues:
         txt = " ".join(w["t"] for w in c["words"])
         w_str = ", ".join(f"[{w['s']:.3f}, {w['e']:.3f}, {json.dumps(w['t'], ensure_ascii=False)}]" for w in c["words"])
-        js_lines.append(f"  {{ start: {c['s']:.3f}, end: {c['e']:.3f}, text: {json.dumps(txt, ensure_ascii=False)}, words: [{w_str}] }},")
+        js_lines.append(f"  {{ start: {c['s']:.3f}, end: {c['e']:.3f}, mode: {json.dumps(c.get('mode', 'word'))}, text: {json.dumps(txt, ensure_ascii=False)}, words: [{w_str}] }},")
     js_lines.append("];\n")
     OUT_CUES_JS.write_text("\n".join(js_lines), encoding="utf-8")
 

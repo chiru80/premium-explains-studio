@@ -1,9 +1,10 @@
-# PREMIUM EXPLAINS — 3D Documentary Production Studio
+# PREMIUM EXPLAINS — 3D Documentary Production Studio (Engine V4.1)
 
-Vertical (`1080×1920`, `30 FPS`) Telugu technology & educational documentary pipeline built on **HyperFrames**, **Three.js**, **GSAP**, and **FFmpeg**, with voiceover-driven RMS timeline synchronization.
+Vertical (`1080×1920`, `30 FPS`) Telugu technology & educational documentary pipeline built on **HyperFrames**, **Three.js**, **GSAP**, and **FFmpeg**, powered by **V4.1** active-stage rendering and offline Telugu Wav2Vec2 CTC voiceover synchronization.
 
 **Brand:** `PREMIUM EXPLAINS`  
 **Tagline:** `UNDERSTAND BEYOND HEADLINES.`
+**Default Production Engine:** `V4.1` ([V4.1 Preset](PREMIUM_EXPLAINS/TEMPLATES/v4_1-episode-preset/README.md) · [Final Acceptance Report](PREMIUM_EXPLAINS/docs/PREMIUM_EXPLAINS_V4_1_FINAL_REPORT.md))
 
 ---
 
