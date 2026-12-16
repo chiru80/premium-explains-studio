@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "video_inspected": "C:\\Users\\HP\\Desktop\\3D Videos\\PREMIUM_EXPLAINS_VOICE_CLONING\\RENDER\\PREMIUM_EXPLAINS_EP06_VOICE_CLONING.mp4",
+  "scenes_inspected": 9,
+  "approved_count": 9,
+  "needs_human_review": [],
+  "contact_sheets": {
+    "midscenes": "C:\\Users\\HP\\Desktop\\3D Videos\\PREMIUM_EXPLAINS_VOICE_CLONING\\RENDER\\sync_validation\\contact_sheet_midscenes.jpg",
+    "boundaries": "C:\\Users\\HP\\Desktop\\3D Videos\\PREMIUM_EXPLAINS_VOICE_CLONING\\RENDER\\sync_validation\\contact_sheet_boundaries.jpg"
+  },
+  "scenes": [
+    {
+      "scene_id": "01",
+      "start_time": 0.0,
+      "end_time": 10.466667,
+      "narration_text": "ఒక్కసారి ఊహించండి... మీ అమ్మగారి గొంతుతోనే మీకు ఫోన్ వస్తుంది. ఏదో అత్యవసర సమస్య వచ్చిందని, వెంటనే డబ్బులు పంపమని అడుగుతుంది. మీరు వెంటనే నమ్మేస్తారా?",
+      "main_subject": "Middle-aged Indian man sitting on living room sofa holding smartphone showing incoming 'AMMA' call",
+      "subject_action": "Answers incoming call, listens to urgent voice, expression shifts to concern and alarm",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 0.65,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "02",
+      "start_time": 10.466667,
+      "end_time": 22.766667,
+      "narration_text": "కానీ ఒక్క నిమిషం ఆగండి. ఆ గొంతు నిజంగా మీ అమ్మగారిదే కాకపోవచ్చు. దాన్ని ఆర్టిఫిషియల్ ఇంటెలిజెన్స్ ఉపయోగించి తయారు చేసి ఉండవచ్చు. దీనినే ఏఐ వాయిస్ క్లోనింగ్ అంటారు.",
+      "main_subject": "3D sound-wave visualization transforming original human voice waveform into synthetic AI voice",
+      "subject_action": "Freezes phone call, morphs acoustic waveform through an AI neural core into synthetic waveform",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 0.65,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "03",
+      "start_time": 22.766667,
+      "end_time": 42.5,
+      "narration_text": "అసలు ఇది ఎలా పనిచేస్తుంది? మనిషి మాట్లాడేటప్పుడు అతని గొంతులో ఒక ప్రత్యేకమైన శబ్ద లక్షణం ఉంటుంది. ఏఐ టెక్నాలజీ ఆ గొంతులోని లక్షణాలను విశ్లేషించి ఆ గొంతును పోలిన కొత్త మాటలను సృష్టించగలదు. అంటే, ఒక వ్యక్తి నిజంగా మాట్లాడకపోయినా అతని గొంతులా వినిపించే మాటలను తయారు చేయవచ్చు.",
+      "main_subject": "3D studio microphone, human vocal frequency spectrum, AI processing core, and generated synthetic waveform",
+      "subject_action": "Captures vocal pitch/cadence features into AI feature nodes and synthesizes new speech waveform",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 0.65,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "04",
+      "start_time": 42.5,
+      "end_time": 54.9,
+      "narration_text": "ఇప్పుడు అసలు ప్రమాదం ఎక్కడుందో చూద్దాం. మోసగాళ్లు ఈ టెక్నాలజీని ఉపయోగించి మన బంధువుల్లా నటిస్తూ ఫోన్ చేయవచ్చు. అత్యవసర పరిస్థితి వచ్చిందని, వెంటనే డబ్బులు పంపాలని ఒత్తిడి చేయవచ్చు.",
+      "main_subject": "Worried Indian family member at home with smartphone showing urgent call and payment screen",
+      "subject_action": "Receives spoofed relative call claiming emergency, opens UPI payment app under pressure",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 0.65,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "05",
+      "start_time": 54.9,
+      "end_time": 63.733333,
+      "narration_text": "మనకు పరిచయమైన గొంతు వినిపించగానే నమ్మకం కలుగుతుంది. దానికి భయం, తొందర జతైతే... ఆలోచించకుండా డబ్బులు పంపే ప్రమాదం ఉంటుంది.",
+      "main_subject": "Cinematic split-screen comparing familiar voice trust vs urgent payment panic",
+      "subject_action": "Left shows warm familiar voice waveform; right shows urgent red payment countdown; animates TRUST -> PANIC -> QUICK DECISION",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 0.65,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "06",
+      "start_time": 63.733333,
+      "end_time": 88.033333,
+      "narration_text": "మరి ఇలాంటి మోసాల నుంచి ఎలా కాపాడుకోవాలి? ఎవరైనా ఫోన్ చేసి అత్యవసరంగా డబ్బులు అడిగితే వెంటనే పంపకండి. ముందుగా కాల్ కట్ చేయండి. మీ దగ్గర ఇప్పటికే ఉన్న అసలు ఫోన్ నంబర్‌కు తిరిగి కాల్ చేసి నిర్ధారించుకోండి. అవసరమైతే మరో కుటుంబ సభ్యుడిని కూడా సంప్రదించండి. ఎప్పటికీ మీ యూపీఐ పిన్, ఓటీపీ లేదా బ్యాంకింగ్ పాస్‌వర్డ్‌లను ఎవరికీ చెప్పకండి.",
+      "main_subject": "Practical 4-step verification sequence on smartphone and family callback",
+      "subject_action": "Stops transfer, disconnects suspicious call, dials saved known number, verifies with family, blocks OTP/UPI PIN sharing, shows green verified shield",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 0.65,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "07",
+      "start_time": 88.033333,
+      "end_time": 99.766667,
+      "narration_text": "గుర్తుంచుకోండి... గొంతు ఒక్కటే ఒక వ్యక్తి నిజమైన గుర్తింపుకు ఆధారం కాదు. ఏఐ డిటెక్షన్ టూల్స్ కూడా ప్రతిసారీ నూటికి నూరు శాతం ఖచ్చితంగా పనిచేస్తాయని అనుకోకండి.",
+      "main_subject": "Phone waveform transitioning into security shield and imperfect AI detection meter",
+      "subject_action": "Waveform transforms into identity shield; detection meter shows uncertainty gap rather than 100% guarantee",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 0.65,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "08",
+      "start_time": 99.766667,
+      "end_time": 110.0,
+      "narration_text": "మీరు సైబర్ మోసానికి గురైతే వెంటనే 1930 నంబర్‌కు కాల్ చేయండి. లేదా cybercrime.gov.in వెబ్‌సైట్‌లో ఫిర్యాదు చేయండి.",
+      "main_subject": "Clean smartphone interface displaying 1930 National Cyber Crime Helpline and cybercrime.gov.in",
+      "subject_action": "Highlights 1930 dialer card and cybercrime.gov.in reporting portal clearly",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 0.65,
+      "flags": [],
+      "validation_status": "approved"
+    },
+    {
+      "scene_id": "09",
+      "start_time": 110.0,
+      "end_time": 134.233333,
+      "narration_text": "కంగ్రాచ్యులేషన్స్! ఇప్పుడు మీరు ఏఐ వాయిస్ క్లోనింగ్ అంటే ఏమిటి, అది ఎలా పనిచేస్తుంది, మోసగాళ్లు దాన్ని ఎలా ఉపయోగిస్తారు, మనల్ని మనం ఎలా కాపాడుకోవాలో తెలుసుకున్నారు. ఒక్క విషయం గుర్తుంచుకోండి... గొంతును కాదు... గుర్తింపును నిర్ధారించుకోండి. ఇలాంటి ఆసక్తికరమైన టెక్నాలజీ విషయాలను సులభంగా తెలుసుకోవడానికి ప్రీమియం ఎక్స్‌ప్లెయిన్స్‌ను ఫాలో అవ్వండి. అండర్‌స్టాండ్ బియాండ్ హెడ్‌లైన్స్.",
+      "main_subject": "Opening home scene with man verifying real family member via callback, followed by PREMIUM EXPLAINS endcard",
+      "subject_action": "Man smiles with relief after real callback, camera pulls back, displays final Telugu takeaway and PREMIUM EXPLAINS logo & tagline",
+      "semantic_status": "semantic_ok",
+      "semantic_score": 1.0,
+      "flags": [],
+      "validation_status": "approved"
+    }
+  ]
+}

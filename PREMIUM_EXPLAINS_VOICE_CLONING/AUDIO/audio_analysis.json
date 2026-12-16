@@ -1,0 +1,4745 @@
+{
+  "schema_version": "1.0",
+  "episode_dir": "C:\\Users\\HP\\Desktop\\3D Videos\\PREMIUM_EXPLAINS_VOICE_CLONING",
+  "audio": {
+    "path": "C:\\Users\\HP\\Desktop\\3D Videos\\PREMIUM_EXPLAINS_VOICE_CLONING\\AUDIO\\narration.wav",
+    "duration": 134.236563,
+    "bit_rate": 768004,
+    "codec": "pcm_s16le",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  "fps": 30,
+  "total_frames": 4027,
+  "silence_detection": {
+    "noise_db": "-38dB",
+    "min_silence_sec": 0.16,
+    "silence_count": 49,
+    "speech_island_count": 50
+  },
+  "whisperx": {
+    "available": false,
+    "skipped": true
+  },
+  "mms_fa": {
+    "available": true,
+    "model": "torchaudio.pipelines.MMS_FA (ctc_alignment_mling_uroman)",
+    "aligned_scenes": 9,
+    "fallback_scenes": 0
+  },
+  "faster_whisper_vad": {
+    "available": false,
+    "skipped": true
+  },
+  "silences": [
+    {
+      "start": 1.2838,
+      "end": 1.7434,
+      "duration": 0.4596,
+      "midpoint": 1.5136
+    },
+    {
+      "start": 3.956,
+      "end": 4.4067,
+      "duration": 0.4508,
+      "midpoint": 4.1814
+    },
+    {
+      "start": 6.2688,
+      "end": 6.585,
+      "duration": 0.3162,
+      "midpoint": 6.4269
+    },
+    {
+      "start": 8.4431,
+      "end": 8.8953,
+      "duration": 0.4522,
+      "midpoint": 8.6692
+    },
+    {
+      "start": 10.2105,
+      "end": 10.7538,
+      "duration": 0.5433,
+      "midpoint": 10.4822
+    },
+    {
+      "start": 11.1345,
+      "end": 11.3614,
+      "duration": 0.2269,
+      "midpoint": 11.2479
+    },
+    {
+      "start": 12.403,
+      "end": 12.8887,
+      "duration": 0.4857,
+      "midpoint": 12.6459
+    },
+    {
+      "start": 15.62,
+      "end": 16.0598,
+      "duration": 0.4398,
+      "midpoint": 15.8399
+    },
+    {
+      "start": 19.649,
+      "end": 20.126,
+      "duration": 0.477,
+      "midpoint": 19.8875
+    },
+    {
+      "start": 20.7177,
+      "end": 21.0428,
+      "duration": 0.3251,
+      "midpoint": 20.8802
+    },
+    {
+      "start": 22.5269,
+      "end": 23.0012,
+      "duration": 0.4743,
+      "midpoint": 22.7641
+    },
+    {
+      "start": 24.4028,
+      "end": 24.9442,
+      "duration": 0.5414,
+      "midpoint": 24.6735
+    },
+    {
+      "start": 29.3629,
+      "end": 29.8709,
+      "duration": 0.5079,
+      "midpoint": 29.6169
+    },
+    {
+      "start": 36.0211,
+      "end": 36.4881,
+      "duration": 0.4671,
+      "midpoint": 36.2546
+    },
+    {
+      "start": 42.2311,
+      "end": 42.7612,
+      "duration": 0.5301,
+      "midpoint": 42.4962
+    },
+    {
+      "start": 44.7604,
+      "end": 45.2715,
+      "duration": 0.5111,
+      "midpoint": 45.016
+    },
+    {
+      "start": 50.0385,
+      "end": 50.5295,
+      "duration": 0.4909,
+      "midpoint": 50.284
+    },
+    {
+      "start": 54.6278,
+      "end": 55.1921,
+      "duration": 0.5644,
+      "midpoint": 54.9099
+    },
+    {
+      "start": 58.2312,
+      "end": 58.7064,
+      "duration": 0.4752,
+      "midpoint": 58.4688
+    },
+    {
+      "start": 59.6033,
+      "end": 59.8913,
+      "duration": 0.288,
+      "midpoint": 59.7473
+    },
+    {
+      "start": 60.7668,
+      "end": 61.0472,
+      "duration": 0.2804,
+      "midpoint": 60.907
+    },
+    {
+      "start": 63.4688,
+      "end": 64.0066,
+      "duration": 0.5378,
+      "midpoint": 63.7377
+    },
+    {
+      "start": 66.7083,
+      "end": 67.2457,
+      "duration": 0.5374,
+      "midpoint": 66.977
+    },
+    {
+      "start": 70.1489,
+      "end": 70.4377,
+      "duration": 0.2888,
+      "midpoint": 70.2933
+    },
+    {
+      "start": 71.522,
+      "end": 71.9944,
+      "duration": 0.4724,
+      "midpoint": 71.7582
+    },
+    {
+      "start": 73.4061,
+      "end": 73.867,
+      "duration": 0.4609,
+      "midpoint": 73.6366
+    },
+    {
+      "start": 78.1775,
+      "end": 78.6569,
+      "duration": 0.4794,
+      "midpoint": 78.4172
+    },
+    {
+      "start": 81.6486,
+      "end": 82.1877,
+      "duration": 0.5391,
+      "midpoint": 81.9182
+    },
+    {
+      "start": 84.0518,
+      "end": 84.3244,
+      "duration": 0.2725,
+      "midpoint": 84.1881
+    },
+    {
+      "start": 84.905,
+      "end": 85.1303,
+      "duration": 0.2254,
+      "midpoint": 85.0176
+    },
+    {
+      "start": 87.7811,
+      "end": 88.2608,
+      "duration": 0.4798,
+      "midpoint": 88.021
+    },
+    {
+      "start": 88.9822,
+      "end": 89.4094,
+      "duration": 0.4271,
+      "midpoint": 89.1958
+    },
+    {
+      "start": 93.2407,
+      "end": 93.774,
+      "duration": 0.5333,
+      "midpoint": 93.5074
+    },
+    {
+      "start": 96.1203,
+      "end": 96.286,
+      "duration": 0.1657,
+      "midpoint": 96.2031
+    },
+    {
+      "start": 99.5189,
+      "end": 100.0017,
+      "duration": 0.4828,
+      "midpoint": 99.7603
+    },
+    {
+      "start": 101.6328,
+      "end": 101.9049,
+      "duration": 0.2721,
+      "midpoint": 101.7689
+    },
+    {
+      "start": 105.1433,
+      "end": 105.588,
+      "duration": 0.4447,
+      "midpoint": 105.3656
+    },
+    {
+      "start": 106.0029,
+      "end": 106.2396,
+      "duration": 0.2367,
+      "midpoint": 106.1212
+    },
+    {
+      "start": 109.7289,
+      "end": 110.263,
+      "duration": 0.5341,
+      "midpoint": 109.9959
+    },
+    {
+      "start": 111.1348,
+      "end": 111.4556,
+      "duration": 0.3208,
+      "midpoint": 111.2952
+    },
+    {
+      "start": 113.9562,
+      "end": 114.1849,
+      "duration": 0.2286,
+      "midpoint": 114.0705
+    },
+    {
+      "start": 115.4941,
+      "end": 115.7911,
+      "duration": 0.2971,
+      "midpoint": 115.6426
+    },
+    {
+      "start": 117.8681,
+      "end": 118.1662,
+      "duration": 0.298,
+      "midpoint": 118.0171
+    },
+    {
+      "start": 120.4189,
+      "end": 120.927,
+      "duration": 0.5081,
+      "midpoint": 120.673
+    },
+    {
+      "start": 122.2019,
+      "end": 122.6368,
+      "duration": 0.4349,
+      "midpoint": 122.4193
+    },
+    {
+      "start": 123.4646,
+      "end": 123.6946,
+      "duration": 0.23,
+      "midpoint": 123.5796
+    },
+    {
+      "start": 125.2531,
+      "end": 125.856,
+      "duration": 0.6029,
+      "midpoint": 125.5546
+    },
+    {
+      "start": 129.9417,
+      "end": 130.2264,
+      "duration": 0.2848,
+      "midpoint": 130.084
+    },
+    {
+      "start": 131.8921,
+      "end": 132.3794,
+      "duration": 0.4873,
+      "midpoint": 132.1357
+    }
+  ],
+  "speech_islands": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 1.2838,
+      "duration": 1.2838
+    },
+    {
+      "index": 1,
+      "start": 1.7434,
+      "end": 3.956,
+      "duration": 2.2126
+    },
+    {
+      "index": 2,
+      "start": 4.4067,
+      "end": 6.2688,
+      "duration": 1.8621
+    },
+    {
+      "index": 3,
+      "start": 6.585,
+      "end": 8.4431,
+      "duration": 1.8581
+    },
+    {
+      "index": 4,
+      "start": 8.8953,
+      "end": 10.2105,
+      "duration": 1.3152
+    },
+    {
+      "index": 5,
+      "start": 10.7538,
+      "end": 11.1345,
+      "duration": 0.3807
+    },
+    {
+      "index": 6,
+      "start": 11.3614,
+      "end": 12.403,
+      "duration": 1.0416
+    },
+    {
+      "index": 7,
+      "start": 12.8887,
+      "end": 15.62,
+      "duration": 2.7313
+    },
+    {
+      "index": 8,
+      "start": 16.0598,
+      "end": 19.649,
+      "duration": 3.5892
+    },
+    {
+      "index": 9,
+      "start": 20.126,
+      "end": 20.7177,
+      "duration": 0.5917
+    },
+    {
+      "index": 10,
+      "start": 21.0428,
+      "end": 22.5269,
+      "duration": 1.4841
+    },
+    {
+      "index": 11,
+      "start": 23.0012,
+      "end": 24.4028,
+      "duration": 1.4016
+    },
+    {
+      "index": 12,
+      "start": 24.9442,
+      "end": 29.3629,
+      "duration": 4.4187
+    },
+    {
+      "index": 13,
+      "start": 29.8709,
+      "end": 36.0211,
+      "duration": 6.1502
+    },
+    {
+      "index": 14,
+      "start": 36.4881,
+      "end": 42.2311,
+      "duration": 5.743
+    },
+    {
+      "index": 15,
+      "start": 42.7612,
+      "end": 44.7604,
+      "duration": 1.9992
+    },
+    {
+      "index": 16,
+      "start": 45.2715,
+      "end": 50.0385,
+      "duration": 4.767
+    },
+    {
+      "index": 17,
+      "start": 50.5295,
+      "end": 54.6278,
+      "duration": 4.0983
+    },
+    {
+      "index": 18,
+      "start": 55.1921,
+      "end": 58.2312,
+      "duration": 3.0391
+    },
+    {
+      "index": 19,
+      "start": 58.7064,
+      "end": 59.6033,
+      "duration": 0.8969
+    },
+    {
+      "index": 20,
+      "start": 59.8913,
+      "end": 60.7668,
+      "duration": 0.8755
+    },
+    {
+      "index": 21,
+      "start": 61.0472,
+      "end": 63.4688,
+      "duration": 2.4216
+    },
+    {
+      "index": 22,
+      "start": 64.0066,
+      "end": 66.7083,
+      "duration": 2.7017
+    },
+    {
+      "index": 23,
+      "start": 67.2457,
+      "end": 70.1489,
+      "duration": 2.9032
+    },
+    {
+      "index": 24,
+      "start": 70.4377,
+      "end": 71.522,
+      "duration": 1.0843
+    },
+    {
+      "index": 25,
+      "start": 71.9944,
+      "end": 73.4061,
+      "duration": 1.4117
+    },
+    {
+      "index": 26,
+      "start": 73.867,
+      "end": 78.1775,
+      "duration": 4.3105
+    },
+    {
+      "index": 27,
+      "start": 78.6569,
+      "end": 81.6486,
+      "duration": 2.9917
+    },
+    {
+      "index": 28,
+      "start": 82.1877,
+      "end": 84.0518,
+      "duration": 1.8641
+    },
+    {
+      "index": 29,
+      "start": 84.3244,
+      "end": 84.905,
+      "duration": 0.5806
+    },
+    {
+      "index": 30,
+      "start": 85.1303,
+      "end": 87.7811,
+      "duration": 2.6508
+    },
+    {
+      "index": 31,
+      "start": 88.2608,
+      "end": 88.9822,
+      "duration": 0.7214
+    },
+    {
+      "index": 32,
+      "start": 89.4094,
+      "end": 93.2407,
+      "duration": 3.8313
+    },
+    {
+      "index": 33,
+      "start": 93.774,
+      "end": 96.1203,
+      "duration": 2.3463
+    },
+    {
+      "index": 34,
+      "start": 96.286,
+      "end": 99.5189,
+      "duration": 3.2329
+    },
+    {
+      "index": 35,
+      "start": 100.0017,
+      "end": 101.6328,
+      "duration": 1.6311
+    },
+    {
+      "index": 36,
+      "start": 101.9049,
+      "end": 105.1433,
+      "duration": 3.2384
+    },
+    {
+      "index": 37,
+      "start": 105.588,
+      "end": 106.0029,
+      "duration": 0.4149
+    },
+    {
+      "index": 38,
+      "start": 106.2396,
+      "end": 109.7289,
+      "duration": 3.4893
+    },
+    {
+      "index": 39,
+      "start": 110.263,
+      "end": 111.1348,
+      "duration": 0.8718
+    },
+    {
+      "index": 40,
+      "start": 111.4556,
+      "end": 113.9562,
+      "duration": 2.5006
+    },
+    {
+      "index": 41,
+      "start": 114.1849,
+      "end": 115.4941,
+      "duration": 1.3092
+    },
+    {
+      "index": 42,
+      "start": 115.7911,
+      "end": 117.8681,
+      "duration": 2.077
+    },
+    {
+      "index": 43,
+      "start": 118.1662,
+      "end": 120.4189,
+      "duration": 2.2527
+    },
+    {
+      "index": 44,
+      "start": 120.927,
+      "end": 122.2019,
+      "duration": 1.2749
+    },
+    {
+      "index": 45,
+      "start": 122.6368,
+      "end": 123.4646,
+      "duration": 0.8278
+    },
+    {
+      "index": 46,
+      "start": 123.6946,
+      "end": 125.2531,
+      "duration": 1.5585
+    },
+    {
+      "index": 47,
+      "start": 125.856,
+      "end": 129.9417,
+      "duration": 4.0857
+    },
+    {
+      "index": 48,
+      "start": 130.2264,
+      "end": 131.8921,
+      "duration": 1.6657
+    },
+    {
+      "index": 49,
+      "start": 132.3794,
+      "end": 134.2366,
+      "duration": 1.8572
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "01",
+      "title": "The Shocking Phone Call",
+      "narration_text": "ఒక్కసారి ఊహించండి... మీ అమ్మగారి గొంతుతోనే మీకు ఫోన్ వస్తుంది. ఏదో అత్యవసర సమస్య వచ్చిందని, వెంటనే డబ్బులు పంపమని అడుగుతుంది. మీరు వెంటనే నమ్మేస్తారా?",
+      "voice_start": 0.0,
+      "voice_end": 10.2105,
+      "speech_duration": 10.2105,
+      "speech_islands": [
+        {
+          "index": 0,
+          "start": 0.0,
+          "end": 1.2838,
+          "duration": 1.2838
+        },
+        {
+          "index": 1,
+          "start": 1.7434,
+          "end": 3.956,
+          "duration": 2.2126
+        },
+        {
+          "index": 2,
+          "start": 4.4067,
+          "end": 6.2688,
+          "duration": 1.8621
+        },
+        {
+          "index": 3,
+          "start": 6.585,
+          "end": 8.4431,
+          "duration": 1.8581
+        },
+        {
+          "index": 4,
+          "start": 8.8953,
+          "end": 10.2105,
+          "duration": 1.3152
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "01_a",
+          "text": "ఒక్కసారి ఊహించండి...",
+          "voice_start": 0.0,
+          "voice_end": 1.2838,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "ఒక్కసారి",
+              "start": 0.0,
+              "end": 0.725,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఊహించండి...",
+              "start": 0.725,
+              "end": 1.284,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "01_b",
+          "text": "మీ అమ్మగారి గొంతుతోనే మీకు ఫోన్ వస్తుంది.",
+          "voice_start": 1.7434,
+          "voice_end": 3.956,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "మీ",
+              "start": 1.743,
+              "end": 1.836,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అమ్మగారి",
+              "start": 1.836,
+              "end": 2.253,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "గొంతుతోనే",
+              "start": 2.253,
+              "end": 2.765,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మీకు",
+              "start": 2.765,
+              "end": 2.985,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఫోన్",
+              "start": 2.985,
+              "end": 3.174,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వస్తుంది.",
+              "start": 3.174,
+              "end": 3.956,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "01_c",
+          "text": "ఏదో అత్యవసర సమస్య వచ్చిందని, వెంటనే డబ్బులు పంపమని అడుగుతుంది.",
+          "voice_start": 4.4067,
+          "voice_end": 8.4431,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "ఏదో",
+              "start": 4.407,
+              "end": 4.647,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అత్యవసర",
+              "start": 4.647,
+              "end": 5.134,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "సమస్య",
+              "start": 5.134,
+              "end": 5.68,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వచ్చిందని,",
+              "start": 5.68,
+              "end": 6.657,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వెంటనే",
+              "start": 6.657,
+              "end": 6.952,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "డబ్బులు",
+              "start": 6.952,
+              "end": 7.276,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పంపమని",
+              "start": 7.276,
+              "end": 7.687,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అడుగుతుంది.",
+              "start": 7.687,
+              "end": 8.443,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "01_d",
+          "text": "మీరు వెంటనే నమ్మేస్తారా?",
+          "voice_start": 8.8953,
+          "voice_end": 10.2105,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "మీరు",
+              "start": 8.895,
+              "end": 9.071,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వెంటనే",
+              "start": 9.071,
+              "end": 9.496,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "నమ్మేస్తారా?",
+              "start": 9.496,
+              "end": 10.21,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 0,
+      "window_start": 0.0,
+      "window_end_frame": 314,
+      "window_end": 10.466667,
+      "mms_fa_words": [
+        {
+          "word": "ఒక్కసారి",
+          "start": 0.12,
+          "end": 0.681,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "ఊహించండి...",
+          "start": 0.741,
+          "end": 1.261,
+          "score": 0.996,
+          "confidence": "high"
+        },
+        {
+          "word": "మీ",
+          "start": 1.762,
+          "end": 1.902,
+          "score": 0.997,
+          "confidence": "high"
+        },
+        {
+          "word": "అమ్మగారి",
+          "start": 1.982,
+          "end": 2.422,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "గొంతుతోనే",
+          "start": 2.463,
+          "end": 2.943,
+          "score": 0.96,
+          "confidence": "high"
+        },
+        {
+          "word": "మీకు",
+          "start": 3.103,
+          "end": 3.283,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "ఫోన్",
+          "start": 3.343,
+          "end": 3.564,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "వస్తుంది.",
+          "start": 3.584,
+          "end": 3.964,
+          "score": 0.758,
+          "confidence": "high"
+        },
+        {
+          "word": "ఏదో",
+          "start": 4.505,
+          "end": 4.705,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "అత్యవసర",
+          "start": 4.845,
+          "end": 5.325,
+          "score": 0.997,
+          "confidence": "high"
+        },
+        {
+          "word": "సమస్య",
+          "start": 5.365,
+          "end": 5.706,
+          "score": 0.963,
+          "confidence": "high"
+        },
+        {
+          "word": "వచ్చిందని,",
+          "start": 5.726,
+          "end": 6.166,
+          "score": 0.986,
+          "confidence": "high"
+        },
+        {
+          "word": "వెంటనే",
+          "start": 6.647,
+          "end": 7.067,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "డబ్బులు",
+          "start": 7.167,
+          "end": 7.528,
+          "score": 0.956,
+          "confidence": "high"
+        },
+        {
+          "word": "పంపమని",
+          "start": 7.548,
+          "end": 7.948,
+          "score": 0.995,
+          "confidence": "high"
+        },
+        {
+          "word": "అడుగుతుంది.",
+          "start": 7.988,
+          "end": 8.429,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "మీరు",
+          "start": 8.909,
+          "end": 9.109,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "వెంటనే",
+          "start": 9.169,
+          "end": 9.53,
+          "score": 0.974,
+          "confidence": "high"
+        },
+        {
+          "word": "నమ్మేస్తారా?",
+          "start": 9.59,
+          "end": 10.11,
+          "score": 0.934,
+          "confidence": "high"
+        }
+      ],
+      "alignment_mode": "ctc_word_verified"
+    },
+    {
+      "scene_id": "02",
+      "title": "The Big Reveal",
+      "narration_text": "కానీ ఒక్క నిమిషం ఆగండి. ఆ గొంతు నిజంగా మీ అమ్మగారిదే కాకపోవచ్చు. దాన్ని ఆర్టిఫిషియల్ ఇంటెలిజెన్స్ ఉపయోగించి తయారు చేసి ఉండవచ్చు. దీనినే ఏఐ వాయిస్ క్లోనింగ్ అంటారు.",
+      "voice_start": 10.7538,
+      "voice_end": 22.5269,
+      "speech_duration": 11.7731,
+      "speech_islands": [
+        {
+          "index": 5,
+          "start": 10.7538,
+          "end": 11.1345,
+          "duration": 0.3807
+        },
+        {
+          "index": 6,
+          "start": 11.3614,
+          "end": 12.403,
+          "duration": 1.0416
+        },
+        {
+          "index": 7,
+          "start": 12.8887,
+          "end": 15.62,
+          "duration": 2.7313
+        },
+        {
+          "index": 8,
+          "start": 16.0598,
+          "end": 19.649,
+          "duration": 3.5892
+        },
+        {
+          "index": 9,
+          "start": 20.126,
+          "end": 20.7177,
+          "duration": 0.5917
+        },
+        {
+          "index": 10,
+          "start": 21.0428,
+          "end": 22.5269,
+          "duration": 1.4841
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "02_a",
+          "text": "కానీ ఒక్క నిమిషం ఆగండి.",
+          "voice_start": 10.7538,
+          "voice_end": 12.403,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "కానీ",
+              "start": 10.754,
+              "end": 10.973,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఒక్క",
+              "start": 10.973,
+              "end": 11.684,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "నిమిషం",
+              "start": 11.684,
+              "end": 11.984,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఆగండి.",
+              "start": 11.984,
+              "end": 12.403,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "02_b",
+          "text": "ఆ గొంతు నిజంగా మీ అమ్మగారిదే కాకపోవచ్చు.",
+          "voice_start": 12.8887,
+          "voice_end": 15.62,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "ఆ",
+              "start": 12.889,
+              "end": 13.005,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "గొంతు",
+              "start": 13.005,
+              "end": 13.407,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "నిజంగా",
+              "start": 13.407,
+              "end": 13.827,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మీ",
+              "start": 13.827,
+              "end": 13.976,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అమ్మగారిదే",
+              "start": 13.976,
+              "end": 14.648,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కాకపోవచ్చు.",
+              "start": 14.648,
+              "end": 15.62,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "02_c",
+          "text": "దాన్ని ఆర్టిఫిషియల్ ఇంటెలిజెన్స్ ఉపయోగించి తయారు చేసి ఉండవచ్చు.",
+          "voice_start": 16.0598,
+          "voice_end": 20.7177,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "దాన్ని",
+              "start": 16.06,
+              "end": 16.379,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఆర్టిఫిషియల్",
+              "start": 16.379,
+              "end": 17.413,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఇంటెలిజెన్స్",
+              "start": 17.413,
+              "end": 18.188,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఉపయోగించి",
+              "start": 18.188,
+              "end": 18.99,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "తయారు",
+              "start": 18.99,
+              "end": 19.416,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "చేసి",
+              "start": 19.416,
+              "end": 20.306,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఉండవచ్చు.",
+              "start": 20.306,
+              "end": 20.718,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "02_d",
+          "text": "దీనినే ఏఐ వాయిస్ క్లోనింగ్ అంటారు.",
+          "voice_start": 21.0428,
+          "voice_end": 22.5269,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "దీనినే",
+              "start": 21.043,
+              "end": 21.192,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఏఐ",
+              "start": 21.192,
+              "end": 21.311,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వాయిస్",
+              "start": 21.311,
+              "end": 21.569,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "క్లోనింగ్",
+              "start": 21.569,
+              "end": 22.055,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అంటారు.",
+              "start": 22.055,
+              "end": 22.527,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 314,
+      "window_start": 10.466667,
+      "window_end_frame": 683,
+      "window_end": 22.766667,
+      "mms_fa_words": [
+        {
+          "word": "కానీ",
+          "start": 10.734,
+          "end": 10.994,
+          "score": 0.911,
+          "confidence": "high"
+        },
+        {
+          "word": "ఒక్క",
+          "start": 11.415,
+          "end": 11.695,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "నిమిషం",
+          "start": 11.755,
+          "end": 12.035,
+          "score": 0.808,
+          "confidence": "high"
+        },
+        {
+          "word": "ఆగండి.",
+          "start": 12.075,
+          "end": 12.396,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "ఆ",
+          "start": 12.916,
+          "end": 12.956,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "గొంతు",
+          "start": 13.117,
+          "end": 13.437,
+          "score": 0.994,
+          "confidence": "high"
+        },
+        {
+          "word": "నిజంగా",
+          "start": 13.677,
+          "end": 14.158,
+          "score": 0.968,
+          "confidence": "high"
+        },
+        {
+          "word": "మీ",
+          "start": 14.238,
+          "end": 14.358,
+          "score": 0.919,
+          "confidence": "high"
+        },
+        {
+          "word": "అమ్మగారిదే",
+          "start": 14.418,
+          "end": 14.898,
+          "score": 0.924,
+          "confidence": "high"
+        },
+        {
+          "word": "కాకపోవచ్చు.",
+          "start": 14.979,
+          "end": 15.599,
+          "score": 0.996,
+          "confidence": "high"
+        },
+        {
+          "word": "దాన్ని",
+          "start": 16.1,
+          "end": 16.42,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "ఆర్టిఫిషియల్",
+          "start": 16.7,
+          "end": 17.321,
+          "score": 0.868,
+          "confidence": "high"
+        },
+        {
+          "word": "ఇంటెలిజెన్స్",
+          "start": 17.401,
+          "end": 17.902,
+          "score": 0.832,
+          "confidence": "high"
+        },
+        {
+          "word": "ఉపయోగించి",
+          "start": 17.962,
+          "end": 18.482,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "తయారు",
+          "start": 18.643,
+          "end": 18.963,
+          "score": 0.964,
+          "confidence": "high"
+        },
+        {
+          "word": "చేసి",
+          "start": 18.983,
+          "end": 19.183,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "ఉండవచ్చు.",
+          "start": 19.223,
+          "end": 19.624,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "దీనినే",
+          "start": 20.204,
+          "end": 20.585,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "ఏఐ",
+          "start": 21.325,
+          "end": 21.446,
+          "score": 0.825,
+          "confidence": "high"
+        },
+        {
+          "word": "వాయిస్",
+          "start": 21.566,
+          "end": 21.806,
+          "score": 0.823,
+          "confidence": "high"
+        },
+        {
+          "word": "క్లోనింగ్",
+          "start": 21.866,
+          "end": 22.186,
+          "score": 0.83,
+          "confidence": "high"
+        },
+        {
+          "word": "అంటారు.",
+          "start": 22.206,
+          "end": 22.527,
+          "score": 0.972,
+          "confidence": "high"
+        }
+      ],
+      "alignment_mode": "ctc_word_verified"
+    },
+    {
+      "scene_id": "03",
+      "title": "How Does It Work?",
+      "narration_text": "అసలు ఇది ఎలా పనిచేస్తుంది? మనిషి మాట్లాడేటప్పుడు అతని గొంతులో ఒక ప్రత్యేకమైన శబ్ద లక్షణం ఉంటుంది. ఏఐ టెక్నాలజీ ఆ గొంతులోని లక్షణాలను విశ్లేషించి ఆ గొంతును పోలిన కొత్త మాటలను సృష్టించగలదు. అంటే, ఒక వ్యక్తి నిజంగా మాట్లాడకపోయినా అతని గొంతులా వినిపించే మాటలను తయారు చేయవచ్చు.",
+      "voice_start": 23.0012,
+      "voice_end": 42.2311,
+      "speech_duration": 19.2299,
+      "speech_islands": [
+        {
+          "index": 11,
+          "start": 23.0012,
+          "end": 24.4028,
+          "duration": 1.4016
+        },
+        {
+          "index": 12,
+          "start": 24.9442,
+          "end": 29.3629,
+          "duration": 4.4187
+        },
+        {
+          "index": 13,
+          "start": 29.8709,
+          "end": 36.0211,
+          "duration": 6.1502
+        },
+        {
+          "index": 14,
+          "start": 36.4881,
+          "end": 42.2311,
+          "duration": 5.743
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "03_a",
+          "text": "అసలు ఇది ఎలా పనిచేస్తుంది?",
+          "voice_start": 23.0012,
+          "voice_end": 24.4028,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "అసలు",
+              "start": 23.001,
+              "end": 23.252,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఇది",
+              "start": 23.252,
+              "end": 23.476,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఎలా",
+              "start": 23.476,
+              "end": 23.634,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పనిచేస్తుంది?",
+              "start": 23.634,
+              "end": 24.403,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "03_b",
+          "text": "మనిషి మాట్లాడేటప్పుడు అతని గొంతులో ఒక ప్రత్యేకమైన శబ్ద లక్షణం ఉంటుంది.",
+          "voice_start": 24.9442,
+          "voice_end": 29.3629,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "మనిషి",
+              "start": 24.944,
+              "end": 25.17,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మాట్లాడేటప్పుడు",
+              "start": 25.17,
+              "end": 26.016,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అతని",
+              "start": 26.016,
+              "end": 26.406,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "గొంతులో",
+              "start": 26.406,
+              "end": 26.845,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఒక",
+              "start": 26.845,
+              "end": 27.033,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ప్రత్యేకమైన",
+              "start": 27.033,
+              "end": 28.071,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "శబ్ద",
+              "start": 28.071,
+              "end": 28.301,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "లక్షణం",
+              "start": 28.301,
+              "end": 28.871,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఉంటుంది.",
+              "start": 28.871,
+              "end": 29.363,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "03_c",
+          "text": "ఏఐ టెక్నాలజీ ఆ గొంతులోని లక్షణాలను విశ్లేషించి ఆ గొంతును పోలిన కొత్త మాటలను సృష్టించగలదు.",
+          "voice_start": 29.8709,
+          "voice_end": 36.0211,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "ఏఐ",
+              "start": 29.871,
+              "end": 29.992,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "టెక్నాలజీ",
+              "start": 29.992,
+              "end": 30.498,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఆ",
+              "start": 30.498,
+              "end": 30.614,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "గొంతులోని",
+              "start": 30.614,
+              "end": 31.437,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "లక్షణాలను",
+              "start": 31.437,
+              "end": 31.963,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "విశ్లేషించి",
+              "start": 31.963,
+              "end": 32.793,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఆ",
+              "start": 32.793,
+              "end": 33.015,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "గొంతును",
+              "start": 33.015,
+              "end": 33.588,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పోలిన",
+              "start": 33.588,
+              "end": 33.966,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కొత్త",
+              "start": 33.966,
+              "end": 34.25,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మాటలను",
+              "start": 34.25,
+              "end": 34.891,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "సృష్టించగలదు.",
+              "start": 34.891,
+              "end": 36.021,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "03_d",
+          "text": "అంటే, ఒక వ్యక్తి నిజంగా మాట్లాడకపోయినా అతని గొంతులా వినిపించే మాటలను తయారు చేయవచ్చు.",
+          "voice_start": 36.4881,
+          "voice_end": 42.2311,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "అంటే,",
+              "start": 36.488,
+              "end": 36.732,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఒక",
+              "start": 36.732,
+              "end": 36.91,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వ్యక్తి",
+              "start": 36.91,
+              "end": 37.749,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "నిజంగా",
+              "start": 37.749,
+              "end": 38.114,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మాట్లాడకపోయినా",
+              "start": 38.114,
+              "end": 39.032,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అతని",
+              "start": 39.032,
+              "end": 39.685,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "గొంతులా",
+              "start": 39.685,
+              "end": 40.064,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వినిపించే",
+              "start": 40.064,
+              "end": 40.46,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మాటలను",
+              "start": 40.46,
+              "end": 40.968,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "తయారు",
+              "start": 40.968,
+              "end": 41.349,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "చేయవచ్చు.",
+              "start": 41.349,
+              "end": 42.231,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 683,
+      "window_start": 22.766667,
+      "window_end_frame": 1275,
+      "window_end": 42.5,
+      "mms_fa_words": [
+        {
+          "word": "అసలు",
+          "start": 23.001,
+          "end": 23.241,
+          "score": 0.79,
+          "confidence": "high"
+        },
+        {
+          "word": "ఇది",
+          "start": 23.241,
+          "end": 23.361,
+          "score": 0.978,
+          "confidence": "high"
+        },
+        {
+          "word": "ఎలా",
+          "start": 23.461,
+          "end": 23.602,
+          "score": 0.997,
+          "confidence": "high"
+        },
+        {
+          "word": "పనిచేస్తుంది?",
+          "start": 23.682,
+          "end": 24.282,
+          "score": 0.831,
+          "confidence": "high"
+        },
+        {
+          "word": "మనిషి",
+          "start": 24.982,
+          "end": 25.322,
+          "score": 0.846,
+          "confidence": "high"
+        },
+        {
+          "word": "మాట్లాడేటప్పుడు",
+          "start": 25.362,
+          "end": 26.123,
+          "score": 0.984,
+          "confidence": "high"
+        },
+        {
+          "word": "అతని",
+          "start": 26.403,
+          "end": 26.643,
+          "score": 0.985,
+          "confidence": "high"
+        },
+        {
+          "word": "గొంతులో",
+          "start": 26.703,
+          "end": 27.083,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "ఒక",
+          "start": 27.123,
+          "end": 27.424,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "ప్రత్యేకమైన",
+          "start": 27.524,
+          "end": 28.304,
+          "score": 0.993,
+          "confidence": "high"
+        },
+        {
+          "word": "శబ్ద",
+          "start": 28.364,
+          "end": 28.624,
+          "score": 0.812,
+          "confidence": "high"
+        },
+        {
+          "word": "లక్షణం",
+          "start": 28.664,
+          "end": 29.004,
+          "score": 0.808,
+          "confidence": "high"
+        },
+        {
+          "word": "ఉంటుంది.",
+          "start": 29.024,
+          "end": 29.364,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "ఏఐ",
+          "start": 30.065,
+          "end": 30.185,
+          "score": 0.859,
+          "confidence": "high"
+        },
+        {
+          "word": "టెక్నాలజీ",
+          "start": 30.265,
+          "end": 30.745,
+          "score": 0.912,
+          "confidence": "high"
+        },
+        {
+          "word": "ఆ",
+          "start": 31.145,
+          "end": 31.185,
+          "score": 1.0,
+          "confidence": "high"
+        },
+        {
+          "word": "గొంతులోని",
+          "start": 31.325,
+          "end": 31.846,
+          "score": 0.991,
+          "confidence": "high"
+        },
+        {
+          "word": "లక్షణాలను",
+          "start": 31.886,
+          "end": 32.426,
+          "score": 0.883,
+          "confidence": "high"
+        },
+        {
+          "word": "విశ్లేషించి",
+          "start": 32.446,
+          "end": 33.046,
+          "score": 0.87,
+          "confidence": "high"
+        },
+        {
+          "word": "ఆ",
+          "start": 33.467,
+          "end": 33.507,
+          "score": 1.0,
+          "confidence": "high"
+        },
+        {
+          "word": "గొంతును",
+          "start": 33.647,
+          "end": 34.047,
+          "score": 0.995,
+          "confidence": "high"
+        },
+        {
+          "word": "పోలిన",
+          "start": 34.087,
+          "end": 34.407,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "కొత్త",
+          "start": 34.527,
+          "end": 34.847,
+          "score": 1.0,
+          "confidence": "high"
+        },
+        {
+          "word": "మాటలను",
+          "start": 34.907,
+          "end": 35.308,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "సృష్టించగలదు.",
+          "start": 35.348,
+          "end": 36.008,
+          "score": 0.872,
+          "confidence": "high"
+        },
+        {
+          "word": "అంటే,",
+          "start": 36.488,
+          "end": 36.748,
+          "score": 1.0,
+          "confidence": "high"
+        },
+        {
+          "word": "ఒక",
+          "start": 37.228,
+          "end": 37.369,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "వ్యక్తి",
+          "start": 37.429,
+          "end": 37.769,
+          "score": 0.996,
+          "confidence": "high"
+        },
+        {
+          "word": "నిజంగా",
+          "start": 37.849,
+          "end": 38.289,
+          "score": 0.979,
+          "confidence": "high"
+        },
+        {
+          "word": "మాట్లాడకపోయినా",
+          "start": 38.389,
+          "end": 39.149,
+          "score": 0.955,
+          "confidence": "high"
+        },
+        {
+          "word": "అతని",
+          "start": 39.57,
+          "end": 39.81,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "గొంతులా",
+          "start": 39.89,
+          "end": 40.31,
+          "score": 0.981,
+          "confidence": "high"
+        },
+        {
+          "word": "వినిపించే",
+          "start": 40.37,
+          "end": 40.79,
+          "score": 0.978,
+          "confidence": "high"
+        },
+        {
+          "word": "మాటలను",
+          "start": 40.91,
+          "end": 41.391,
+          "score": 0.969,
+          "confidence": "high"
+        },
+        {
+          "word": "తయారు",
+          "start": 41.491,
+          "end": 41.811,
+          "score": 0.954,
+          "confidence": "high"
+        },
+        {
+          "word": "చేయవచ్చు.",
+          "start": 41.831,
+          "end": 42.211,
+          "score": 0.793,
+          "confidence": "high"
+        }
+      ],
+      "alignment_mode": "ctc_word_verified"
+    },
+    {
+      "scene_id": "04",
+      "title": "How Scammers Exploit It",
+      "narration_text": "ఇప్పుడు అసలు ప్రమాదం ఎక్కడుందో చూద్దాం. మోసగాళ్లు ఈ టెక్నాలజీని ఉపయోగించి మన బంధువుల్లా నటిస్తూ ఫోన్ చేయవచ్చు. అత్యవసర పరిస్థితి వచ్చిందని, వెంటనే డబ్బులు పంపాలని ఒత్తిడి చేయవచ్చు.",
+      "voice_start": 42.7612,
+      "voice_end": 54.6278,
+      "speech_duration": 11.8666,
+      "speech_islands": [
+        {
+          "index": 15,
+          "start": 42.7612,
+          "end": 44.7604,
+          "duration": 1.9992
+        },
+        {
+          "index": 16,
+          "start": 45.2715,
+          "end": 50.0385,
+          "duration": 4.767
+        },
+        {
+          "index": 17,
+          "start": 50.5295,
+          "end": 54.6278,
+          "duration": 4.0983
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "04_a",
+          "text": "ఇప్పుడు అసలు ప్రమాదం ఎక్కడుందో చూద్దాం.",
+          "voice_start": 42.7612,
+          "voice_end": 44.7604,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "ఇప్పుడు",
+              "start": 42.761,
+              "end": 43.045,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అసలు",
+              "start": 43.045,
+              "end": 43.312,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ప్రమాదం",
+              "start": 43.312,
+              "end": 43.791,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఎక్కడుందో",
+              "start": 43.791,
+              "end": 44.225,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "చూద్దాం.",
+              "start": 44.225,
+              "end": 44.76,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "04_b",
+          "text": "మోసగాళ్లు ఈ టెక్నాలజీని ఉపయోగించి మన బంధువుల్లా నటిస్తూ ఫోన్ చేయవచ్చు.",
+          "voice_start": 45.2715,
+          "voice_end": 50.0385,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "మోసగాళ్లు",
+              "start": 45.272,
+              "end": 45.781,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఈ",
+              "start": 45.781,
+              "end": 45.911,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "టెక్నాలజీని",
+              "start": 45.911,
+              "end": 46.796,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఉపయోగించి",
+              "start": 46.796,
+              "end": 47.46,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మన",
+              "start": 47.46,
+              "end": 47.915,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "బంధువుల్లా",
+              "start": 47.915,
+              "end": 48.48,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "నటిస్తూ",
+              "start": 48.48,
+              "end": 48.803,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఫోన్",
+              "start": 48.803,
+              "end": 49.235,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "చేయవచ్చు.",
+              "start": 49.235,
+              "end": 50.038,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "04_c",
+          "text": "అత్యవసర పరిస్థితి వచ్చిందని, వెంటనే డబ్బులు పంపాలని ఒత్తిడి చేయవచ్చు.",
+          "voice_start": 50.5295,
+          "voice_end": 54.6278,
+          "alignment_method": "exact_speech_island_1to1",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "అత్యవసర",
+              "start": 50.529,
+              "end": 51.058,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పరిస్థితి",
+              "start": 51.058,
+              "end": 51.753,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వచ్చిందని,",
+              "start": 51.753,
+              "end": 52.464,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వెంటనే",
+              "start": 52.464,
+              "end": 52.697,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "డబ్బులు",
+              "start": 52.697,
+              "end": 53.01,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పంపాలని",
+              "start": 53.01,
+              "end": 53.368,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఒత్తిడి",
+              "start": 53.368,
+              "end": 53.877,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "చేయవచ్చు.",
+              "start": 53.877,
+              "end": 54.628,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 1275,
+      "window_start": 42.5,
+      "window_end_frame": 1647,
+      "window_end": 54.9,
+      "mms_fa_words": [
+        {
+          "word": "ఇప్పుడు",
+          "start": 42.761,
+          "end": 43.041,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "అసలు",
+          "start": 43.242,
+          "end": 43.482,
+          "score": 0.996,
+          "confidence": "high"
+        },
+        {
+          "word": "ప్రమాదం",
+          "start": 43.542,
+          "end": 43.982,
+          "score": 0.997,
+          "confidence": "high"
+        },
+        {
+          "word": "ఎక్కడుందో",
+          "start": 44.002,
+          "end": 44.362,
+          "score": 0.9,
+          "confidence": "high"
+        },
+        {
+          "word": "చూద్దాం.",
+          "start": 44.422,
+          "end": 44.742,
+          "score": 0.995,
+          "confidence": "high"
+        },
+        {
+          "word": "మోసగాళ్లు",
+          "start": 45.303,
+          "end": 45.983,
+          "score": 0.995,
+          "confidence": "high"
+        },
+        {
+          "word": "ఈ",
+          "start": 46.203,
+          "end": 46.243,
+          "score": 1.0,
+          "confidence": "high"
+        },
+        {
+          "word": "టెక్నాలజీని",
+          "start": 46.303,
+          "end": 46.904,
+          "score": 0.927,
+          "confidence": "high"
+        },
+        {
+          "word": "ఉపయోగించి",
+          "start": 46.944,
+          "end": 47.464,
+          "score": 1.0,
+          "confidence": "high"
+        },
+        {
+          "word": "మన",
+          "start": 47.864,
+          "end": 48.044,
+          "score": 1.0,
+          "confidence": "high"
+        },
+        {
+          "word": "బంధువుల్లా",
+          "start": 48.144,
+          "end": 48.705,
+          "score": 0.951,
+          "confidence": "high"
+        },
+        {
+          "word": "నటిస్తూ",
+          "start": 48.785,
+          "end": 49.245,
+          "score": 0.911,
+          "confidence": "high"
+        },
+        {
+          "word": "ఫోన్",
+          "start": 49.345,
+          "end": 49.565,
+          "score": 0.948,
+          "confidence": "high"
+        },
+        {
+          "word": "చేయవచ్చు.",
+          "start": 49.605,
+          "end": 50.005,
+          "score": 0.779,
+          "confidence": "high"
+        },
+        {
+          "word": "అత్యవసర",
+          "start": 50.566,
+          "end": 51.106,
+          "score": 0.996,
+          "confidence": "high"
+        },
+        {
+          "word": "పరిస్థితి",
+          "start": 51.126,
+          "end": 51.506,
+          "score": 0.893,
+          "confidence": "high"
+        },
+        {
+          "word": "వచ్చిందని,",
+          "start": 51.506,
+          "end": 51.926,
+          "score": 0.794,
+          "confidence": "high"
+        },
+        {
+          "word": "వెంటనే",
+          "start": 52.326,
+          "end": 52.767,
+          "score": 0.994,
+          "confidence": "high"
+        },
+        {
+          "word": "డబ్బులు",
+          "start": 52.907,
+          "end": 53.207,
+          "score": 0.989,
+          "confidence": "high"
+        },
+        {
+          "word": "పంపాలని",
+          "start": 53.247,
+          "end": 53.727,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "ఒత్తిడి",
+          "start": 53.887,
+          "end": 54.208,
+          "score": 0.98,
+          "confidence": "high"
+        },
+        {
+          "word": "చేయవచ్చు.",
+          "start": 54.228,
+          "end": 54.608,
+          "score": 0.759,
+          "confidence": "high"
+        }
+      ],
+      "alignment_mode": "ctc_word_verified"
+    },
+    {
+      "scene_id": "05",
+      "title": "Why People Get Tricked",
+      "narration_text": "మనకు పరిచయమైన గొంతు వినిపించగానే నమ్మకం కలుగుతుంది. దానికి భయం, తొందర జతైతే... ఆలోచించకుండా డబ్బులు పంపే ప్రమాదం ఉంటుంది.",
+      "voice_start": 55.1921,
+      "voice_end": 63.4688,
+      "speech_duration": 8.2767,
+      "speech_islands": [
+        {
+          "index": 18,
+          "start": 55.1921,
+          "end": 58.2312,
+          "duration": 3.0391
+        },
+        {
+          "index": 19,
+          "start": 58.7064,
+          "end": 59.6033,
+          "duration": 0.8969
+        },
+        {
+          "index": 20,
+          "start": 59.8913,
+          "end": 60.7668,
+          "duration": 0.8755
+        },
+        {
+          "index": 21,
+          "start": 61.0472,
+          "end": 63.4688,
+          "duration": 2.4216
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "05_a",
+          "text": "మనకు పరిచయమైన గొంతు వినిపించగానే నమ్మకం కలుగుతుంది.",
+          "voice_start": 55.1921,
+          "voice_end": 59.6033,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "మనకు",
+              "start": 55.192,
+              "end": 55.597,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పరిచయమైన",
+              "start": 55.597,
+              "end": 56.239,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "గొంతు",
+              "start": 56.239,
+              "end": 56.55,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వినిపించగానే",
+              "start": 56.55,
+              "end": 57.571,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "నమ్మకం",
+              "start": 57.571,
+              "end": 58.789,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కలుగుతుంది.",
+              "start": 58.789,
+              "end": 59.603,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "05_b",
+          "text": "దానికి భయం, తొందర జతైతే...",
+          "voice_start": 59.8913,
+          "voice_end": 61.4887,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "దానికి",
+              "start": 59.891,
+              "end": 60.216,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "భయం,",
+              "start": 60.216,
+              "end": 60.479,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "తొందర",
+              "start": 60.479,
+              "end": 61.207,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "జతైతే...",
+              "start": 61.207,
+              "end": 61.489,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "05_c",
+          "text": "ఆలోచించకుండా డబ్బులు పంపే ప్రమాదం ఉంటుంది.",
+          "voice_start": 61.4887,
+          "voice_end": 63.4688,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "ఆలోచించకుండా",
+              "start": 61.489,
+              "end": 62.106,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "డబ్బులు",
+              "start": 62.106,
+              "end": 62.383,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పంపే",
+              "start": 62.383,
+              "end": 62.626,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ప్రమాదం",
+              "start": 62.626,
+              "end": 63.056,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఉంటుంది.",
+              "start": 63.056,
+              "end": 63.469,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 1647,
+      "window_start": 54.9,
+      "window_end_frame": 1912,
+      "window_end": 63.733333,
+      "mms_fa_words": [
+        {
+          "word": "మనకు",
+          "start": 55.212,
+          "end": 55.473,
+          "score": 1.0,
+          "confidence": "high"
+        },
+        {
+          "word": "పరిచయమైన",
+          "start": 55.553,
+          "end": 56.154,
+          "score": 0.995,
+          "confidence": "high"
+        },
+        {
+          "word": "గొంతు",
+          "start": 56.194,
+          "end": 56.455,
+          "score": 0.994,
+          "confidence": "high"
+        },
+        {
+          "word": "వినిపించగానే",
+          "start": 56.495,
+          "end": 57.136,
+          "score": 0.985,
+          "confidence": "high"
+        },
+        {
+          "word": "నమ్మకం",
+          "start": 57.337,
+          "end": 57.737,
+          "score": 0.981,
+          "confidence": "high"
+        },
+        {
+          "word": "కలుగుతుంది.",
+          "start": 57.757,
+          "end": 58.218,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "దానికి",
+          "start": 58.759,
+          "end": 59.06,
+          "score": 1.0,
+          "confidence": "high"
+        },
+        {
+          "word": "భయం,",
+          "start": 59.16,
+          "end": 59.521,
+          "score": 0.961,
+          "confidence": "high"
+        },
+        {
+          "word": "తొందర",
+          "start": 59.861,
+          "end": 60.202,
+          "score": 0.996,
+          "confidence": "high"
+        },
+        {
+          "word": "జతైతే...",
+          "start": 60.242,
+          "end": 60.643,
+          "score": 0.995,
+          "confidence": "high"
+        },
+        {
+          "word": "ఆలోచించకుండా",
+          "start": 61.104,
+          "end": 61.905,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "డబ్బులు",
+          "start": 62.046,
+          "end": 62.427,
+          "score": 0.994,
+          "confidence": "high"
+        },
+        {
+          "word": "పంపే",
+          "start": 62.447,
+          "end": 62.687,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "ప్రమాదం",
+          "start": 62.747,
+          "end": 63.128,
+          "score": 0.972,
+          "confidence": "high"
+        },
+        {
+          "word": "ఉంటుంది.",
+          "start": 63.148,
+          "end": 63.469,
+          "score": 0.995,
+          "confidence": "high"
+        }
+      ],
+      "alignment_mode": "ctc_word_verified"
+    },
+    {
+      "scene_id": "06",
+      "title": "How To Protect Yourself",
+      "narration_text": "మరి ఇలాంటి మోసాల నుంచి ఎలా కాపాడుకోవాలి? ఎవరైనా ఫోన్ చేసి అత్యవసరంగా డబ్బులు అడిగితే వెంటనే పంపకండి. ముందుగా కాల్ కట్ చేయండి. మీ దగ్గర ఇప్పటికే ఉన్న అసలు ఫోన్ నంబర్‌కు తిరిగి కాల్ చేసి నిర్ధారించుకోండి. అవసరమైతే మరో కుటుంబ సభ్యుడిని కూడా సంప్రదించండి. ఎప్పటికీ మీ యూపీఐ పిన్, ఓటీపీ లేదా బ్యాంకింగ్ పాస్‌వర్డ్‌లను ఎవరికీ చెప్పకండి.",
+      "voice_start": 64.0066,
+      "voice_end": 87.7811,
+      "speech_duration": 23.7745,
+      "speech_islands": [
+        {
+          "index": 22,
+          "start": 64.0066,
+          "end": 66.7083,
+          "duration": 2.7017
+        },
+        {
+          "index": 23,
+          "start": 67.2457,
+          "end": 70.1489,
+          "duration": 2.9032
+        },
+        {
+          "index": 24,
+          "start": 70.4377,
+          "end": 71.522,
+          "duration": 1.0843
+        },
+        {
+          "index": 25,
+          "start": 71.9944,
+          "end": 73.4061,
+          "duration": 1.4117
+        },
+        {
+          "index": 26,
+          "start": 73.867,
+          "end": 78.1775,
+          "duration": 4.3105
+        },
+        {
+          "index": 27,
+          "start": 78.6569,
+          "end": 81.6486,
+          "duration": 2.9917
+        },
+        {
+          "index": 28,
+          "start": 82.1877,
+          "end": 84.0518,
+          "duration": 1.8641
+        },
+        {
+          "index": 29,
+          "start": 84.3244,
+          "end": 84.905,
+          "duration": 0.5806
+        },
+        {
+          "index": 30,
+          "start": 85.1303,
+          "end": 87.7811,
+          "duration": 2.6508
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "06_a",
+          "text": "మరి ఇలాంటి మోసాల నుంచి ఎలా కాపాడుకోవాలి?",
+          "voice_start": 64.0066,
+          "voice_end": 66.7083,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "మరి",
+              "start": 64.007,
+              "end": 64.173,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఇలాంటి",
+              "start": 64.173,
+              "end": 64.618,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మోసాల",
+              "start": 64.618,
+              "end": 64.967,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "నుంచి",
+              "start": 64.967,
+              "end": 65.308,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఎలా",
+              "start": 65.308,
+              "end": 65.767,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కాపాడుకోవాలి?",
+              "start": 65.767,
+              "end": 66.708,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "06_b",
+          "text": "ఎవరైనా ఫోన్ చేసి అత్యవసరంగా డబ్బులు అడిగితే వెంటనే పంపకండి.",
+          "voice_start": 67.2457,
+          "voice_end": 71.522,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "ఎవరైనా",
+              "start": 67.246,
+              "end": 67.575,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఫోన్",
+              "start": 67.575,
+              "end": 67.889,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "చేసి",
+              "start": 67.889,
+              "end": 68.144,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అత్యవసరంగా",
+              "start": 68.144,
+              "end": 69.172,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "డబ్బులు",
+              "start": 69.172,
+              "end": 69.648,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అడిగితే",
+              "start": 69.648,
+              "end": 70.412,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వెంటనే",
+              "start": 70.412,
+              "end": 70.891,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పంపకండి.",
+              "start": 70.891,
+              "end": 71.522,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "06_c",
+          "text": "ముందుగా కాల్ కట్ చేయండి.",
+          "voice_start": 71.9944,
+          "voice_end": 73.4061,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "ముందుగా",
+              "start": 71.994,
+              "end": 72.303,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కాల్",
+              "start": 72.303,
+              "end": 72.471,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కట్",
+              "start": 72.471,
+              "end": 72.785,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "చేయండి.",
+              "start": 72.785,
+              "end": 73.406,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "06_d",
+          "text": "మీ దగ్గర ఇప్పటికే ఉన్న అసలు ఫోన్ నంబర్‌కు తిరిగి కాల్ చేసి నిర్ధారించుకోండి.",
+          "voice_start": 73.867,
+          "voice_end": 79.4516,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "మీ",
+              "start": 73.867,
+              "end": 73.956,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "దగ్గర",
+              "start": 73.956,
+              "end": 74.297,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఇప్పటికే",
+              "start": 74.297,
+              "end": 74.958,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఉన్న",
+              "start": 74.958,
+              "end": 75.168,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అసలు",
+              "start": 75.168,
+              "end": 75.613,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఫోన్",
+              "start": 75.613,
+              "end": 75.888,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "నంబర్‌కు",
+              "start": 75.888,
+              "end": 76.686,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "తిరిగి",
+              "start": 76.686,
+              "end": 77.061,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కాల్",
+              "start": 77.061,
+              "end": 77.455,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "చేసి",
+              "start": 77.455,
+              "end": 77.749,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "నిర్ధారించుకోండి.",
+              "start": 77.749,
+              "end": 79.452,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "06_e",
+          "text": "అవసరమైతే మరో కుటుంబ సభ్యుడిని కూడా సంప్రదించండి.",
+          "voice_start": 79.4516,
+          "voice_end": 83.0588,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "అవసరమైతే",
+              "start": 79.452,
+              "end": 80.099,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మరో",
+              "start": 80.099,
+              "end": 80.275,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కుటుంబ",
+              "start": 80.275,
+              "end": 80.621,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "సభ్యుడిని",
+              "start": 80.621,
+              "end": 81.323,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కూడా",
+              "start": 81.323,
+              "end": 82.231,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "సంప్రదించండి.",
+              "start": 82.231,
+              "end": 83.059,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "06_f",
+          "text": "ఎప్పటికీ మీ యూపీఐ పిన్, ఓటీపీ లేదా బ్యాంకింగ్ పాస్‌వర్డ్‌లను ఎవరికీ చెప్పకండి.",
+          "voice_start": 83.0588,
+          "voice_end": 87.7811,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "ఎప్పటికీ",
+              "start": 83.059,
+              "end": 83.528,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మీ",
+              "start": 83.528,
+              "end": 83.591,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "యూపీఐ",
+              "start": 83.591,
+              "end": 83.867,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పిన్,",
+              "start": 83.867,
+              "end": 84.373,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఓటీపీ",
+              "start": 84.373,
+              "end": 84.595,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "లేదా",
+              "start": 84.595,
+              "end": 84.837,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "బ్యాంకింగ్",
+              "start": 84.837,
+              "end": 85.396,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పాస్‌వర్డ్‌లను",
+              "start": 85.396,
+              "end": 86.379,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఎవరికీ",
+              "start": 86.379,
+              "end": 86.914,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "చెప్పకండి.",
+              "start": 86.914,
+              "end": 87.781,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 1912,
+      "window_start": 63.733333,
+      "window_end_frame": 2641,
+      "window_end": 88.033333,
+      "mms_fa_words": [
+        {
+          "word": "మరి",
+          "start": 64.027,
+          "end": 64.207,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "ఇలాంటి",
+          "start": 64.447,
+          "end": 64.827,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "మోసాల",
+          "start": 64.847,
+          "end": 65.207,
+          "score": 0.797,
+          "confidence": "high"
+        },
+        {
+          "word": "నుంచి",
+          "start": 65.247,
+          "end": 65.468,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "ఎలా",
+          "start": 65.688,
+          "end": 65.828,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "కాపాడుకోవాలి?",
+          "start": 65.908,
+          "end": 66.608,
+          "score": 0.984,
+          "confidence": "high"
+        },
+        {
+          "word": "ఎవరైనా",
+          "start": 67.329,
+          "end": 67.709,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "ఫోన్",
+          "start": 67.809,
+          "end": 68.029,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "చేసి",
+          "start": 68.089,
+          "end": 68.369,
+          "score": 1.0,
+          "confidence": "high"
+        },
+        {
+          "word": "అత్యవసరంగా",
+          "start": 68.649,
+          "end": 69.37,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "డబ్బులు",
+          "start": 69.47,
+          "end": 69.73,
+          "score": 0.856,
+          "confidence": "high"
+        },
+        {
+          "word": "అడిగితే",
+          "start": 69.73,
+          "end": 70.03,
+          "score": 0.889,
+          "confidence": "high"
+        },
+        {
+          "word": "వెంటనే",
+          "start": 70.511,
+          "end": 70.991,
+          "score": 0.98,
+          "confidence": "high"
+        },
+        {
+          "word": "పంపకండి.",
+          "start": 71.051,
+          "end": 71.531,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "ముందుగా",
+          "start": 72.032,
+          "end": 72.392,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "కాల్",
+          "start": 72.632,
+          "end": 72.852,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "కట్",
+          "start": 72.892,
+          "end": 73.032,
+          "score": 0.89,
+          "confidence": "high"
+        },
+        {
+          "word": "చేయండి.",
+          "start": 73.092,
+          "end": 73.412,
+          "score": 0.995,
+          "confidence": "high"
+        },
+        {
+          "word": "మీ",
+          "start": 73.893,
+          "end": 74.013,
+          "score": 1.0,
+          "confidence": "high"
+        },
+        {
+          "word": "దగ్గర",
+          "start": 74.053,
+          "end": 74.393,
+          "score": 0.869,
+          "confidence": "high"
+        },
+        {
+          "word": "ఇప్పటికే",
+          "start": 74.593,
+          "end": 75.013,
+          "score": 0.996,
+          "confidence": "high"
+        },
+        {
+          "word": "ఉన్న",
+          "start": 75.113,
+          "end": 75.293,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "అసలు",
+          "start": 75.414,
+          "end": 75.694,
+          "score": 0.993,
+          "confidence": "high"
+        },
+        {
+          "word": "ఫోన్",
+          "start": 75.734,
+          "end": 75.894,
+          "score": 0.997,
+          "confidence": "high"
+        },
+        {
+          "word": "నంబర్‌కు",
+          "start": 75.954,
+          "end": 76.314,
+          "score": 0.989,
+          "confidence": "high"
+        },
+        {
+          "word": "తిరిగి",
+          "start": 76.534,
+          "end": 76.834,
+          "score": 0.986,
+          "confidence": "high"
+        },
+        {
+          "word": "కాల్",
+          "start": 76.894,
+          "end": 77.095,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "చేసి",
+          "start": 77.135,
+          "end": 77.375,
+          "score": 1.0,
+          "confidence": "high"
+        },
+        {
+          "word": "నిర్ధారించుకోండి.",
+          "start": 77.435,
+          "end": 78.175,
+          "score": 0.957,
+          "confidence": "high"
+        },
+        {
+          "word": "అవసరమైతే",
+          "start": 78.696,
+          "end": 79.296,
+          "score": 0.995,
+          "confidence": "high"
+        },
+        {
+          "word": "మరో",
+          "start": 79.716,
+          "end": 79.936,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "కుటుంబ",
+          "start": 80.016,
+          "end": 80.357,
+          "score": 0.961,
+          "confidence": "high"
+        },
+        {
+          "word": "సభ్యుడిని",
+          "start": 80.397,
+          "end": 80.757,
+          "score": 0.741,
+          "confidence": "high"
+        },
+        {
+          "word": "కూడా",
+          "start": 80.757,
+          "end": 80.957,
+          "score": 0.943,
+          "confidence": "high"
+        },
+        {
+          "word": "సంప్రదించండి.",
+          "start": 81.017,
+          "end": 81.657,
+          "score": 0.918,
+          "confidence": "high"
+        },
+        {
+          "word": "ఎప్పటికీ",
+          "start": 82.318,
+          "end": 82.818,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "మీ",
+          "start": 83.018,
+          "end": 83.158,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "యూపీఐ",
+          "start": 83.278,
+          "end": 83.739,
+          "score": 0.691,
+          "confidence": "high"
+        },
+        {
+          "word": "పిన్,",
+          "start": 83.799,
+          "end": 83.959,
+          "score": 0.971,
+          "confidence": "high"
+        },
+        {
+          "word": "ఓటీపీ",
+          "start": 84.379,
+          "end": 84.799,
+          "score": 0.915,
+          "confidence": "high"
+        },
+        {
+          "word": "లేదా",
+          "start": 85.159,
+          "end": 85.36,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "బ్యాంకింగ్",
+          "start": 85.5,
+          "end": 85.92,
+          "score": 0.909,
+          "confidence": "high"
+        },
+        {
+          "word": "పాస్‌వర్డ్‌లను",
+          "start": 85.98,
+          "end": 86.58,
+          "score": 0.851,
+          "confidence": "high"
+        },
+        {
+          "word": "ఎవరికీ",
+          "start": 86.86,
+          "end": 87.301,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "చెప్పకండి.",
+          "start": 87.341,
+          "end": 87.801,
+          "score": 0.977,
+          "confidence": "high"
+        }
+      ],
+      "alignment_mode": "ctc_word_verified"
+    },
+    {
+      "scene_id": "07",
+      "title": "The Important Truth",
+      "narration_text": "గుర్తుంచుకోండి... గొంతు ఒక్కటే ఒక వ్యక్తి నిజమైన గుర్తింపుకు ఆధారం కాదు. ఏఐ డిటెక్షన్ టూల్స్ కూడా ప్రతిసారీ నూటికి నూరు శాతం ఖచ్చితంగా పనిచేస్తాయని అనుకోకండి.",
+      "voice_start": 88.2608,
+      "voice_end": 99.5189,
+      "speech_duration": 11.2581,
+      "speech_islands": [
+        {
+          "index": 31,
+          "start": 88.2608,
+          "end": 88.9822,
+          "duration": 0.7214
+        },
+        {
+          "index": 32,
+          "start": 89.4094,
+          "end": 93.2407,
+          "duration": 3.8313
+        },
+        {
+          "index": 33,
+          "start": 93.774,
+          "end": 96.1203,
+          "duration": 2.3463
+        },
+        {
+          "index": 34,
+          "start": 96.286,
+          "end": 99.5189,
+          "duration": 3.2329
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "07_a",
+          "text": "గుర్తుంచుకోండి...",
+          "voice_start": 88.2608,
+          "voice_end": 88.9822,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "గుర్తుంచుకోండి...",
+              "start": 88.261,
+              "end": 88.982,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "07_b",
+          "text": "గొంతు ఒక్కటే ఒక వ్యక్తి నిజమైన గుర్తింపుకు ఆధారం కాదు.",
+          "voice_start": 89.4094,
+          "voice_end": 93.2407,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "గొంతు",
+              "start": 89.409,
+              "end": 89.679,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఒక్కటే",
+              "start": 89.679,
+              "end": 90.168,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఒక",
+              "start": 90.168,
+              "end": 90.347,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వ్యక్తి",
+              "start": 90.347,
+              "end": 91.161,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "నిజమైన",
+              "start": 91.161,
+              "end": 91.575,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "గుర్తింపుకు",
+              "start": 91.575,
+              "end": 92.375,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఆధారం",
+              "start": 92.375,
+              "end": 92.837,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కాదు.",
+              "start": 92.837,
+              "end": 93.241,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "07_c",
+          "text": "ఏఐ డిటెక్షన్ టూల్స్ కూడా ప్రతిసారీ నూటికి నూరు శాతం ఖచ్చితంగా పనిచేస్తాయని అనుకోకండి.",
+          "voice_start": 93.774,
+          "voice_end": 99.5189,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "ఏఐ",
+              "start": 93.774,
+              "end": 93.878,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "డిటెక్షన్",
+              "start": 93.878,
+              "end": 94.277,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "టూల్స్",
+              "start": 94.277,
+              "end": 94.686,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కూడా",
+              "start": 94.686,
+              "end": 94.986,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ప్రతిసారీ",
+              "start": 94.986,
+              "end": 95.878,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "నూటికి",
+              "start": 95.878,
+              "end": 96.421,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "నూరు",
+              "start": 96.421,
+              "end": 96.636,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "శాతం",
+              "start": 96.636,
+              "end": 96.915,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఖచ్చితంగా",
+              "start": 96.915,
+              "end": 97.466,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పనిచేస్తాయని",
+              "start": 97.466,
+              "end": 98.721,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అనుకోకండి.",
+              "start": 98.721,
+              "end": 99.519,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 2641,
+      "window_start": 88.033333,
+      "window_end_frame": 2993,
+      "window_end": 99.766667,
+      "mms_fa_words": [
+        {
+          "word": "గుర్తుంచుకోండి...",
+          "start": 88.301,
+          "end": 88.962,
+          "score": 0.989,
+          "confidence": "high"
+        },
+        {
+          "word": "గొంతు",
+          "start": 89.503,
+          "end": 89.843,
+          "score": 0.967,
+          "confidence": "high"
+        },
+        {
+          "word": "ఒక్కటే",
+          "start": 89.964,
+          "end": 90.344,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "ఒక",
+          "start": 90.645,
+          "end": 90.785,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "వ్యక్తి",
+          "start": 90.845,
+          "end": 91.166,
+          "score": 0.99,
+          "confidence": "high"
+        },
+        {
+          "word": "నిజమైన",
+          "start": 91.286,
+          "end": 91.787,
+          "score": 0.983,
+          "confidence": "high"
+        },
+        {
+          "word": "గుర్తింపుకు",
+          "start": 91.827,
+          "end": 92.347,
+          "score": 0.993,
+          "confidence": "high"
+        },
+        {
+          "word": "ఆధారం",
+          "start": 92.628,
+          "end": 92.968,
+          "score": 0.982,
+          "confidence": "high"
+        },
+        {
+          "word": "కాదు.",
+          "start": 93.008,
+          "end": 93.229,
+          "score": 1.0,
+          "confidence": "high"
+        },
+        {
+          "word": "ఏఐ",
+          "start": 93.99,
+          "end": 94.09,
+          "score": 0.871,
+          "confidence": "high"
+        },
+        {
+          "word": "డిటెక్షన్",
+          "start": 94.17,
+          "end": 94.551,
+          "score": 0.821,
+          "confidence": "high"
+        },
+        {
+          "word": "టూల్స్",
+          "start": 94.631,
+          "end": 94.851,
+          "score": 0.996,
+          "confidence": "high"
+        },
+        {
+          "word": "కూడా",
+          "start": 94.891,
+          "end": 95.112,
+          "score": 0.98,
+          "confidence": "high"
+        },
+        {
+          "word": "ప్రతిసారీ",
+          "start": 95.352,
+          "end": 96.053,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "నూటికి",
+          "start": 96.354,
+          "end": 96.774,
+          "score": 0.996,
+          "confidence": "high"
+        },
+        {
+          "word": "నూరు",
+          "start": 96.875,
+          "end": 97.155,
+          "score": 0.987,
+          "confidence": "high"
+        },
+        {
+          "word": "శాతం",
+          "start": 97.195,
+          "end": 97.516,
+          "score": 0.778,
+          "confidence": "high"
+        },
+        {
+          "word": "ఖచ్చితంగా",
+          "start": 97.636,
+          "end": 98.217,
+          "score": 0.983,
+          "confidence": "high"
+        },
+        {
+          "word": "పనిచేస్తాయని",
+          "start": 98.297,
+          "end": 98.958,
+          "score": 0.988,
+          "confidence": "high"
+        },
+        {
+          "word": "అనుకోకండి.",
+          "start": 99.018,
+          "end": 99.539,
+          "score": 0.998,
+          "confidence": "high"
+        }
+      ],
+      "alignment_mode": "ctc_word_verified"
+    },
+    {
+      "scene_id": "08",
+      "title": "India Cyber Fraud Response",
+      "narration_text": "మీరు సైబర్ మోసానికి గురైతే వెంటనే 1930 నంబర్‌కు కాల్ చేయండి. లేదా cybercrime.gov.in వెబ్‌సైట్‌లో ఫిర్యాదు చేయండి.",
+      "voice_start": 100.0017,
+      "voice_end": 109.7289,
+      "speech_duration": 9.7272,
+      "speech_islands": [
+        {
+          "index": 35,
+          "start": 100.0017,
+          "end": 101.6328,
+          "duration": 1.6311
+        },
+        {
+          "index": 36,
+          "start": 101.9049,
+          "end": 105.1433,
+          "duration": 3.2384
+        },
+        {
+          "index": 37,
+          "start": 105.588,
+          "end": 106.0029,
+          "duration": 0.4149
+        },
+        {
+          "index": 38,
+          "start": 106.2396,
+          "end": 109.7289,
+          "duration": 3.4893
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "08_a",
+          "text": "మీరు సైబర్ మోసానికి గురైతే వెంటనే 1930 నంబర్‌కు కాల్ చేయండి.",
+          "voice_start": 100.0017,
+          "voice_end": 105.1433,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "మీరు",
+              "start": 100.002,
+              "end": 100.204,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "సైబర్",
+              "start": 100.204,
+              "end": 100.603,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మోసానికి",
+              "start": 100.603,
+              "end": 101.295,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "గురైతే",
+              "start": 101.295,
+              "end": 102.042,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వెంటనే",
+              "start": 102.042,
+              "end": 102.365,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "1930",
+              "start": 102.365,
+              "end": 103.41,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "నంబర్‌కు",
+              "start": 103.41,
+              "end": 104.045,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కాల్",
+              "start": 104.045,
+              "end": 104.468,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "చేయండి.",
+              "start": 104.468,
+              "end": 105.143,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "08_b",
+          "text": "లేదా cybercrime.gov.in వెబ్‌సైట్‌లో ఫిర్యాదు చేయండి.",
+          "voice_start": 105.588,
+          "voice_end": 109.7289,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "లేదా",
+              "start": 105.588,
+              "end": 105.807,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "cybercrime.gov.in",
+              "start": 105.807,
+              "end": 107.494,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వెబ్‌సైట్‌లో",
+              "start": 107.494,
+              "end": 108.335,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఫిర్యాదు",
+              "start": 108.335,
+              "end": 109.186,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "చేయండి.",
+              "start": 109.186,
+              "end": 109.729,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 2993,
+      "window_start": 99.766667,
+      "window_end_frame": 3300,
+      "window_end": 110.0,
+      "mms_fa_words": [
+        {
+          "word": "మీరు",
+          "start": 100.022,
+          "end": 100.222,
+          "score": 0.942,
+          "confidence": "high"
+        },
+        {
+          "word": "సైబర్",
+          "start": 100.302,
+          "end": 100.622,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "మోసానికి",
+          "start": 100.682,
+          "end": 101.103,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "గురైతే",
+          "start": 101.163,
+          "end": 101.523,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "వెంటనే",
+          "start": 101.963,
+          "end": 102.384,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "1930",
+          "start": 102.804,
+          "end": 102.84400000000001,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "నంబర్‌కు",
+          "start": 104.125,
+          "end": 104.485,
+          "score": 0.963,
+          "confidence": "high"
+        },
+        {
+          "word": "కాల్",
+          "start": 104.585,
+          "end": 104.765,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "చేయండి.",
+          "start": 104.805,
+          "end": 105.146,
+          "score": 0.971,
+          "confidence": "high"
+        },
+        {
+          "word": "లేదా",
+          "start": 105.626,
+          "end": 105.846,
+          "score": 1.0,
+          "confidence": "high"
+        },
+        {
+          "word": "cybercrime.gov.in",
+          "start": 106.306,
+          "end": 108.368,
+          "score": 0.549,
+          "confidence": "high"
+        },
+        {
+          "word": "వెబ్‌సైట్‌లో",
+          "start": 108.408,
+          "end": 108.888,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "ఫిర్యాదు",
+          "start": 109.008,
+          "end": 109.389,
+          "score": 0.993,
+          "confidence": "high"
+        },
+        {
+          "word": "చేయండి.",
+          "start": 109.409,
+          "end": 109.729,
+          "score": 0.959,
+          "confidence": "high"
+        }
+      ],
+      "alignment_mode": "ctc_word_verified"
+    },
+    {
+      "scene_id": "09",
+      "title": "Powerful Ending",
+      "narration_text": "కంగ్రాచ్యులేషన్స్! ఇప్పుడు మీరు ఏఐ వాయిస్ క్లోనింగ్ అంటే ఏమిటి, అది ఎలా పనిచేస్తుంది, మోసగాళ్లు దాన్ని ఎలా ఉపయోగిస్తారు, మనల్ని మనం ఎలా కాపాడుకోవాలో తెలుసుకున్నారు. ఒక్క విషయం గుర్తుంచుకోండి... గొంతును కాదు... గుర్తింపును నిర్ధారించుకోండి. ఇలాంటి ఆసక్తికరమైన టెక్నాలజీ విషయాలను సులభంగా తెలుసుకోవడానికి ప్రీమియం ఎక్స్‌ప్లెయిన్స్‌ను ఫాలో అవ్వండి. అండర్‌స్టాండ్ బియాండ్ హెడ్‌లైన్స్.",
+      "voice_start": 110.263,
+      "voice_end": 134.2366,
+      "speech_duration": 23.9736,
+      "speech_islands": [
+        {
+          "index": 39,
+          "start": 110.263,
+          "end": 111.1348,
+          "duration": 0.8718
+        },
+        {
+          "index": 40,
+          "start": 111.4556,
+          "end": 113.9562,
+          "duration": 2.5006
+        },
+        {
+          "index": 41,
+          "start": 114.1849,
+          "end": 115.4941,
+          "duration": 1.3092
+        },
+        {
+          "index": 42,
+          "start": 115.7911,
+          "end": 117.8681,
+          "duration": 2.077
+        },
+        {
+          "index": 43,
+          "start": 118.1662,
+          "end": 120.4189,
+          "duration": 2.2527
+        },
+        {
+          "index": 44,
+          "start": 120.927,
+          "end": 122.2019,
+          "duration": 1.2749
+        },
+        {
+          "index": 45,
+          "start": 122.6368,
+          "end": 123.4646,
+          "duration": 0.8278
+        },
+        {
+          "index": 46,
+          "start": 123.6946,
+          "end": 125.2531,
+          "duration": 1.5585
+        },
+        {
+          "index": 47,
+          "start": 125.856,
+          "end": 129.9417,
+          "duration": 4.0857
+        },
+        {
+          "index": 48,
+          "start": 130.2264,
+          "end": 131.8921,
+          "duration": 1.6657
+        },
+        {
+          "index": 49,
+          "start": 132.3794,
+          "end": 134.2366,
+          "duration": 1.8572
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "09_a",
+          "text": "కంగ్రాచ్యులేషన్స్!",
+          "voice_start": 110.263,
+          "voice_end": 111.1348,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "కంగ్రాచ్యులేషన్స్!",
+              "start": 110.263,
+              "end": 111.135,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "09_b",
+          "text": "ఇప్పుడు మీరు ఏఐ వాయిస్ క్లోనింగ్ అంటే ఏమిటి, అది ఎలా పనిచేస్తుంది, మోసగాళ్లు దాన్ని ఎలా ఉపయోగిస్తారు, మనల్ని మనం ఎలా కాపాడుకోవాలో తెలుసుకున్నారు.",
+          "voice_start": 111.4556,
+          "voice_end": 120.4189,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "ఇప్పుడు",
+              "start": 111.456,
+              "end": 111.833,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మీరు",
+              "start": 111.833,
+              "end": 112.006,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఏఐ",
+              "start": 112.006,
+              "end": 112.28,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "వాయిస్",
+              "start": 112.28,
+              "end": 112.472,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "క్లోనింగ్",
+              "start": 112.472,
+              "end": 112.979,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అంటే",
+              "start": 112.979,
+              "end": 113.221,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఏమిటి,",
+              "start": 113.221,
+              "end": 113.625,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అది",
+              "start": 113.625,
+              "end": 113.875,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఎలా",
+              "start": 113.875,
+              "end": 114.356,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "పనిచేస్తుంది,",
+              "start": 114.356,
+              "end": 115.204,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మోసగాళ్లు",
+              "start": 115.204,
+              "end": 116.094,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "దాన్ని",
+              "start": 116.094,
+              "end": 116.384,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఎలా",
+              "start": 116.384,
+              "end": 116.582,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఉపయోగిస్తారు,",
+              "start": 116.582,
+              "end": 117.374,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మనల్ని",
+              "start": 117.374,
+              "end": 118.235,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "మనం",
+              "start": 118.235,
+              "end": 118.38,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఎలా",
+              "start": 118.38,
+              "end": 118.544,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కాపాడుకోవాలో",
+              "start": 118.544,
+              "end": 119.253,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "తెలుసుకున్నారు.",
+              "start": 119.253,
+              "end": 120.419,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "09_c",
+          "text": "ఒక్క విషయం గుర్తుంచుకోండి...",
+          "voice_start": 120.927,
+          "voice_end": 122.2019,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "ఒక్క",
+              "start": 120.927,
+              "end": 121.248,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "విషయం",
+              "start": 121.248,
+              "end": 121.471,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "గుర్తుంచుకోండి...",
+              "start": 121.471,
+              "end": 122.202,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "09_d",
+          "text": "గొంతును కాదు...",
+          "voice_start": 122.6368,
+          "voice_end": 123.4646,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "గొంతును",
+              "start": 122.637,
+              "end": 123.098,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "కాదు...",
+              "start": 123.098,
+              "end": 123.465,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "09_e",
+          "text": "గుర్తింపును నిర్ధారించుకోండి.",
+          "voice_start": 123.6946,
+          "voice_end": 125.2531,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "గుర్తింపును",
+              "start": 123.695,
+              "end": 124.26,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "నిర్ధారించుకోండి.",
+              "start": 124.26,
+              "end": 125.253,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "09_f",
+          "text": "ఇలాంటి ఆసక్తికరమైన టెక్నాలజీ విషయాలను సులభంగా తెలుసుకోవడానికి ప్రీమియం ఎక్స్‌ప్లెయిన్స్‌ను ఫాలో అవ్వండి.",
+          "voice_start": 125.856,
+          "voice_end": 133.0261,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "ఇలాంటి",
+              "start": 125.856,
+              "end": 126.052,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఆసక్తికరమైన",
+              "start": 126.052,
+              "end": 127.023,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "టెక్నాలజీ",
+              "start": 127.023,
+              "end": 127.632,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "విషయాలను",
+              "start": 127.632,
+              "end": 128.243,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "సులభంగా",
+              "start": 128.243,
+              "end": 128.835,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "తెలుసుకోవడానికి",
+              "start": 128.835,
+              "end": 129.844,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ప్రీమియం",
+              "start": 129.844,
+              "end": 130.461,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఎక్స్‌ప్లెయిన్స్‌ను",
+              "start": 130.461,
+              "end": 132.314,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "ఫాలో",
+              "start": 132.314,
+              "end": 132.555,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "అవ్వండి.",
+              "start": 132.555,
+              "end": 133.026,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "clause_id": "09_g",
+          "text": "అండర్‌స్టాండ్ బియాండ్ హెడ్‌లైన్స్.",
+          "voice_start": 133.0261,
+          "voice_end": 134.2366,
+          "alignment_method": "acoustic_island_snapped",
+          "confidence": "high",
+          "words": [
+            {
+              "word": "అండర్‌స్టాండ్",
+              "start": 133.026,
+              "end": 133.318,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "బియాండ్",
+              "start": 133.318,
+              "end": 133.443,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            },
+            {
+              "word": "హెడ్‌లైన్స్.",
+              "start": 133.443,
+              "end": 134.237,
+              "source": "acoustic_rms_weighted",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "window_start_frame": 3300,
+      "window_start": 110.0,
+      "window_end_frame": 4027,
+      "window_end": 134.233333,
+      "mms_fa_words": [
+        {
+          "word": "కంగ్రాచ్యులేషన్స్!",
+          "start": 110.243,
+          "end": 111.084,
+          "score": 0.807,
+          "confidence": "high"
+        },
+        {
+          "word": "ఇప్పుడు",
+          "start": 111.464,
+          "end": 111.724,
+          "score": 0.966,
+          "confidence": "high"
+        },
+        {
+          "word": "మీరు",
+          "start": 111.744,
+          "end": 111.944,
+          "score": 1.0,
+          "confidence": "high"
+        },
+        {
+          "word": "ఏఐ",
+          "start": 112.224,
+          "end": 112.504,
+          "score": 0.468,
+          "confidence": "high"
+        },
+        {
+          "word": "వాయిస్",
+          "start": 112.584,
+          "end": 112.804,
+          "score": 0.801,
+          "confidence": "high"
+        },
+        {
+          "word": "క్లోనింగ్",
+          "start": 112.845,
+          "end": 113.165,
+          "score": 0.979,
+          "confidence": "high"
+        },
+        {
+          "word": "అంటే",
+          "start": 113.185,
+          "end": 113.385,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "ఏమిటి,",
+          "start": 113.605,
+          "end": 113.885,
+          "score": 0.993,
+          "confidence": "high"
+        },
+        {
+          "word": "అది",
+          "start": 114.245,
+          "end": 114.405,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "ఎలా",
+          "start": 114.525,
+          "end": 114.686,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "పనిచేస్తుంది,",
+          "start": 114.766,
+          "end": 115.406,
+          "score": 0.978,
+          "confidence": "high"
+        },
+        {
+          "word": "మోసగాళ్లు",
+          "start": 115.826,
+          "end": 116.447,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "దాన్ని",
+          "start": 116.527,
+          "end": 116.787,
+          "score": 0.964,
+          "confidence": "high"
+        },
+        {
+          "word": "ఎలా",
+          "start": 116.887,
+          "end": 117.047,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "ఉపయోగిస్తారు,",
+          "start": 117.147,
+          "end": 117.787,
+          "score": 0.974,
+          "confidence": "high"
+        },
+        {
+          "word": "మనల్ని",
+          "start": 118.188,
+          "end": 118.528,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "మనం",
+          "start": 118.548,
+          "end": 118.748,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "ఎలా",
+          "start": 118.888,
+          "end": 119.028,
+          "score": 1.0,
+          "confidence": "high"
+        },
+        {
+          "word": "కాపాడుకోవాలో",
+          "start": 119.148,
+          "end": 119.808,
+          "score": 0.997,
+          "confidence": "high"
+        },
+        {
+          "word": "తెలుసుకున్నారు.",
+          "start": 119.888,
+          "end": 120.429,
+          "score": 0.973,
+          "confidence": "high"
+        },
+        {
+          "word": "ఒక్క",
+          "start": 120.969,
+          "end": 121.269,
+          "score": 0.999,
+          "confidence": "high"
+        },
+        {
+          "word": "విషయం",
+          "start": 121.309,
+          "end": 121.569,
+          "score": 0.844,
+          "confidence": "high"
+        },
+        {
+          "word": "గుర్తుంచుకోండి...",
+          "start": 121.589,
+          "end": 122.19,
+          "score": 0.975,
+          "confidence": "high"
+        },
+        {
+          "word": "గొంతును",
+          "start": 122.73,
+          "end": 123.15,
+          "score": 0.988,
+          "confidence": "high"
+        },
+        {
+          "word": "కాదు...",
+          "start": 123.17,
+          "end": 123.41,
+          "score": 0.997,
+          "confidence": "high"
+        },
+        {
+          "word": "గుర్తింపును",
+          "start": 123.751,
+          "end": 124.331,
+          "score": 0.995,
+          "confidence": "high"
+        },
+        {
+          "word": "నిర్ధారించుకోండి.",
+          "start": 124.431,
+          "end": 125.252,
+          "score": 0.992,
+          "confidence": "high"
+        },
+        {
+          "word": "ఇలాంటి",
+          "start": 125.872,
+          "end": 126.252,
+          "score": 0.998,
+          "confidence": "high"
+        },
+        {
+          "word": "ఆసక్తికరమైన",
+          "start": 126.452,
+          "end": 127.213,
+          "score": 0.993,
+          "confidence": "high"
+        },
+        {
+          "word": "టెక్నాలజీ",
+          "start": 127.233,
+          "end": 127.753,
+          "score": 0.916,
+          "confidence": "high"
+        },
+        {
+          "word": "విషయాలను",
+          "start": 127.833,
+          "end": 128.333,
+          "score": 0.908,
+          "confidence": "high"
+        },
+        {
+          "word": "సులభంగా",
+          "start": 128.593,
+          "end": 129.074,
+          "score": 0.995,
+          "confidence": "high"
+        },
+        {
+          "word": "తెలుసుకోవడానికి",
+          "start": 129.154,
+          "end": 129.854,
+          "score": 0.972,
+          "confidence": "high"
+        },
+        {
+          "word": "ప్రీమియం",
+          "start": 130.194,
+          "end": 130.595,
+          "score": 0.937,
+          "confidence": "high"
+        },
+        {
+          "word": "ఎక్స్‌ప్లెయిన్స్‌ను",
+          "start": 130.635,
+          "end": 131.175,
+          "score": 0.829,
+          "confidence": "high"
+        },
+        {
+          "word": "ఫాలో",
+          "start": 131.275,
+          "end": 131.515,
+          "score": 0.783,
+          "confidence": "high"
+        },
+        {
+          "word": "అవ్వండి.",
+          "start": 131.555,
+          "end": 131.895,
+          "score": 0.749,
+          "confidence": "high"
+        },
+        {
+          "word": "అండర్‌స్టాండ్",
+          "start": 132.396,
+          "end": 132.996,
+          "score": 0.746,
+          "confidence": "high"
+        },
+        {
+          "word": "బియాండ్",
+          "start": 133.096,
+          "end": 133.436,
+          "score": 0.811,
+          "confidence": "high"
+        },
+        {
+          "word": "హెడ్‌లైన్స్.",
+          "start": 133.516,
+          "end": 134.016,
+          "score": 0.984,
+          "confidence": "high"
+        }
+      ],
+      "alignment_mode": "ctc_word_verified"
+    }
+  ]
+}

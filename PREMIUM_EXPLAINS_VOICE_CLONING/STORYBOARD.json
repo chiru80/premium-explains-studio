@@ -1,0 +1,2811 @@
+{
+  "schema_version": "1.0",
+  "episode_id": "PREMIUM_EXPLAINS_VOICE_CLONING",
+  "title": "PREMIUM_EXPLAINS_VOICE_CLONING",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "caption_style": "telugu",
+  "duration_sec": 134.233333,
+  "total_frames": 4027,
+  "audio_source": "C:\\Users\\HP\\Desktop\\3D Videos\\PREMIUM_EXPLAINS_VOICE_CLONING\\AUDIO\\narration.wav",
+  "brand_endcard_start_sec": 127.533,
+  "scenes": [
+    {
+      "scene_id": "01",
+      "title": "The Shocking Phone Call",
+      "narration_text": "ఒక్కసారి ఊహించండి... మీ అమ్మగారి గొంతుతోనే మీకు ఫోన్ వస్తుంది. ఏదో అత్యవసర సమస్య వచ్చిందని, వెంటనే డబ్బులు పంపమని అడుగుతుంది. మీరు వెంటనే నమ్మేస్తారా?",
+      "voice_start": 0.0,
+      "voice_end": 10.2105,
+      "start_time": 0.0,
+      "end_time": 10.466667,
+      "start_frame": 0,
+      "end_frame": 314,
+      "duration_sec": 10.466667,
+      "duration_frames": 314,
+      "visual_description": "Realistic evening Indian living room. A middle-aged man sits on a sofa holding a detailed smartphone displaying 'AMMA' incoming call with pulsing waveform; camera slowly pushes in toward his worried face.",
+      "main_subject": "Middle-aged Indian man sitting on living room sofa holding smartphone showing incoming 'AMMA' call",
+      "subject_action": "Answers incoming call, listens to urgent voice, expression shifts to concern and alarm",
+      "environment": "Warm realistic Indian home living room in the evening with sofa, side lamp, coffee table",
+      "three_group_key": "",
+      "camera_movement": "Slow cinematic push-in from medium living room shot to close-up of phone and worried expression",
+      "transition": {
+        "in": "shutter",
+        "out": "obsidian",
+        "duration": 0.24
+      },
+      "on_screen_text": "01 · INCOMING CALL",
+      "subtitle_text": "ఒక్కసారి ఊహించండి... మీ అమ్మగారి గొంతుతోనే మీకు ఫోన్ వస్తుంది. ఏదో అత్యవసర సమస్య వచ్చిందని, వెంటనే డబ్బులు పంపమని అడుగుతుంది. మీరు వెంటనే నమ్మేస్తారా?",
+      "subtitle_cues": [
+        {
+          "start": 0.0,
+          "end": 1.464,
+          "text": "ఒక్కసారి ఊహించండి...",
+          "words": [
+            [
+              0.0,
+              0.725,
+              "ఒక్కసారి"
+            ],
+            [
+              0.725,
+              1.284,
+              "ఊహించండి..."
+            ]
+          ]
+        },
+        {
+          "start": 1.713,
+          "end": 2.755,
+          "text": "మీ అమ్మగారి గొంతుతోనే",
+          "words": [
+            [
+              1.743,
+              1.836,
+              "మీ"
+            ],
+            [
+              1.836,
+              2.253,
+              "అమ్మగారి"
+            ],
+            [
+              2.253,
+              2.765,
+              "గొంతుతోనే"
+            ]
+          ]
+        },
+        {
+          "start": 2.755,
+          "end": 4.136,
+          "text": "మీకు ఫోన్ వస్తుంది.",
+          "words": [
+            [
+              2.765,
+              2.985,
+              "మీకు"
+            ],
+            [
+              2.985,
+              3.174,
+              "ఫోన్"
+            ],
+            [
+              3.174,
+              3.956,
+              "వస్తుంది."
+            ]
+          ]
+        },
+        {
+          "start": 4.377,
+          "end": 5.67,
+          "text": "ఏదో అత్యవసర సమస్య",
+          "words": [
+            [
+              4.407,
+              4.647,
+              "ఏదో"
+            ],
+            [
+              4.647,
+              5.134,
+              "అత్యవసర"
+            ],
+            [
+              5.134,
+              5.68,
+              "సమస్య"
+            ]
+          ]
+        },
+        {
+          "start": 5.67,
+          "end": 7.266,
+          "text": "వచ్చిందని, వెంటనే డబ్బులు",
+          "words": [
+            [
+              5.68,
+              6.657,
+              "వచ్చిందని,"
+            ],
+            [
+              6.657,
+              6.952,
+              "వెంటనే"
+            ],
+            [
+              6.952,
+              7.276,
+              "డబ్బులు"
+            ]
+          ]
+        },
+        {
+          "start": 7.266,
+          "end": 8.623,
+          "text": "పంపమని అడుగుతుంది.",
+          "words": [
+            [
+              7.276,
+              7.687,
+              "పంపమని"
+            ],
+            [
+              7.687,
+              8.443,
+              "అడుగుతుంది."
+            ]
+          ]
+        },
+        {
+          "start": 8.865,
+          "end": 10.39,
+          "text": "మీరు వెంటనే నమ్మేస్తారా?",
+          "words": [
+            [
+              8.895,
+              9.071,
+              "మీరు"
+            ],
+            [
+              9.071,
+              9.496,
+              "వెంటనే"
+            ],
+            [
+              9.496,
+              10.21,
+              "నమ్మేస్తారా?"
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "Warm Indian living room evening lamp, flagship smartphone incoming call UI",
+      "continuity_notes": "Establishes middle-aged Indian man, sofa, warm evening lamp, and smartphone that returns in Scene 09",
+      "factual_accuracy_notes": "Dramatized opening hook; no exaggerated horror effects",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "01_a",
+          "narration_text": "ఒక్కసారి ఊహించండి...",
+          "tenglish_text": "",
+          "voice_start": 0.0,
+          "voice_end": 1.2838,
+          "start_frame": 0,
+          "end_frame": 45,
+          "start_time": 0.0,
+          "end_time": 1.5,
+          "main_subject": "Middle-aged Indian man sitting on living room sofa holding smartphone showing incoming 'AMMA' call",
+          "subject_action": "Answers incoming call, listens to urgent voice, expression shifts to concern and alarm",
+          "visual_description": "Realistic evening Indian living room. A middle-aged man sits on a sofa holding a detailed smartphone displaying 'AMMA' incoming call with pulsing waveform; camera slowly pushes in toward his worried face.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "01_b",
+          "narration_text": "మీ అమ్మగారి గొంతుతోనే మీకు ఫోన్ వస్తుంది.",
+          "tenglish_text": "",
+          "voice_start": 1.7434,
+          "voice_end": 3.956,
+          "start_frame": 45,
+          "end_frame": 125,
+          "start_time": 1.5,
+          "end_time": 4.166667,
+          "main_subject": "Middle-aged Indian man sitting on living room sofa holding smartphone showing incoming 'AMMA' call",
+          "subject_action": "Answers incoming call, listens to urgent voice, expression shifts to concern and alarm",
+          "visual_description": "Realistic evening Indian living room. A middle-aged man sits on a sofa holding a detailed smartphone displaying 'AMMA' incoming call with pulsing waveform; camera slowly pushes in toward his worried face.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "01_c",
+          "narration_text": "ఏదో అత్యవసర సమస్య వచ్చిందని, వెంటనే డబ్బులు పంపమని అడుగుతుంది.",
+          "tenglish_text": "",
+          "voice_start": 4.4067,
+          "voice_end": 8.4431,
+          "start_frame": 125,
+          "end_frame": 260,
+          "start_time": 4.166667,
+          "end_time": 8.666667,
+          "main_subject": "Middle-aged Indian man sitting on living room sofa holding smartphone showing incoming 'AMMA' call",
+          "subject_action": "Answers incoming call, listens to urgent voice, expression shifts to concern and alarm",
+          "visual_description": "Realistic evening Indian living room. A middle-aged man sits on a sofa holding a detailed smartphone displaying 'AMMA' incoming call with pulsing waveform; camera slowly pushes in toward his worried face.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "01_d",
+          "narration_text": "మీరు వెంటనే నమ్మేస్తారా?",
+          "tenglish_text": "",
+          "voice_start": 8.8953,
+          "voice_end": 10.2105,
+          "start_frame": 260,
+          "end_frame": 314,
+          "start_time": 8.666667,
+          "end_time": 10.466667,
+          "main_subject": "Middle-aged Indian man sitting on living room sofa holding smartphone showing incoming 'AMMA' call",
+          "subject_action": "Answers incoming call, listens to urgent voice, expression shifts to concern and alarm",
+          "visual_description": "Realistic evening Indian living room. A middle-aged man sits on a sofa holding a detailed smartphone displaying 'AMMA' incoming call with pulsing waveform; camera slowly pushes in toward his worried face.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "02",
+      "title": "The Big Reveal",
+      "narration_text": "కానీ ఒక్క నిమిషం ఆగండి. ఆ గొంతు నిజంగా మీ అమ్మగారిదే కాకపోవచ్చు. దాన్ని ఆర్టిఫిషియల్ ఇంటెలిజెన్స్ ఉపయోగించి తయారు చేసి ఉండవచ్చు. దీనినే ఏఐ వాయిస్ క్లోనింగ్ అంటారు.",
+      "voice_start": 10.7538,
+      "voice_end": 22.5269,
+      "start_time": 10.466667,
+      "end_time": 22.766667,
+      "start_frame": 314,
+      "end_frame": 683,
+      "duration_sec": 12.3,
+      "duration_frames": 369,
+      "visual_description": "Cinematic 3D sound-wave visualization showing ORIGINAL VOICE -> AI MODEL -> SYNTHETIC VOICE transformation with clean readable labels.",
+      "main_subject": "3D sound-wave visualization transforming original human voice waveform into synthetic AI voice",
+      "subject_action": "Freezes phone call, morphs acoustic waveform through an AI neural core into synthetic waveform",
+      "environment": "Deep obsidian-navy 3D acoustic chamber with volumetric grid and glowing waveform ribbons",
+      "three_group_key": "",
+      "camera_movement": "Smooth lateral tracking glide across the three transformation stages",
+      "transition": {
+        "in": "obsidian",
+        "out": "obsidian",
+        "duration": 0.24
+      },
+      "on_screen_text": "ORIGINAL VOICE → AI MODEL → SYNTHETIC VOICE",
+      "subtitle_text": "కానీ ఒక్క నిమిషం ఆగండి. ఆ గొంతు నిజంగా మీ అమ్మగారిదే కాకపోవచ్చు. దాన్ని ఆర్టిఫిషియల్ ఇంటెలిజెన్స్ ఉపయోగించి తయారు చేసి ఉండవచ్చు. దీనినే ఏఐ వాయిస్ క్లోనింగ్ అంటారు.",
+      "subtitle_cues": [
+        {
+          "start": 10.724,
+          "end": 11.674,
+          "text": "కానీ ఒక్క",
+          "words": [
+            [
+              10.754,
+              10.973,
+              "కానీ"
+            ],
+            [
+              10.973,
+              11.684,
+              "ఒక్క"
+            ]
+          ]
+        },
+        {
+          "start": 11.674,
+          "end": 12.583,
+          "text": "నిమిషం ఆగండి.",
+          "words": [
+            [
+              11.684,
+              11.984,
+              "నిమిషం"
+            ],
+            [
+              11.984,
+              12.403,
+              "ఆగండి."
+            ]
+          ]
+        },
+        {
+          "start": 12.859,
+          "end": 13.817,
+          "text": "ఆ గొంతు నిజంగా",
+          "words": [
+            [
+              12.889,
+              13.005,
+              "ఆ"
+            ],
+            [
+              13.005,
+              13.407,
+              "గొంతు"
+            ],
+            [
+              13.407,
+              13.827,
+              "నిజంగా"
+            ]
+          ]
+        },
+        {
+          "start": 13.817,
+          "end": 15.8,
+          "text": "మీ అమ్మగారిదే కాకపోవచ్చు.",
+          "words": [
+            [
+              13.827,
+              13.976,
+              "మీ"
+            ],
+            [
+              13.976,
+              14.648,
+              "అమ్మగారిదే"
+            ],
+            [
+              14.648,
+              15.62,
+              "కాకపోవచ్చు."
+            ]
+          ]
+        },
+        {
+          "start": 16.03,
+          "end": 18.178,
+          "text": "దాన్ని ఆర్టిఫిషియల్ ఇంటెలిజెన్స్",
+          "words": [
+            [
+              16.06,
+              16.379,
+              "దాన్ని"
+            ],
+            [
+              16.379,
+              17.413,
+              "ఆర్టిఫిషియల్"
+            ],
+            [
+              17.413,
+              18.188,
+              "ఇంటెలిజెన్స్"
+            ]
+          ]
+        },
+        {
+          "start": 18.178,
+          "end": 19.406,
+          "text": "ఉపయోగించి తయారు",
+          "words": [
+            [
+              18.188,
+              18.99,
+              "ఉపయోగించి"
+            ],
+            [
+              18.99,
+              19.416,
+              "తయారు"
+            ]
+          ]
+        },
+        {
+          "start": 19.406,
+          "end": 20.898,
+          "text": "చేసి ఉండవచ్చు.",
+          "words": [
+            [
+              19.416,
+              20.306,
+              "చేసి"
+            ],
+            [
+              20.306,
+              20.718,
+              "ఉండవచ్చు."
+            ]
+          ]
+        },
+        {
+          "start": 21.013,
+          "end": 21.559,
+          "text": "దీనినే ఏఐ వాయిస్",
+          "words": [
+            [
+              21.043,
+              21.192,
+              "దీనినే"
+            ],
+            [
+              21.192,
+              21.311,
+              "ఏఐ"
+            ],
+            [
+              21.311,
+              21.569,
+              "వాయిస్"
+            ]
+          ]
+        },
+        {
+          "start": 21.559,
+          "end": 22.707,
+          "text": "క్లోనింగ్ అంటారు.",
+          "words": [
+            [
+              21.569,
+              22.055,
+              "క్లోనింగ్"
+            ],
+            [
+              22.055,
+              22.527,
+              "అంటారు."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "3D volumetric waveform ribbon and AI neural core",
+      "continuity_notes": "Transitions from Scene 01 phone call audio into technical 3D sound-wave reveal",
+      "factual_accuracy_notes": "Simple conceptual explanation; does not claim every clone is indistinguishable",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "02_a",
+          "narration_text": "కానీ ఒక్క నిమిషం ఆగండి.",
+          "tenglish_text": "",
+          "voice_start": 10.7538,
+          "voice_end": 12.403,
+          "start_frame": 314,
+          "end_frame": 379,
+          "start_time": 10.466667,
+          "end_time": 12.633333,
+          "main_subject": "3D sound-wave visualization transforming original human voice waveform into synthetic AI voice",
+          "subject_action": "Freezes phone call, morphs acoustic waveform through an AI neural core into synthetic waveform",
+          "visual_description": "Cinematic 3D sound-wave visualization showing ORIGINAL VOICE -> AI MODEL -> SYNTHETIC VOICE transformation with clean readable labels.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "02_b",
+          "narration_text": "ఆ గొంతు నిజంగా మీ అమ్మగారిదే కాకపోవచ్చు.",
+          "tenglish_text": "",
+          "voice_start": 12.8887,
+          "voice_end": 15.62,
+          "start_frame": 379,
+          "end_frame": 475,
+          "start_time": 12.633333,
+          "end_time": 15.833333,
+          "main_subject": "3D sound-wave visualization transforming original human voice waveform into synthetic AI voice",
+          "subject_action": "Freezes phone call, morphs acoustic waveform through an AI neural core into synthetic waveform",
+          "visual_description": "Cinematic 3D sound-wave visualization showing ORIGINAL VOICE -> AI MODEL -> SYNTHETIC VOICE transformation with clean readable labels.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "02_c",
+          "narration_text": "దాన్ని ఆర్టిఫిషియల్ ఇంటెలిజెన్స్ ఉపయోగించి తయారు చేసి ఉండవచ్చు.",
+          "tenglish_text": "",
+          "voice_start": 16.0598,
+          "voice_end": 20.7177,
+          "start_frame": 475,
+          "end_frame": 626,
+          "start_time": 15.833333,
+          "end_time": 20.866667,
+          "main_subject": "3D sound-wave visualization transforming original human voice waveform into synthetic AI voice",
+          "subject_action": "Freezes phone call, morphs acoustic waveform through an AI neural core into synthetic waveform",
+          "visual_description": "Cinematic 3D sound-wave visualization showing ORIGINAL VOICE -> AI MODEL -> SYNTHETIC VOICE transformation with clean readable labels.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "02_d",
+          "narration_text": "దీనినే ఏఐ వాయిస్ క్లోనింగ్ అంటారు.",
+          "tenglish_text": "",
+          "voice_start": 21.0428,
+          "voice_end": 22.5269,
+          "start_frame": 626,
+          "end_frame": 683,
+          "start_time": 20.866667,
+          "end_time": 22.766667,
+          "main_subject": "3D sound-wave visualization transforming original human voice waveform into synthetic AI voice",
+          "subject_action": "Freezes phone call, morphs acoustic waveform through an AI neural core into synthetic waveform",
+          "visual_description": "Cinematic 3D sound-wave visualization showing ORIGINAL VOICE -> AI MODEL -> SYNTHETIC VOICE transformation with clean readable labels.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "03",
+      "title": "How Does It Work?",
+      "narration_text": "అసలు ఇది ఎలా పనిచేస్తుంది? మనిషి మాట్లాడేటప్పుడు అతని గొంతులో ఒక ప్రత్యేకమైన శబ్ద లక్షణం ఉంటుంది. ఏఐ టెక్నాలజీ ఆ గొంతులోని లక్షణాలను విశ్లేషించి ఆ గొంతును పోలిన కొత్త మాటలను సృష్టించగలదు. అంటే, ఒక వ్యక్తి నిజంగా మాట్లాడకపోయినా అతని గొంతులా వినిపించే మాటలను తయారు చేయవచ్చు.",
+      "voice_start": 23.0012,
+      "voice_end": 42.2311,
+      "start_time": 22.766667,
+      "end_time": 42.5,
+      "start_frame": 683,
+      "end_frame": 1275,
+      "duration_sec": 19.733333,
+      "duration_frames": 592,
+      "visual_description": "Elegant 3D conceptual explanation: person speaking into microphone -> vocal waveform -> AI feature analysis -> newly generated synthetic speech waveform.",
+      "main_subject": "3D studio microphone, human vocal frequency spectrum, AI processing core, and generated synthetic waveform",
+      "subject_action": "Captures vocal pitch/cadence features into AI feature nodes and synthesizes new speech waveform",
+      "environment": "Clean architectural 3D acoustic engineering bay",
+      "three_group_key": "",
+      "camera_movement": "Steady dolly-right across microphone, feature extractor, and synthetic wave output",
+      "transition": {
+        "in": "shutter",
+        "out": "obsidian",
+        "duration": 0.24
+      },
+      "on_screen_text": "VOICE CHARACTERISTICS → AI ANALYSIS → NEW SPEECH",
+      "subtitle_text": "అసలు ఇది ఎలా పనిచేస్తుంది? మనిషి మాట్లాడేటప్పుడు అతని గొంతులో ఒక ప్రత్యేకమైన శబ్ద లక్షణం ఉంటుంది. ఏఐ టెక్నాలజీ ఆ గొంతులోని లక్షణాలను విశ్లేషించి ఆ గొంతును పోలిన కొత్త మాటలను సృష్టించగలదు. అంటే, ఒక వ్యక్తి నిజంగా మాట్లాడకపోయినా అతని గొంతులా వినిపించే మాటలను తయారు చేయవచ్చు.",
+      "subtitle_cues": [
+        {
+          "start": 22.971,
+          "end": 23.466,
+          "text": "అసలు ఇది",
+          "words": [
+            [
+              23.001,
+              23.252,
+              "అసలు"
+            ],
+            [
+              23.252,
+              23.476,
+              "ఇది"
+            ]
+          ]
+        },
+        {
+          "start": 23.466,
+          "end": 24.583,
+          "text": "ఎలా పనిచేస్తుంది?",
+          "words": [
+            [
+              23.476,
+              23.634,
+              "ఎలా"
+            ],
+            [
+              23.634,
+              24.403,
+              "పనిచేస్తుంది?"
+            ]
+          ]
+        },
+        {
+          "start": 24.914,
+          "end": 26.396,
+          "text": "మనిషి మాట్లాడేటప్పుడు అతని",
+          "words": [
+            [
+              24.944,
+              25.17,
+              "మనిషి"
+            ],
+            [
+              25.17,
+              26.016,
+              "మాట్లాడేటప్పుడు"
+            ],
+            [
+              26.016,
+              26.406,
+              "అతని"
+            ]
+          ]
+        },
+        {
+          "start": 26.396,
+          "end": 28.061,
+          "text": "గొంతులో ఒక ప్రత్యేకమైన",
+          "words": [
+            [
+              26.406,
+              26.845,
+              "గొంతులో"
+            ],
+            [
+              26.845,
+              27.033,
+              "ఒక"
+            ],
+            [
+              27.033,
+              28.071,
+              "ప్రత్యేకమైన"
+            ]
+          ]
+        },
+        {
+          "start": 28.061,
+          "end": 29.543,
+          "text": "శబ్ద లక్షణం ఉంటుంది.",
+          "words": [
+            [
+              28.071,
+              28.301,
+              "శబ్ద"
+            ],
+            [
+              28.301,
+              28.871,
+              "లక్షణం"
+            ],
+            [
+              28.871,
+              29.363,
+              "ఉంటుంది."
+            ]
+          ]
+        },
+        {
+          "start": 29.841,
+          "end": 30.604,
+          "text": "ఏఐ టెక్నాలజీ ఆ",
+          "words": [
+            [
+              29.871,
+              29.992,
+              "ఏఐ"
+            ],
+            [
+              29.992,
+              30.498,
+              "టెక్నాలజీ"
+            ],
+            [
+              30.498,
+              30.614,
+              "ఆ"
+            ]
+          ]
+        },
+        {
+          "start": 30.604,
+          "end": 32.783,
+          "text": "గొంతులోని లక్షణాలను విశ్లేషించి",
+          "words": [
+            [
+              30.614,
+              31.437,
+              "గొంతులోని"
+            ],
+            [
+              31.437,
+              31.963,
+              "లక్షణాలను"
+            ],
+            [
+              31.963,
+              32.793,
+              "విశ్లేషించి"
+            ]
+          ]
+        },
+        {
+          "start": 32.783,
+          "end": 33.956,
+          "text": "ఆ గొంతును పోలిన",
+          "words": [
+            [
+              32.793,
+              33.015,
+              "ఆ"
+            ],
+            [
+              33.015,
+              33.588,
+              "గొంతును"
+            ],
+            [
+              33.588,
+              33.966,
+              "పోలిన"
+            ]
+          ]
+        },
+        {
+          "start": 33.956,
+          "end": 36.201,
+          "text": "కొత్త మాటలను సృష్టించగలదు.",
+          "words": [
+            [
+              33.966,
+              34.25,
+              "కొత్త"
+            ],
+            [
+              34.25,
+              34.891,
+              "మాటలను"
+            ],
+            [
+              34.891,
+              36.021,
+              "సృష్టించగలదు."
+            ]
+          ]
+        },
+        {
+          "start": 36.458,
+          "end": 37.739,
+          "text": "అంటే, ఒక వ్యక్తి",
+          "words": [
+            [
+              36.488,
+              36.732,
+              "అంటే,"
+            ],
+            [
+              36.732,
+              36.91,
+              "ఒక"
+            ],
+            [
+              36.91,
+              37.749,
+              "వ్యక్తి"
+            ]
+          ]
+        },
+        {
+          "start": 37.739,
+          "end": 39.675,
+          "text": "నిజంగా మాట్లాడకపోయినా అతని",
+          "words": [
+            [
+              37.749,
+              38.114,
+              "నిజంగా"
+            ],
+            [
+              38.114,
+              39.032,
+              "మాట్లాడకపోయినా"
+            ],
+            [
+              39.032,
+              39.685,
+              "అతని"
+            ]
+          ]
+        },
+        {
+          "start": 39.675,
+          "end": 40.958,
+          "text": "గొంతులా వినిపించే మాటలను",
+          "words": [
+            [
+              39.685,
+              40.064,
+              "గొంతులా"
+            ],
+            [
+              40.064,
+              40.46,
+              "వినిపించే"
+            ],
+            [
+              40.46,
+              40.968,
+              "మాటలను"
+            ]
+          ]
+        },
+        {
+          "start": 40.958,
+          "end": 42.411,
+          "text": "తయారు చేయవచ్చు.",
+          "words": [
+            [
+              40.968,
+              41.349,
+              "తయారు"
+            ],
+            [
+              41.349,
+              42.231,
+              "చేయవచ్చు."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "Studio condenser mic, acoustic spectrogram, conceptual AI core",
+      "continuity_notes": "Builds on Scene 02 AI model core with clearer step-by-step voice feature analysis",
+      "factual_accuracy_notes": "No cloning software UI, no operational impersonation instructions; acknowledges voice synthesis technology",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "03_a",
+          "narration_text": "అసలు ఇది ఎలా పనిచేస్తుంది?",
+          "tenglish_text": "",
+          "voice_start": 23.0012,
+          "voice_end": 24.4028,
+          "start_frame": 683,
+          "end_frame": 740,
+          "start_time": 22.766667,
+          "end_time": 24.666667,
+          "main_subject": "3D studio microphone, human vocal frequency spectrum, AI processing core, and generated synthetic waveform",
+          "subject_action": "Captures vocal pitch/cadence features into AI feature nodes and synthesizes new speech waveform",
+          "visual_description": "Elegant 3D conceptual explanation: person speaking into microphone -> vocal waveform -> AI feature analysis -> newly generated synthetic speech waveform.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "03_b",
+          "narration_text": "మనిషి మాట్లాడేటప్పుడు అతని గొంతులో ఒక ప్రత్యేకమైన శబ్ద లక్షణం ఉంటుంది.",
+          "tenglish_text": "",
+          "voice_start": 24.9442,
+          "voice_end": 29.3629,
+          "start_frame": 740,
+          "end_frame": 889,
+          "start_time": 24.666667,
+          "end_time": 29.633333,
+          "main_subject": "3D studio microphone, human vocal frequency spectrum, AI processing core, and generated synthetic waveform",
+          "subject_action": "Captures vocal pitch/cadence features into AI feature nodes and synthesizes new speech waveform",
+          "visual_description": "Elegant 3D conceptual explanation: person speaking into microphone -> vocal waveform -> AI feature analysis -> newly generated synthetic speech waveform.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "03_c",
+          "narration_text": "ఏఐ టెక్నాలజీ ఆ గొంతులోని లక్షణాలను విశ్లేషించి ఆ గొంతును పోలిన కొత్త మాటలను సృష్టించగలదు.",
+          "tenglish_text": "",
+          "voice_start": 29.8709,
+          "voice_end": 36.0211,
+          "start_frame": 889,
+          "end_frame": 1088,
+          "start_time": 29.633333,
+          "end_time": 36.266667,
+          "main_subject": "3D studio microphone, human vocal frequency spectrum, AI processing core, and generated synthetic waveform",
+          "subject_action": "Captures vocal pitch/cadence features into AI feature nodes and synthesizes new speech waveform",
+          "visual_description": "Elegant 3D conceptual explanation: person speaking into microphone -> vocal waveform -> AI feature analysis -> newly generated synthetic speech waveform.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "03_d",
+          "narration_text": "అంటే, ఒక వ్యక్తి నిజంగా మాట్లాడకపోయినా అతని గొంతులా వినిపించే మాటలను తయారు చేయవచ్చు.",
+          "tenglish_text": "",
+          "voice_start": 36.4881,
+          "voice_end": 42.2311,
+          "start_frame": 1088,
+          "end_frame": 1275,
+          "start_time": 36.266667,
+          "end_time": 42.5,
+          "main_subject": "3D studio microphone, human vocal frequency spectrum, AI processing core, and generated synthetic waveform",
+          "subject_action": "Captures vocal pitch/cadence features into AI feature nodes and synthesizes new speech waveform",
+          "visual_description": "Elegant 3D conceptual explanation: person speaking into microphone -> vocal waveform -> AI feature analysis -> newly generated synthetic speech waveform.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "04",
+      "title": "How Scammers Exploit It",
+      "narration_text": "ఇప్పుడు అసలు ప్రమాదం ఎక్కడుందో చూద్దాం. మోసగాళ్లు ఈ టెక్నాలజీని ఉపయోగించి మన బంధువుల్లా నటిస్తూ ఫోన్ చేయవచ్చు. అత్యవసర పరిస్థితి వచ్చిందని, వెంటనే డబ్బులు పంపాలని ఒత్తిడి చేయవచ్చు.",
+      "voice_start": 42.7612,
+      "voice_end": 54.6278,
+      "start_time": 42.5,
+      "end_time": 54.9,
+      "start_frame": 1275,
+      "end_frame": 1647,
+      "duration_sec": 12.4,
+      "duration_frames": 372,
+      "visual_description": "Fictional Indian family member receives urgent call from impersonated relative; cuts between worried listener, incoming call screen, urgent payment request, and transfer preparation, labeled DRAMATIZED EXAMPLE.",
+      "main_subject": "Worried Indian family member at home with smartphone showing urgent call and payment screen",
+      "subject_action": "Receives spoofed relative call claiming emergency, opens UPI payment app under pressure",
+      "environment": "Indian home interior with DRAMATIZED EXAMPLE badge visible",
+      "three_group_key": "",
+      "camera_movement": "Tight over-the-shoulder and macro phone screen push-in",
+      "transition": {
+        "in": "flash",
+        "out": "obsidian",
+        "duration": 0.24
+      },
+      "on_screen_text": "DRAMATIZED EXAMPLE",
+      "subtitle_text": "ఇప్పుడు అసలు ప్రమాదం ఎక్కడుందో చూద్దాం. మోసగాళ్లు ఈ టెక్నాలజీని ఉపయోగించి మన బంధువుల్లా నటిస్తూ ఫోన్ చేయవచ్చు. అత్యవసర పరిస్థితి వచ్చిందని, వెంటనే డబ్బులు పంపాలని ఒత్తిడి చేయవచ్చు.",
+      "subtitle_cues": [
+        {
+          "start": 42.731,
+          "end": 43.781,
+          "text": "ఇప్పుడు అసలు ప్రమాదం",
+          "words": [
+            [
+              42.761,
+              43.045,
+              "ఇప్పుడు"
+            ],
+            [
+              43.045,
+              43.312,
+              "అసలు"
+            ],
+            [
+              43.312,
+              43.791,
+              "ప్రమాదం"
+            ]
+          ]
+        },
+        {
+          "start": 43.781,
+          "end": 44.94,
+          "text": "ఎక్కడుందో చూద్దాం.",
+          "words": [
+            [
+              43.791,
+              44.225,
+              "ఎక్కడుందో"
+            ],
+            [
+              44.225,
+              44.76,
+              "చూద్దాం."
+            ]
+          ]
+        },
+        {
+          "start": 45.242,
+          "end": 46.786,
+          "text": "మోసగాళ్లు ఈ టెక్నాలజీని",
+          "words": [
+            [
+              45.272,
+              45.781,
+              "మోసగాళ్లు"
+            ],
+            [
+              45.781,
+              45.911,
+              "ఈ"
+            ],
+            [
+              45.911,
+              46.796,
+              "టెక్నాలజీని"
+            ]
+          ]
+        },
+        {
+          "start": 46.786,
+          "end": 48.47,
+          "text": "ఉపయోగించి మన బంధువుల్లా",
+          "words": [
+            [
+              46.796,
+              47.46,
+              "ఉపయోగించి"
+            ],
+            [
+              47.46,
+              47.915,
+              "మన"
+            ],
+            [
+              47.915,
+              48.48,
+              "బంధువుల్లా"
+            ]
+          ]
+        },
+        {
+          "start": 48.47,
+          "end": 50.218,
+          "text": "నటిస్తూ ఫోన్ చేయవచ్చు.",
+          "words": [
+            [
+              48.48,
+              48.803,
+              "నటిస్తూ"
+            ],
+            [
+              48.803,
+              49.235,
+              "ఫోన్"
+            ],
+            [
+              49.235,
+              50.038,
+              "చేయవచ్చు."
+            ]
+          ]
+        },
+        {
+          "start": 50.499,
+          "end": 52.454,
+          "text": "అత్యవసర పరిస్థితి వచ్చిందని,",
+          "words": [
+            [
+              50.529,
+              51.058,
+              "అత్యవసర"
+            ],
+            [
+              51.058,
+              51.753,
+              "పరిస్థితి"
+            ],
+            [
+              51.753,
+              52.464,
+              "వచ్చిందని,"
+            ]
+          ]
+        },
+        {
+          "start": 52.454,
+          "end": 53.358,
+          "text": "వెంటనే డబ్బులు పంపాలని",
+          "words": [
+            [
+              52.464,
+              52.697,
+              "వెంటనే"
+            ],
+            [
+              52.697,
+              53.01,
+              "డబ్బులు"
+            ],
+            [
+              53.01,
+              53.368,
+              "పంపాలని"
+            ]
+          ]
+        },
+        {
+          "start": 53.358,
+          "end": 54.808,
+          "text": "ఒత్తిడి చేయవచ్చు.",
+          "words": [
+            [
+              53.368,
+              53.877,
+              "ఒత్తిడి"
+            ],
+            [
+              53.877,
+              54.628,
+              "చేయవచ్చు."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "Smartphone incoming call + urgent UPI transfer request screen",
+      "continuity_notes": "Consistent smartphone hardware and home lighting; clearly marked DRAMATIZED EXAMPLE",
+      "factual_accuracy_notes": "Fictional dramatization; no real victim identity recreated; aligned with SBI & CERT-In warnings",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "04_a",
+          "narration_text": "ఇప్పుడు అసలు ప్రమాదం ఎక్కడుందో చూద్దాం.",
+          "tenglish_text": "",
+          "voice_start": 42.7612,
+          "voice_end": 44.7604,
+          "start_frame": 1275,
+          "end_frame": 1350,
+          "start_time": 42.5,
+          "end_time": 45.0,
+          "main_subject": "Worried Indian family member at home with smartphone showing urgent call and payment screen",
+          "subject_action": "Receives spoofed relative call claiming emergency, opens UPI payment app under pressure",
+          "visual_description": "Fictional Indian family member receives urgent call from impersonated relative; cuts between worried listener, incoming call screen, urgent payment request, and transfer preparation, labeled DRAMATIZED EXAMPLE.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "04_b",
+          "narration_text": "మోసగాళ్లు ఈ టెక్నాలజీని ఉపయోగించి మన బంధువుల్లా నటిస్తూ ఫోన్ చేయవచ్చు.",
+          "tenglish_text": "",
+          "voice_start": 45.2715,
+          "voice_end": 50.0385,
+          "start_frame": 1350,
+          "end_frame": 1509,
+          "start_time": 45.0,
+          "end_time": 50.3,
+          "main_subject": "Worried Indian family member at home with smartphone showing urgent call and payment screen",
+          "subject_action": "Receives spoofed relative call claiming emergency, opens UPI payment app under pressure",
+          "visual_description": "Fictional Indian family member receives urgent call from impersonated relative; cuts between worried listener, incoming call screen, urgent payment request, and transfer preparation, labeled DRAMATIZED EXAMPLE.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "04_c",
+          "narration_text": "అత్యవసర పరిస్థితి వచ్చిందని, వెంటనే డబ్బులు పంపాలని ఒత్తిడి చేయవచ్చు.",
+          "tenglish_text": "",
+          "voice_start": 50.5295,
+          "voice_end": 54.6278,
+          "start_frame": 1509,
+          "end_frame": 1647,
+          "start_time": 50.3,
+          "end_time": 54.9,
+          "main_subject": "Worried Indian family member at home with smartphone showing urgent call and payment screen",
+          "subject_action": "Receives spoofed relative call claiming emergency, opens UPI payment app under pressure",
+          "visual_description": "Fictional Indian family member receives urgent call from impersonated relative; cuts between worried listener, incoming call screen, urgent payment request, and transfer preparation, labeled DRAMATIZED EXAMPLE.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "05",
+      "title": "Why People Get Tricked",
+      "narration_text": "మనకు పరిచయమైన గొంతు వినిపించగానే నమ్మకం కలుగుతుంది. దానికి భయం, తొందర జతైతే... ఆలోచించకుండా డబ్బులు పంపే ప్రమాదం ఉంటుంది.",
+      "voice_start": 55.1921,
+      "voice_end": 63.4688,
+      "start_time": 54.9,
+      "end_time": 63.733333,
+      "start_frame": 1647,
+      "end_frame": 1912,
+      "duration_sec": 8.833333,
+      "duration_frames": 265,
+      "visual_description": "Cinematic split-screen: Left shows familiar voice and emotional trust; Right shows urgent demand and money-transfer screen. Animates TRUST -> PANIC -> QUICK DECISION.",
+      "main_subject": "Cinematic split-screen comparing familiar voice trust vs urgent payment panic",
+      "subject_action": "Left shows warm familiar voice waveform; right shows urgent red payment countdown; animates TRUST -> PANIC -> QUICK DECISION",
+      "environment": "Dual-chamber 3D split-screen stage",
+      "three_group_key": "",
+      "camera_movement": "Balanced center-split dolly push toward decision nexus",
+      "transition": {
+        "in": "obsidian",
+        "out": "obsidian",
+        "duration": 0.24
+      },
+      "on_screen_text": "TRUST → PANIC → QUICK DECISION",
+      "subtitle_text": "మనకు పరిచయమైన గొంతు వినిపించగానే నమ్మకం కలుగుతుంది. దానికి భయం, తొందర జతైతే... ఆలోచించకుండా డబ్బులు పంపే ప్రమాదం ఉంటుంది.",
+      "subtitle_cues": [
+        {
+          "start": 55.162,
+          "end": 56.54,
+          "text": "మనకు పరిచయమైన గొంతు",
+          "words": [
+            [
+              55.192,
+              55.597,
+              "మనకు"
+            ],
+            [
+              55.597,
+              56.239,
+              "పరిచయమైన"
+            ],
+            [
+              56.239,
+              56.55,
+              "గొంతు"
+            ]
+          ]
+        },
+        {
+          "start": 56.54,
+          "end": 59.783,
+          "text": "వినిపించగానే నమ్మకం కలుగుతుంది.",
+          "words": [
+            [
+              56.55,
+              57.571,
+              "వినిపించగానే"
+            ],
+            [
+              57.571,
+              58.789,
+              "నమ్మకం"
+            ],
+            [
+              58.789,
+              59.603,
+              "కలుగుతుంది."
+            ]
+          ]
+        },
+        {
+          "start": 59.861,
+          "end": 60.469,
+          "text": "దానికి భయం,",
+          "words": [
+            [
+              59.891,
+              60.216,
+              "దానికి"
+            ],
+            [
+              60.216,
+              60.479,
+              "భయం,"
+            ]
+          ]
+        },
+        {
+          "start": 60.469,
+          "end": 61.564,
+          "text": "తొందర జతైతే...",
+          "words": [
+            [
+              60.479,
+              61.207,
+              "తొందర"
+            ],
+            [
+              61.207,
+              61.489,
+              "జతైతే..."
+            ]
+          ]
+        },
+        {
+          "start": 61.564,
+          "end": 62.616,
+          "text": "ఆలోచించకుండా డబ్బులు పంపే",
+          "words": [
+            [
+              61.489,
+              62.106,
+              "ఆలోచించకుండా"
+            ],
+            [
+              62.106,
+              62.383,
+              "డబ్బులు"
+            ],
+            [
+              62.383,
+              62.626,
+              "పంపే"
+            ]
+          ]
+        },
+        {
+          "start": 62.616,
+          "end": 63.649,
+          "text": "ప్రమాదం ఉంటుంది.",
+          "words": [
+            [
+              62.626,
+              63.056,
+              "ప్రమాదం"
+            ],
+            [
+              63.056,
+              63.469,
+              "ఉంటుంది."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "Split-screen 3D waveform and urgent transfer UI",
+      "continuity_notes": "Explains psychological mechanism behind Scene 04 scam",
+      "factual_accuracy_notes": "Accurate behavioral explanation of social engineering urgency",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "05_a",
+          "narration_text": "మనకు పరిచయమైన గొంతు వినిపించగానే నమ్మకం కలుగుతుంది.",
+          "tenglish_text": "",
+          "voice_start": 55.1921,
+          "voice_end": 59.6033,
+          "start_frame": 1647,
+          "end_frame": 1792,
+          "start_time": 54.9,
+          "end_time": 59.733333,
+          "main_subject": "Cinematic split-screen comparing familiar voice trust vs urgent payment panic",
+          "subject_action": "Left shows warm familiar voice waveform; right shows urgent red payment countdown; animates TRUST -> PANIC -> QUICK DECISION",
+          "visual_description": "Cinematic split-screen: Left shows familiar voice and emotional trust; Right shows urgent demand and money-transfer screen. Animates TRUST -> PANIC -> QUICK DECISION.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "05_b",
+          "narration_text": "దానికి భయం, తొందర జతైతే...",
+          "tenglish_text": "",
+          "voice_start": 59.8913,
+          "voice_end": 61.4887,
+          "start_frame": 1792,
+          "end_frame": 1845,
+          "start_time": 59.733333,
+          "end_time": 61.5,
+          "main_subject": "Cinematic split-screen comparing familiar voice trust vs urgent payment panic",
+          "subject_action": "Left shows warm familiar voice waveform; right shows urgent red payment countdown; animates TRUST -> PANIC -> QUICK DECISION",
+          "visual_description": "Cinematic split-screen: Left shows familiar voice and emotional trust; Right shows urgent demand and money-transfer screen. Animates TRUST -> PANIC -> QUICK DECISION.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "05_c",
+          "narration_text": "ఆలోచించకుండా డబ్బులు పంపే ప్రమాదం ఉంటుంది.",
+          "tenglish_text": "",
+          "voice_start": 61.4887,
+          "voice_end": 63.4688,
+          "start_frame": 1845,
+          "end_frame": 1912,
+          "start_time": 61.5,
+          "end_time": 63.733333,
+          "main_subject": "Cinematic split-screen comparing familiar voice trust vs urgent payment panic",
+          "subject_action": "Left shows warm familiar voice waveform; right shows urgent red payment countdown; animates TRUST -> PANIC -> QUICK DECISION",
+          "visual_description": "Cinematic split-screen: Left shows familiar voice and emotional trust; Right shows urgent demand and money-transfer screen. Animates TRUST -> PANIC -> QUICK DECISION.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "06",
+      "title": "How To Protect Yourself",
+      "narration_text": "మరి ఇలాంటి మోసాల నుంచి ఎలా కాపాడుకోవాలి? ఎవరైనా ఫోన్ చేసి అత్యవసరంగా డబ్బులు అడిగితే వెంటనే పంపకండి. ముందుగా కాల్ కట్ చేయండి. మీ దగ్గర ఇప్పటికే ఉన్న అసలు ఫోన్ నంబర్‌కు తిరిగి కాల్ చేసి నిర్ధారించుకోండి. అవసరమైతే మరో కుటుంబ సభ్యుడిని కూడా సంప్రదించండి. ఎప్పటికీ మీ యూపీఐ పిన్, ఓటీపీ లేదా బ్యాంకింగ్ పాస్‌వర్డ్‌లను ఎవరికీ చెప్పకండి.",
+      "voice_start": 64.0066,
+      "voice_end": 87.7811,
+      "start_time": 63.733333,
+      "end_time": 88.033333,
+      "start_frame": 1912,
+      "end_frame": 2641,
+      "duration_sec": 24.3,
+      "duration_frames": 729,
+      "visual_description": "Practical verification sequence: Stop, disconnect suspicious call, call back using known saved number, verify via another trusted person, never share OTP/PIN/passwords, green verification shield after callback.",
+      "main_subject": "Practical 4-step verification sequence on smartphone and family callback",
+      "subject_action": "Stops transfer, disconnects suspicious call, dials saved known number, verifies with family, blocks OTP/UPI PIN sharing, shows green verified shield",
+      "environment": "Clean safety verification desk and smartphone workspace",
+      "three_group_key": "",
+      "camera_movement": "Sequential focus rack from disconnect button to known contact callback to green verification shield",
+      "transition": {
+        "in": "shutter",
+        "out": "obsidian",
+        "duration": 0.24
+      },
+      "on_screen_text": "CUT CALL → CALL KNOWN NUMBER → NEVER SHARE OTP / UPI PIN",
+      "subtitle_text": "మరి ఇలాంటి మోసాల నుంచి ఎలా కాపాడుకోవాలి? ఎవరైనా ఫోన్ చేసి అత్యవసరంగా డబ్బులు అడిగితే వెంటనే పంపకండి. ముందుగా కాల్ కట్ చేయండి. మీ దగ్గర ఇప్పటికే ఉన్న అసలు ఫోన్ నంబర్‌కు తిరిగి కాల్ చేసి నిర్ధారించుకోండి. అవసరమైతే మరో కుటుంబ సభ్యుడిని కూడా సంప్రదించండి. ఎప్పటికీ మీ యూపీఐ పిన్, ఓటీపీ లేదా బ్యాంకింగ్ పాస్‌వర్డ్‌లను ఎవరికీ చెప్పకండి.",
+      "subtitle_cues": [
+        {
+          "start": 63.977,
+          "end": 64.957,
+          "text": "మరి ఇలాంటి మోసాల",
+          "words": [
+            [
+              64.007,
+              64.173,
+              "మరి"
+            ],
+            [
+              64.173,
+              64.618,
+              "ఇలాంటి"
+            ],
+            [
+              64.618,
+              64.967,
+              "మోసాల"
+            ]
+          ]
+        },
+        {
+          "start": 64.957,
+          "end": 66.888,
+          "text": "నుంచి ఎలా కాపాడుకోవాలి?",
+          "words": [
+            [
+              64.967,
+              65.308,
+              "నుంచి"
+            ],
+            [
+              65.308,
+              65.767,
+              "ఎలా"
+            ],
+            [
+              65.767,
+              66.708,
+              "కాపాడుకోవాలి?"
+            ]
+          ]
+        },
+        {
+          "start": 67.216,
+          "end": 68.134,
+          "text": "ఎవరైనా ఫోన్ చేసి",
+          "words": [
+            [
+              67.246,
+              67.575,
+              "ఎవరైనా"
+            ],
+            [
+              67.575,
+              67.889,
+              "ఫోన్"
+            ],
+            [
+              67.889,
+              68.144,
+              "చేసి"
+            ]
+          ]
+        },
+        {
+          "start": 68.134,
+          "end": 70.402,
+          "text": "అత్యవసరంగా డబ్బులు అడిగితే",
+          "words": [
+            [
+              68.144,
+              69.172,
+              "అత్యవసరంగా"
+            ],
+            [
+              69.172,
+              69.648,
+              "డబ్బులు"
+            ],
+            [
+              69.648,
+              70.412,
+              "అడిగితే"
+            ]
+          ]
+        },
+        {
+          "start": 70.402,
+          "end": 71.702,
+          "text": "వెంటనే పంపకండి.",
+          "words": [
+            [
+              70.412,
+              70.891,
+              "వెంటనే"
+            ],
+            [
+              70.891,
+              71.522,
+              "పంపకండి."
+            ]
+          ]
+        },
+        {
+          "start": 71.964,
+          "end": 72.461,
+          "text": "ముందుగా కాల్",
+          "words": [
+            [
+              71.994,
+              72.303,
+              "ముందుగా"
+            ],
+            [
+              72.303,
+              72.471,
+              "కాల్"
+            ]
+          ]
+        },
+        {
+          "start": 72.461,
+          "end": 73.586,
+          "text": "కట్ చేయండి.",
+          "words": [
+            [
+              72.471,
+              72.785,
+              "కట్"
+            ],
+            [
+              72.785,
+              73.406,
+              "చేయండి."
+            ]
+          ]
+        },
+        {
+          "start": 73.837,
+          "end": 74.948,
+          "text": "మీ దగ్గర ఇప్పటికే",
+          "words": [
+            [
+              73.867,
+              73.956,
+              "మీ"
+            ],
+            [
+              73.956,
+              74.297,
+              "దగ్గర"
+            ],
+            [
+              74.297,
+              74.958,
+              "ఇప్పటికే"
+            ]
+          ]
+        },
+        {
+          "start": 74.948,
+          "end": 75.878,
+          "text": "ఉన్న అసలు ఫోన్",
+          "words": [
+            [
+              74.958,
+              75.168,
+              "ఉన్న"
+            ],
+            [
+              75.168,
+              75.613,
+              "అసలు"
+            ],
+            [
+              75.613,
+              75.888,
+              "ఫోన్"
+            ]
+          ]
+        },
+        {
+          "start": 75.878,
+          "end": 77.445,
+          "text": "నంబర్‌కు తిరిగి కాల్",
+          "words": [
+            [
+              75.888,
+              76.686,
+              "నంబర్‌కు"
+            ],
+            [
+              76.686,
+              77.061,
+              "తిరిగి"
+            ],
+            [
+              77.061,
+              77.455,
+              "కాల్"
+            ]
+          ]
+        },
+        {
+          "start": 77.445,
+          "end": 79.527,
+          "text": "చేసి నిర్ధారించుకోండి.",
+          "words": [
+            [
+              77.455,
+              77.749,
+              "చేసి"
+            ],
+            [
+              77.749,
+              79.452,
+              "నిర్ధారించుకోండి."
+            ]
+          ]
+        },
+        {
+          "start": 79.527,
+          "end": 80.611,
+          "text": "అవసరమైతే మరో కుటుంబ",
+          "words": [
+            [
+              79.452,
+              80.099,
+              "అవసరమైతే"
+            ],
+            [
+              80.099,
+              80.275,
+              "మరో"
+            ],
+            [
+              80.275,
+              80.621,
+              "కుటుంబ"
+            ]
+          ]
+        },
+        {
+          "start": 80.611,
+          "end": 83.134,
+          "text": "సభ్యుడిని కూడా సంప్రదించండి.",
+          "words": [
+            [
+              80.621,
+              81.323,
+              "సభ్యుడిని"
+            ],
+            [
+              81.323,
+              82.231,
+              "కూడా"
+            ],
+            [
+              82.231,
+              83.059,
+              "సంప్రదించండి."
+            ]
+          ]
+        },
+        {
+          "start": 83.134,
+          "end": 83.857,
+          "text": "ఎప్పటికీ మీ యూపీఐ",
+          "words": [
+            [
+              83.059,
+              83.528,
+              "ఎప్పటికీ"
+            ],
+            [
+              83.528,
+              83.591,
+              "మీ"
+            ],
+            [
+              83.591,
+              83.867,
+              "యూపీఐ"
+            ]
+          ]
+        },
+        {
+          "start": 83.857,
+          "end": 84.827,
+          "text": "పిన్, ఓటీపీ లేదా",
+          "words": [
+            [
+              83.867,
+              84.373,
+              "పిన్,"
+            ],
+            [
+              84.373,
+              84.595,
+              "ఓటీపీ"
+            ],
+            [
+              84.595,
+              84.837,
+              "లేదా"
+            ]
+          ]
+        },
+        {
+          "start": 84.827,
+          "end": 86.369,
+          "text": "బ్యాంకింగ్ పాస్‌వర్డ్‌లను",
+          "words": [
+            [
+              84.837,
+              85.396,
+              "బ్యాంకింగ్"
+            ],
+            [
+              85.396,
+              86.379,
+              "పాస్‌వర్డ్‌లను"
+            ]
+          ]
+        },
+        {
+          "start": 86.369,
+          "end": 87.961,
+          "text": "ఎవరికీ చెప్పకండి.",
+          "words": [
+            [
+              86.379,
+              86.914,
+              "ఎవరికీ"
+            ],
+            [
+              86.914,
+              87.781,
+              "చెప్పకండి."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "Smartphone call-back verification and green shield badge",
+      "continuity_notes": "Green shield appears only after independent callback step",
+      "factual_accuracy_notes": "Matches SBI, CERT-In CIAD-2024-0060, and I4C TAU/ADV/016 guidance",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "06_a",
+          "narration_text": "మరి ఇలాంటి మోసాల నుంచి ఎలా కాపాడుకోవాలి?",
+          "tenglish_text": "",
+          "voice_start": 64.0066,
+          "voice_end": 66.7083,
+          "start_frame": 1912,
+          "end_frame": 2009,
+          "start_time": 63.733333,
+          "end_time": 66.966667,
+          "main_subject": "Practical 4-step verification sequence on smartphone and family callback",
+          "subject_action": "Stops transfer, disconnects suspicious call, dials saved known number, verifies with family, blocks OTP/UPI PIN sharing, shows green verified shield",
+          "visual_description": "Practical verification sequence: Stop, disconnect suspicious call, call back using known saved number, verify via another trusted person, never share OTP/PIN/passwords, green verification shield after callback.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "06_b",
+          "narration_text": "ఎవరైనా ఫోన్ చేసి అత్యవసరంగా డబ్బులు అడిగితే వెంటనే పంపకండి.",
+          "tenglish_text": "",
+          "voice_start": 67.2457,
+          "voice_end": 71.522,
+          "start_frame": 2009,
+          "end_frame": 2153,
+          "start_time": 66.966667,
+          "end_time": 71.766667,
+          "main_subject": "Practical 4-step verification sequence on smartphone and family callback",
+          "subject_action": "Stops transfer, disconnects suspicious call, dials saved known number, verifies with family, blocks OTP/UPI PIN sharing, shows green verified shield",
+          "visual_description": "Practical verification sequence: Stop, disconnect suspicious call, call back using known saved number, verify via another trusted person, never share OTP/PIN/passwords, green verification shield after callback.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "06_c",
+          "narration_text": "ముందుగా కాల్ కట్ చేయండి.",
+          "tenglish_text": "",
+          "voice_start": 71.9944,
+          "voice_end": 73.4061,
+          "start_frame": 2153,
+          "end_frame": 2209,
+          "start_time": 71.766667,
+          "end_time": 73.633333,
+          "main_subject": "Practical 4-step verification sequence on smartphone and family callback",
+          "subject_action": "Stops transfer, disconnects suspicious call, dials saved known number, verifies with family, blocks OTP/UPI PIN sharing, shows green verified shield",
+          "visual_description": "Practical verification sequence: Stop, disconnect suspicious call, call back using known saved number, verify via another trusted person, never share OTP/PIN/passwords, green verification shield after callback.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "06_d",
+          "narration_text": "మీ దగ్గర ఇప్పటికే ఉన్న అసలు ఫోన్ నంబర్‌కు తిరిగి కాల్ చేసి నిర్ధారించుకోండి.",
+          "tenglish_text": "",
+          "voice_start": 73.867,
+          "voice_end": 79.4516,
+          "start_frame": 2209,
+          "end_frame": 2384,
+          "start_time": 73.633333,
+          "end_time": 79.466667,
+          "main_subject": "Practical 4-step verification sequence on smartphone and family callback",
+          "subject_action": "Stops transfer, disconnects suspicious call, dials saved known number, verifies with family, blocks OTP/UPI PIN sharing, shows green verified shield",
+          "visual_description": "Practical verification sequence: Stop, disconnect suspicious call, call back using known saved number, verify via another trusted person, never share OTP/PIN/passwords, green verification shield after callback.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "06_e",
+          "narration_text": "అవసరమైతే మరో కుటుంబ సభ్యుడిని కూడా సంప్రదించండి.",
+          "tenglish_text": "",
+          "voice_start": 79.4516,
+          "voice_end": 83.0588,
+          "start_frame": 2384,
+          "end_frame": 2492,
+          "start_time": 79.466667,
+          "end_time": 83.066667,
+          "main_subject": "Practical 4-step verification sequence on smartphone and family callback",
+          "subject_action": "Stops transfer, disconnects suspicious call, dials saved known number, verifies with family, blocks OTP/UPI PIN sharing, shows green verified shield",
+          "visual_description": "Practical verification sequence: Stop, disconnect suspicious call, call back using known saved number, verify via another trusted person, never share OTP/PIN/passwords, green verification shield after callback.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "06_f",
+          "narration_text": "ఎప్పటికీ మీ యూపీఐ పిన్, ఓటీపీ లేదా బ్యాంకింగ్ పాస్‌వర్డ్‌లను ఎవరికీ చెప్పకండి.",
+          "tenglish_text": "",
+          "voice_start": 83.0588,
+          "voice_end": 87.7811,
+          "start_frame": 2492,
+          "end_frame": 2641,
+          "start_time": 83.066667,
+          "end_time": 88.033333,
+          "main_subject": "Practical 4-step verification sequence on smartphone and family callback",
+          "subject_action": "Stops transfer, disconnects suspicious call, dials saved known number, verifies with family, blocks OTP/UPI PIN sharing, shows green verified shield",
+          "visual_description": "Practical verification sequence: Stop, disconnect suspicious call, call back using known saved number, verify via another trusted person, never share OTP/PIN/passwords, green verification shield after callback.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "07",
+      "title": "The Important Truth",
+      "narration_text": "గుర్తుంచుకోండి... గొంతు ఒక్కటే ఒక వ్యక్తి నిజమైన గుర్తింపుకు ఆధారం కాదు. ఏఐ డిటెక్షన్ టూల్స్ కూడా ప్రతిసారీ నూటికి నూరు శాతం ఖచ్చితంగా పనిచేస్తాయని అనుకోకండి.",
+      "voice_start": 88.2608,
+      "voice_end": 99.5189,
+      "start_time": 88.033333,
+      "end_time": 99.766667,
+      "start_frame": 2641,
+      "end_frame": 2993,
+      "duration_sec": 11.733334,
+      "duration_frames": 352,
+      "visual_description": "Realistic phone waveform transitions into shield and identity verification symbol, illustrating that voice alone is not proof and AI detection tools are not 100% foolproof.",
+      "main_subject": "Phone waveform transitioning into security shield and imperfect AI detection meter",
+      "subject_action": "Waveform transforms into identity shield; detection meter shows uncertainty gap rather than 100% guarantee",
+      "environment": "High-contrast obsidian security chamber",
+      "three_group_key": "",
+      "camera_movement": "Slow orbital sweep around 3D shield and detection gauge",
+      "transition": {
+        "in": "flash",
+        "out": "obsidian",
+        "duration": 0.24
+      },
+      "on_screen_text": "VOICE ≠ IDENTITY · DETECTION NOT 100%",
+      "subtitle_text": "గుర్తుంచుకోండి... గొంతు ఒక్కటే ఒక వ్యక్తి నిజమైన గుర్తింపుకు ఆధారం కాదు. ఏఐ డిటెక్షన్ టూల్స్ కూడా ప్రతిసారీ నూటికి నూరు శాతం ఖచ్చితంగా పనిచేస్తాయని అనుకోకండి.",
+      "subtitle_cues": [
+        {
+          "start": 88.231,
+          "end": 89.162,
+          "text": "గుర్తుంచుకోండి...",
+          "words": [
+            [
+              88.261,
+              88.982,
+              "గుర్తుంచుకోండి..."
+            ]
+          ]
+        },
+        {
+          "start": 89.379,
+          "end": 90.337,
+          "text": "గొంతు ఒక్కటే ఒక",
+          "words": [
+            [
+              89.409,
+              89.679,
+              "గొంతు"
+            ],
+            [
+              89.679,
+              90.168,
+              "ఒక్కటే"
+            ],
+            [
+              90.168,
+              90.347,
+              "ఒక"
+            ]
+          ]
+        },
+        {
+          "start": 90.337,
+          "end": 92.365,
+          "text": "వ్యక్తి నిజమైన గుర్తింపుకు",
+          "words": [
+            [
+              90.347,
+              91.161,
+              "వ్యక్తి"
+            ],
+            [
+              91.161,
+              91.575,
+              "నిజమైన"
+            ],
+            [
+              91.575,
+              92.375,
+              "గుర్తింపుకు"
+            ]
+          ]
+        },
+        {
+          "start": 92.365,
+          "end": 93.421,
+          "text": "ఆధారం కాదు.",
+          "words": [
+            [
+              92.375,
+              92.837,
+              "ఆధారం"
+            ],
+            [
+              92.837,
+              93.241,
+              "కాదు."
+            ]
+          ]
+        },
+        {
+          "start": 93.744,
+          "end": 94.676,
+          "text": "ఏఐ డిటెక్షన్ టూల్స్",
+          "words": [
+            [
+              93.774,
+              93.878,
+              "ఏఐ"
+            ],
+            [
+              93.878,
+              94.277,
+              "డిటెక్షన్"
+            ],
+            [
+              94.277,
+              94.686,
+              "టూల్స్"
+            ]
+          ]
+        },
+        {
+          "start": 94.676,
+          "end": 96.411,
+          "text": "కూడా ప్రతిసారీ నూటికి",
+          "words": [
+            [
+              94.686,
+              94.986,
+              "కూడా"
+            ],
+            [
+              94.986,
+              95.878,
+              "ప్రతిసారీ"
+            ],
+            [
+              95.878,
+              96.421,
+              "నూటికి"
+            ]
+          ]
+        },
+        {
+          "start": 96.411,
+          "end": 97.456,
+          "text": "నూరు శాతం ఖచ్చితంగా",
+          "words": [
+            [
+              96.421,
+              96.636,
+              "నూరు"
+            ],
+            [
+              96.636,
+              96.915,
+              "శాతం"
+            ],
+            [
+              96.915,
+              97.466,
+              "ఖచ్చితంగా"
+            ]
+          ]
+        },
+        {
+          "start": 97.456,
+          "end": 99.699,
+          "text": "పనిచేస్తాయని అనుకోకండి.",
+          "words": [
+            [
+              97.466,
+              98.721,
+              "పనిచేస్తాయని"
+            ],
+            [
+              98.721,
+              99.519,
+              "అనుకోకండి."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "3D security shield and FTC-aligned detection limitation gauge",
+      "continuity_notes": "Reinforces FTC technical finding on detection limits",
+      "factual_accuracy_notes": "Aligned with FTC April 2024 report; no fake blinking tells for audio-only cloning",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "07_a",
+          "narration_text": "గుర్తుంచుకోండి...",
+          "tenglish_text": "",
+          "voice_start": 88.2608,
+          "voice_end": 88.9822,
+          "start_frame": 2641,
+          "end_frame": 2676,
+          "start_time": 88.033333,
+          "end_time": 89.2,
+          "main_subject": "Phone waveform transitioning into security shield and imperfect AI detection meter",
+          "subject_action": "Waveform transforms into identity shield; detection meter shows uncertainty gap rather than 100% guarantee",
+          "visual_description": "Realistic phone waveform transitions into shield and identity verification symbol, illustrating that voice alone is not proof and AI detection tools are not 100% foolproof.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "07_b",
+          "narration_text": "గొంతు ఒక్కటే ఒక వ్యక్తి నిజమైన గుర్తింపుకు ఆధారం కాదు.",
+          "tenglish_text": "",
+          "voice_start": 89.4094,
+          "voice_end": 93.2407,
+          "start_frame": 2676,
+          "end_frame": 2805,
+          "start_time": 89.2,
+          "end_time": 93.5,
+          "main_subject": "Phone waveform transitioning into security shield and imperfect AI detection meter",
+          "subject_action": "Waveform transforms into identity shield; detection meter shows uncertainty gap rather than 100% guarantee",
+          "visual_description": "Realistic phone waveform transitions into shield and identity verification symbol, illustrating that voice alone is not proof and AI detection tools are not 100% foolproof.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "07_c",
+          "narration_text": "ఏఐ డిటెక్షన్ టూల్స్ కూడా ప్రతిసారీ నూటికి నూరు శాతం ఖచ్చితంగా పనిచేస్తాయని అనుకోకండి.",
+          "tenglish_text": "",
+          "voice_start": 93.774,
+          "voice_end": 99.5189,
+          "start_frame": 2805,
+          "end_frame": 2993,
+          "start_time": 93.5,
+          "end_time": 99.766667,
+          "main_subject": "Phone waveform transitioning into security shield and imperfect AI detection meter",
+          "subject_action": "Waveform transforms into identity shield; detection meter shows uncertainty gap rather than 100% guarantee",
+          "visual_description": "Realistic phone waveform transitions into shield and identity verification symbol, illustrating that voice alone is not proof and AI detection tools are not 100% foolproof.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "08",
+      "title": "India Cyber Fraud Response",
+      "narration_text": "మీరు సైబర్ మోసానికి గురైతే వెంటనే 1930 నంబర్‌కు కాల్ చేయండి. లేదా cybercrime.gov.in వెబ్‌సైట్‌లో ఫిర్యాదు చేయండి.",
+      "voice_start": 100.0017,
+      "voice_end": 109.7289,
+      "start_time": 99.766667,
+      "end_time": 110.0,
+      "start_frame": 2993,
+      "end_frame": 3300,
+      "duration_sec": 10.233333,
+      "duration_frames": 307,
+      "visual_description": "Clean professional smartphone interface prominently displaying 1930 National Cyber Crime Helpline and cybercrime.gov.in reporting portal.",
+      "main_subject": "Clean smartphone interface displaying 1930 National Cyber Crime Helpline and cybercrime.gov.in",
+      "subject_action": "Highlights 1930 dialer card and cybercrime.gov.in reporting portal clearly",
+      "environment": "Minimalist midnight-navy civic response backdrop",
+      "three_group_key": "",
+      "camera_movement": "Crisp front-on hero push-in keeping numbers and URL razor-sharp",
+      "transition": {
+        "in": "obsidian",
+        "out": "obsidian",
+        "duration": 0.24
+      },
+      "on_screen_text": "1930 · National Cyber Crime Helpline · cybercrime.gov.in",
+      "subtitle_text": "మీరు సైబర్ మోసానికి గురైతే వెంటనే 1930 నంబర్‌కు కాల్ చేయండి. లేదా cybercrime.gov.in వెబ్‌సైట్‌లో ఫిర్యాదు చేయండి.",
+      "subtitle_cues": [
+        {
+          "start": 99.972,
+          "end": 101.285,
+          "text": "మీరు సైబర్ మోసానికి",
+          "words": [
+            [
+              100.002,
+              100.204,
+              "మీరు"
+            ],
+            [
+              100.204,
+              100.603,
+              "సైబర్"
+            ],
+            [
+              100.603,
+              101.295,
+              "మోసానికి"
+            ]
+          ]
+        },
+        {
+          "start": 101.285,
+          "end": 103.4,
+          "text": "గురైతే వెంటనే 1930",
+          "words": [
+            [
+              101.295,
+              102.042,
+              "గురైతే"
+            ],
+            [
+              102.042,
+              102.365,
+              "వెంటనే"
+            ],
+            [
+              102.365,
+              103.41,
+              "1930"
+            ]
+          ]
+        },
+        {
+          "start": 103.4,
+          "end": 105.323,
+          "text": "నంబర్‌కు కాల్ చేయండి.",
+          "words": [
+            [
+              103.41,
+              104.045,
+              "నంబర్‌కు"
+            ],
+            [
+              104.045,
+              104.468,
+              "కాల్"
+            ],
+            [
+              104.468,
+              105.143,
+              "చేయండి."
+            ]
+          ]
+        },
+        {
+          "start": 105.558,
+          "end": 108.325,
+          "text": "లేదా cybercrime.gov.in వెబ్‌సైట్‌లో",
+          "words": [
+            [
+              105.588,
+              105.807,
+              "లేదా"
+            ],
+            [
+              105.807,
+              107.494,
+              "cybercrime.gov.in"
+            ],
+            [
+              107.494,
+              108.335,
+              "వెబ్‌సైట్‌లో"
+            ]
+          ]
+        },
+        {
+          "start": 108.325,
+          "end": 109.909,
+          "text": "ఫిర్యాదు చేయండి.",
+          "words": [
+            [
+              108.335,
+              109.186,
+              "ఫిర్యాదు"
+            ],
+            [
+              109.186,
+              109.729,
+              "చేయండి."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "Flagship phone displaying 1930 & cybercrime.gov.in",
+      "continuity_notes": "Clear legible action step before returning to family resolution",
+      "factual_accuracy_notes": "Verified Indian National Cyber Crime Helpline 1930 and cybercrime.gov.in",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "08_a",
+          "narration_text": "మీరు సైబర్ మోసానికి గురైతే వెంటనే 1930 నంబర్‌కు కాల్ చేయండి.",
+          "tenglish_text": "",
+          "voice_start": 100.0017,
+          "voice_end": 105.1433,
+          "start_frame": 2993,
+          "end_frame": 3161,
+          "start_time": 99.766667,
+          "end_time": 105.366667,
+          "main_subject": "Clean smartphone interface displaying 1930 National Cyber Crime Helpline and cybercrime.gov.in",
+          "subject_action": "Highlights 1930 dialer card and cybercrime.gov.in reporting portal clearly",
+          "visual_description": "Clean professional smartphone interface prominently displaying 1930 National Cyber Crime Helpline and cybercrime.gov.in reporting portal.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "08_b",
+          "narration_text": "లేదా cybercrime.gov.in వెబ్‌సైట్‌లో ఫిర్యాదు చేయండి.",
+          "tenglish_text": "",
+          "voice_start": 105.588,
+          "voice_end": 109.7289,
+          "start_frame": 3161,
+          "end_frame": 3300,
+          "start_time": 105.366667,
+          "end_time": 110.0,
+          "main_subject": "Clean smartphone interface displaying 1930 National Cyber Crime Helpline and cybercrime.gov.in",
+          "subject_action": "Highlights 1930 dialer card and cybercrime.gov.in reporting portal clearly",
+          "visual_description": "Clean professional smartphone interface prominently displaying 1930 National Cyber Crime Helpline and cybercrime.gov.in reporting portal.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "09",
+      "title": "Powerful Ending",
+      "narration_text": "కంగ్రాచ్యులేషన్స్! ఇప్పుడు మీరు ఏఐ వాయిస్ క్లోనింగ్ అంటే ఏమిటి, అది ఎలా పనిచేస్తుంది, మోసగాళ్లు దాన్ని ఎలా ఉపయోగిస్తారు, మనల్ని మనం ఎలా కాపాడుకోవాలో తెలుసుకున్నారు. ఒక్క విషయం గుర్తుంచుకోండి... గొంతును కాదు... గుర్తింపును నిర్ధారించుకోండి. ఇలాంటి ఆసక్తికరమైన టెక్నాలజీ విషయాలను సులభంగా తెలుసుకోవడానికి ప్రీమియం ఎక్స్‌ప్లెయిన్స్‌ను ఫాలో అవ్వండి. అండర్‌స్టాండ్ బియాండ్ హెడ్‌లైన్స్.",
+      "voice_start": 110.263,
+      "voice_end": 134.2366,
+      "start_time": 110.0,
+      "end_time": 134.233333,
+      "start_frame": 3300,
+      "end_frame": 4027,
+      "duration_sec": 24.233333,
+      "duration_frames": 727,
+      "visual_description": "Returns to opening home scene: family member receives callback and verifies the real person; camera slowly pulls back as family relaxes; shows 'గొంతును కాదు... గుర్తింపును నిర్ధారించుకోండి!' then PREMIUM EXPLAINS logo and UNDERSTAND BEYOND HEADLINES.",
+      "main_subject": "Opening home scene with man verifying real family member via callback, followed by PREMIUM EXPLAINS endcard",
+      "subject_action": "Man smiles with relief after real callback, camera pulls back, displays final Telugu takeaway and PREMIUM EXPLAINS logo & tagline",
+      "environment": "Warm Indian living room transitioning to PREMIUM EXPLAINS Obsidian & Champagne Gold endcard",
+      "three_group_key": "",
+      "camera_movement": "Slow pull-back from relieved family member, then clean fade to brand endcard",
+      "transition": {
+        "in": "obsidian",
+        "out": "obsidian",
+        "duration": 0.24
+      },
+      "on_screen_text": "గొంతును కాదు... గుర్తింపును నిర్ధారించుకోండి!",
+      "subtitle_text": "కంగ్రాచ్యులేషన్స్! ఇప్పుడు మీరు ఏఐ వాయిస్ క్లోనింగ్ అంటే ఏమిటి, అది ఎలా పనిచేస్తుంది, మోసగాళ్లు దాన్ని ఎలా ఉపయోగిస్తారు, మనల్ని మనం ఎలా కాపాడుకోవాలో తెలుసుకున్నారు. ఒక్క విషయం గుర్తుంచుకోండి... గొంతును కాదు... గుర్తింపును నిర్ధారించుకోండి. ఇలాంటి ఆసక్తికరమైన టెక్నాలజీ విషయాలను సులభంగా తెలుసుకోవడానికి ప్రీమియం ఎక్స్‌ప్లెయిన్స్‌ను ఫాలో అవ్వండి. అండర్‌స్టాండ్ బియాండ్ హెడ్‌లైన్స్.",
+      "subtitle_cues": [
+        {
+          "start": 110.233,
+          "end": 111.315,
+          "text": "కంగ్రాచ్యులేషన్స్!",
+          "words": [
+            [
+              110.263,
+              111.135,
+              "కంగ్రాచ్యులేషన్స్!"
+            ]
+          ]
+        },
+        {
+          "start": 111.426,
+          "end": 112.27,
+          "text": "ఇప్పుడు మీరు ఏఐ",
+          "words": [
+            [
+              111.456,
+              111.833,
+              "ఇప్పుడు"
+            ],
+            [
+              111.833,
+              112.006,
+              "మీరు"
+            ],
+            [
+              112.006,
+              112.28,
+              "ఏఐ"
+            ]
+          ]
+        },
+        {
+          "start": 112.27,
+          "end": 113.211,
+          "text": "వాయిస్ క్లోనింగ్ అంటే",
+          "words": [
+            [
+              112.28,
+              112.472,
+              "వాయిస్"
+            ],
+            [
+              112.472,
+              112.979,
+              "క్లోనింగ్"
+            ],
+            [
+              112.979,
+              113.221,
+              "అంటే"
+            ]
+          ]
+        },
+        {
+          "start": 113.211,
+          "end": 114.346,
+          "text": "ఏమిటి, అది ఎలా",
+          "words": [
+            [
+              113.221,
+              113.625,
+              "ఏమిటి,"
+            ],
+            [
+              113.625,
+              113.875,
+              "అది"
+            ],
+            [
+              113.875,
+              114.356,
+              "ఎలా"
+            ]
+          ]
+        },
+        {
+          "start": 114.346,
+          "end": 116.374,
+          "text": "పనిచేస్తుంది, మోసగాళ్లు దాన్ని",
+          "words": [
+            [
+              114.356,
+              115.204,
+              "పనిచేస్తుంది,"
+            ],
+            [
+              115.204,
+              116.094,
+              "మోసగాళ్లు"
+            ],
+            [
+              116.094,
+              116.384,
+              "దాన్ని"
+            ]
+          ]
+        },
+        {
+          "start": 116.374,
+          "end": 118.225,
+          "text": "ఎలా ఉపయోగిస్తారు, మనల్ని",
+          "words": [
+            [
+              116.384,
+              116.582,
+              "ఎలా"
+            ],
+            [
+              116.582,
+              117.374,
+              "ఉపయోగిస్తారు,"
+            ],
+            [
+              117.374,
+              118.235,
+              "మనల్ని"
+            ]
+          ]
+        },
+        {
+          "start": 118.225,
+          "end": 118.534,
+          "text": "మనం ఎలా",
+          "words": [
+            [
+              118.235,
+              118.38,
+              "మనం"
+            ],
+            [
+              118.38,
+              118.544,
+              "ఎలా"
+            ]
+          ]
+        },
+        {
+          "start": 118.534,
+          "end": 120.599,
+          "text": "కాపాడుకోవాలో తెలుసుకున్నారు.",
+          "words": [
+            [
+              118.544,
+              119.253,
+              "కాపాడుకోవాలో"
+            ],
+            [
+              119.253,
+              120.419,
+              "తెలుసుకున్నారు."
+            ]
+          ]
+        },
+        {
+          "start": 120.897,
+          "end": 122.382,
+          "text": "ఒక్క విషయం గుర్తుంచుకోండి...",
+          "words": [
+            [
+              120.927,
+              121.248,
+              "ఒక్క"
+            ],
+            [
+              121.248,
+              121.471,
+              "విషయం"
+            ],
+            [
+              121.471,
+              122.202,
+              "గుర్తుంచుకోండి..."
+            ]
+          ]
+        },
+        {
+          "start": 122.607,
+          "end": 123.645,
+          "text": "గొంతును కాదు...",
+          "words": [
+            [
+              122.637,
+              123.098,
+              "గొంతును"
+            ],
+            [
+              123.098,
+              123.465,
+              "కాదు..."
+            ]
+          ]
+        },
+        {
+          "start": 123.665,
+          "end": 125.433,
+          "text": "గుర్తింపును నిర్ధారించుకోండి.",
+          "words": [
+            [
+              123.695,
+              124.26,
+              "గుర్తింపును"
+            ],
+            [
+              124.26,
+              125.253,
+              "నిర్ధారించుకోండి."
+            ]
+          ]
+        },
+        {
+          "start": 125.826,
+          "end": 127.622,
+          "text": "ఇలాంటి ఆసక్తికరమైన టెక్నాలజీ",
+          "words": [
+            [
+              125.856,
+              126.052,
+              "ఇలాంటి"
+            ],
+            [
+              126.052,
+              127.023,
+              "ఆసక్తికరమైన"
+            ],
+            [
+              127.023,
+              127.632,
+              "టెక్నాలజీ"
+            ]
+          ]
+        },
+        {
+          "start": 127.622,
+          "end": 129.834,
+          "text": "విషయాలను సులభంగా తెలుసుకోవడానికి",
+          "words": [
+            [
+              127.632,
+              128.243,
+              "విషయాలను"
+            ],
+            [
+              128.243,
+              128.835,
+              "సులభంగా"
+            ],
+            [
+              128.835,
+              129.844,
+              "తెలుసుకోవడానికి"
+            ]
+          ]
+        },
+        {
+          "start": 129.834,
+          "end": 132.304,
+          "text": "ప్రీమియం ఎక్స్‌ప్లెయిన్స్‌ను",
+          "words": [
+            [
+              129.844,
+              130.461,
+              "ప్రీమియం"
+            ],
+            [
+              130.461,
+              132.314,
+              "ఎక్స్‌ప్లెయిన్స్‌ను"
+            ]
+          ]
+        },
+        {
+          "start": 132.304,
+          "end": 133.101,
+          "text": "ఫాలో అవ్వండి.",
+          "words": [
+            [
+              132.314,
+              132.555,
+              "ఫాలో"
+            ],
+            [
+              132.555,
+              133.026,
+              "అవ్వండి."
+            ]
+          ]
+        },
+        {
+          "start": 133.101,
+          "end": 134.417,
+          "text": "అండర్‌స్టాండ్ బియాండ్ హెడ్‌లైన్స్.",
+          "words": [
+            [
+              133.026,
+              133.318,
+              "అండర్‌స్టాండ్"
+            ],
+            [
+              133.318,
+              133.443,
+              "బియాండ్"
+            ],
+            [
+              133.443,
+              134.237,
+              "హెడ్‌లైన్స్."
+            ]
+          ]
+        }
+      ],
+      "visual_reference": "Opening Indian living room + PREMIUM EXPLAINS endcard",
+      "continuity_notes": "Completes visual bookend with Scene 01 and holds brand endcard through final tagline",
+      "factual_accuracy_notes": "Reinforces core takeaway and brand identity",
+      "required_concepts": [],
+      "forbidden_visuals": [],
+      "validation_status": "semantic_ok",
+      "beats": [
+        {
+          "beat_id": "09_a",
+          "narration_text": "కంగ్రాచ్యులేషన్స్!",
+          "tenglish_text": "",
+          "voice_start": 110.263,
+          "voice_end": 111.1348,
+          "start_frame": 3300,
+          "end_frame": 3339,
+          "start_time": 110.0,
+          "end_time": 111.3,
+          "main_subject": "Opening home scene with man verifying real family member via callback, followed by PREMIUM EXPLAINS endcard",
+          "subject_action": "Man smiles with relief after real callback, camera pulls back, displays final Telugu takeaway and PREMIUM EXPLAINS logo & tagline",
+          "visual_description": "Returns to opening home scene: family member receives callback and verifies the real person; camera slowly pulls back as family relaxes; shows 'గొంతును కాదు... గుర్తింపును నిర్ధారించుకోండి!' then PREMIUM EXPLAINS logo and UNDERSTAND BEYOND HEADLINES.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "09_b",
+          "narration_text": "ఇప్పుడు మీరు ఏఐ వాయిస్ క్లోనింగ్ అంటే ఏమిటి, అది ఎలా పనిచేస్తుంది, మోసగాళ్లు దాన్ని ఎలా ఉపయోగిస్తారు, మనల్ని మనం ఎలా కాపాడుకోవాలో తెలుసుకున్నారు.",
+          "tenglish_text": "",
+          "voice_start": 111.4556,
+          "voice_end": 120.4189,
+          "start_frame": 3339,
+          "end_frame": 3620,
+          "start_time": 111.3,
+          "end_time": 120.666667,
+          "main_subject": "Opening home scene with man verifying real family member via callback, followed by PREMIUM EXPLAINS endcard",
+          "subject_action": "Man smiles with relief after real callback, camera pulls back, displays final Telugu takeaway and PREMIUM EXPLAINS logo & tagline",
+          "visual_description": "Returns to opening home scene: family member receives callback and verifies the real person; camera slowly pulls back as family relaxes; shows 'గొంతును కాదు... గుర్తింపును నిర్ధారించుకోండి!' then PREMIUM EXPLAINS logo and UNDERSTAND BEYOND HEADLINES.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "09_c",
+          "narration_text": "ఒక్క విషయం గుర్తుంచుకోండి...",
+          "tenglish_text": "",
+          "voice_start": 120.927,
+          "voice_end": 122.2019,
+          "start_frame": 3620,
+          "end_frame": 3673,
+          "start_time": 120.666667,
+          "end_time": 122.433333,
+          "main_subject": "Opening home scene with man verifying real family member via callback, followed by PREMIUM EXPLAINS endcard",
+          "subject_action": "Man smiles with relief after real callback, camera pulls back, displays final Telugu takeaway and PREMIUM EXPLAINS logo & tagline",
+          "visual_description": "Returns to opening home scene: family member receives callback and verifies the real person; camera slowly pulls back as family relaxes; shows 'గొంతును కాదు... గుర్తింపును నిర్ధారించుకోండి!' then PREMIUM EXPLAINS logo and UNDERSTAND BEYOND HEADLINES.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "09_d",
+          "narration_text": "గొంతును కాదు...",
+          "tenglish_text": "",
+          "voice_start": 122.6368,
+          "voice_end": 123.4646,
+          "start_frame": 3673,
+          "end_frame": 3707,
+          "start_time": 122.433333,
+          "end_time": 123.566667,
+          "main_subject": "Opening home scene with man verifying real family member via callback, followed by PREMIUM EXPLAINS endcard",
+          "subject_action": "Man smiles with relief after real callback, camera pulls back, displays final Telugu takeaway and PREMIUM EXPLAINS logo & tagline",
+          "visual_description": "Returns to opening home scene: family member receives callback and verifies the real person; camera slowly pulls back as family relaxes; shows 'గొంతును కాదు... గుర్తింపును నిర్ధారించుకోండి!' then PREMIUM EXPLAINS logo and UNDERSTAND BEYOND HEADLINES.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "09_e",
+          "narration_text": "గుర్తింపును నిర్ధారించుకోండి.",
+          "tenglish_text": "",
+          "voice_start": 123.6946,
+          "voice_end": 125.2531,
+          "start_frame": 3707,
+          "end_frame": 3767,
+          "start_time": 123.566667,
+          "end_time": 125.566667,
+          "main_subject": "Opening home scene with man verifying real family member via callback, followed by PREMIUM EXPLAINS endcard",
+          "subject_action": "Man smiles with relief after real callback, camera pulls back, displays final Telugu takeaway and PREMIUM EXPLAINS logo & tagline",
+          "visual_description": "Returns to opening home scene: family member receives callback and verifies the real person; camera slowly pulls back as family relaxes; shows 'గొంతును కాదు... గుర్తింపును నిర్ధారించుకోండి!' then PREMIUM EXPLAINS logo and UNDERSTAND BEYOND HEADLINES.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "09_f",
+          "narration_text": "ఇలాంటి ఆసక్తికరమైన టెక్నాలజీ విషయాలను సులభంగా తెలుసుకోవడానికి ప్రీమియం ఎక్స్‌ప్లెయిన్స్‌ను ఫాలో అవ్వండి.",
+          "tenglish_text": "",
+          "voice_start": 125.856,
+          "voice_end": 133.0261,
+          "start_frame": 3767,
+          "end_frame": 3991,
+          "start_time": 125.566667,
+          "end_time": 133.033333,
+          "main_subject": "Opening home scene with man verifying real family member via callback, followed by PREMIUM EXPLAINS endcard",
+          "subject_action": "Man smiles with relief after real callback, camera pulls back, displays final Telugu takeaway and PREMIUM EXPLAINS logo & tagline",
+          "visual_description": "Returns to opening home scene: family member receives callback and verifies the real person; camera slowly pulls back as family relaxes; shows 'గొంతును కాదు... గుర్తింపును నిర్ధారించుకోండి!' then PREMIUM EXPLAINS logo and UNDERSTAND BEYOND HEADLINES.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        },
+        {
+          "beat_id": "09_g",
+          "narration_text": "అండర్‌స్టాండ్ బియాండ్ హెడ్‌లైన్స్.",
+          "tenglish_text": "",
+          "voice_start": 133.0261,
+          "voice_end": 134.2366,
+          "start_frame": 3991,
+          "end_frame": 4027,
+          "start_time": 133.033333,
+          "end_time": 134.233333,
+          "main_subject": "Opening home scene with man verifying real family member via callback, followed by PREMIUM EXPLAINS endcard",
+          "subject_action": "Man smiles with relief after real callback, camera pulls back, displays final Telugu takeaway and PREMIUM EXPLAINS logo & tagline",
+          "visual_description": "Returns to opening home scene: family member receives callback and verifies the real person; camera slowly pulls back as family relaxes; shows 'గొంతును కాదు... గుర్తింపును నిర్ధారించుకోండి!' then PREMIUM EXPLAINS logo and UNDERSTAND BEYOND HEADLINES.",
+          "camera_preset": "dolly_in",
+          "camera_shot": {},
+          "lighting_preset": "outdoor_daylight",
+          "state_params": {},
+          "alignment_confidence": "high"
+        }
+      ]
+    }
+  ]
+}

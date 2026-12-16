@@ -10,7 +10,7 @@ Vertical (`1080×1920`, `30 FPS`) Telugu technology & educational documentary pi
 
 ## Repository Structure
 
-- **[PREMIUM_EXPLAINS/](PREMIUM_EXPLAINS/)** — Canonical V4 Production Engine (`ENGINE/`, `DESIGN_SYSTEM/`, `ASSETS/`, `docs/`, and `PROTO_ENGINE_V4_10S/`):
+- **[PREMIUM_EXPLAINS/](PREMIUM_EXPLAINS/)** — Canonical **V4.1 Default Production Engine** (`ENGINE/`, `DESIGN_SYSTEM/`, `ASSETS/`, `TEMPLATES/v4_1-episode-preset/`, `docs/`, and `PROTO_ENGINE_V4_10S/`):
   - `ENGINE/` — Shared Three.js PBR material library, spline camera rig, lighting presets, `cinema-shaders.js`, `tech-neural-v3.js`, `template-selector.js`, `brand-controller.js`, `telugu-subtitles.js`, `scene-qa-gate.mjs`, and `sync/` pipeline.
   - `DESIGN_SYSTEM/` — Visual style guide, design tokens, camera/lighting/transition presets, typography rules, and QA gates.
   - `docs/` — Architecture audit, template catalog, integration report, rendering guide, and [V4 Production Readiness Report](PREMIUM_EXPLAINS/docs/PREMIUM_EXPLAINS_V4_PRODUCTION_READINESS.md).

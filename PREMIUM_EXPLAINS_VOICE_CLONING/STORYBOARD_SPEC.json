@@ -1,0 +1,159 @@
+{
+  "episode_id": "EP06_AI_VOICE_CLONING",
+  "title": "మీ గొంతుతోనే మిమ్మల్ని మోసం చేయగలరా?",
+  "scenes": [
+    {
+      "scene_id": "01",
+      "main_subject": "Middle-aged Indian man sitting on living room sofa holding smartphone showing incoming 'AMMA' call",
+      "subject_action": "Answers incoming call, listens to urgent voice, expression shifts to concern and alarm",
+      "environment": "Warm realistic Indian home living room in the evening with sofa, side lamp, coffee table",
+      "visual_description": "Realistic evening Indian living room. A middle-aged man sits on a sofa holding a detailed smartphone displaying 'AMMA' incoming call with pulsing waveform; camera slowly pushes in toward his worried face.",
+      "camera_movement": "Slow cinematic push-in from medium living room shot to close-up of phone and worried expression",
+      "transition": {
+        "in": "shutter",
+        "out": "obsidian",
+        "duration": 0.24
+      },
+      "on_screen_text": "01 · INCOMING CALL",
+      "visual_reference": "Warm Indian living room evening lamp, flagship smartphone incoming call UI",
+      "continuity_notes": "Establishes middle-aged Indian man, sofa, warm evening lamp, and smartphone that returns in Scene 09",
+      "factual_accuracy_notes": "Dramatized opening hook; no exaggerated horror effects"
+    },
+    {
+      "scene_id": "02",
+      "main_subject": "3D sound-wave visualization transforming original human voice waveform into synthetic AI voice",
+      "subject_action": "Freezes phone call, morphs acoustic waveform through an AI neural core into synthetic waveform",
+      "environment": "Deep obsidian-navy 3D acoustic chamber with volumetric grid and glowing waveform ribbons",
+      "visual_description": "Cinematic 3D sound-wave visualization showing ORIGINAL VOICE -> AI MODEL -> SYNTHETIC VOICE transformation with clean readable labels.",
+      "camera_movement": "Smooth lateral tracking glide across the three transformation stages",
+      "transition": {
+        "in": "obsidian",
+        "out": "obsidian",
+        "duration": 0.24
+      },
+      "on_screen_text": "ORIGINAL VOICE → AI MODEL → SYNTHETIC VOICE",
+      "visual_reference": "3D volumetric waveform ribbon and AI neural core",
+      "continuity_notes": "Transitions from Scene 01 phone call audio into technical 3D sound-wave reveal",
+      "factual_accuracy_notes": "Simple conceptual explanation; does not claim every clone is indistinguishable"
+    },
+    {
+      "scene_id": "03",
+      "main_subject": "3D studio microphone, human vocal frequency spectrum, AI processing core, and generated synthetic waveform",
+      "subject_action": "Captures vocal pitch/cadence features into AI feature nodes and synthesizes new speech waveform",
+      "environment": "Clean architectural 3D acoustic engineering bay",
+      "visual_description": "Elegant 3D conceptual explanation: person speaking into microphone -> vocal waveform -> AI feature analysis -> newly generated synthetic speech waveform.",
+      "camera_movement": "Steady dolly-right across microphone, feature extractor, and synthetic wave output",
+      "transition": {
+        "in": "shutter",
+        "out": "obsidian",
+        "duration": 0.24
+      },
+      "on_screen_text": "VOICE CHARACTERISTICS → AI ANALYSIS → NEW SPEECH",
+      "visual_reference": "Studio condenser mic, acoustic spectrogram, conceptual AI core",
+      "continuity_notes": "Builds on Scene 02 AI model core with clearer step-by-step voice feature analysis",
+      "factual_accuracy_notes": "No cloning software UI, no operational impersonation instructions; acknowledges voice synthesis technology"
+    },
+    {
+      "scene_id": "04",
+      "main_subject": "Worried Indian family member at home with smartphone showing urgent call and payment screen",
+      "subject_action": "Receives spoofed relative call claiming emergency, opens UPI payment app under pressure",
+      "environment": "Indian home interior with DRAMATIZED EXAMPLE badge visible",
+      "visual_description": "Fictional Indian family member receives urgent call from impersonated relative; cuts between worried listener, incoming call screen, urgent payment request, and transfer preparation, labeled DRAMATIZED EXAMPLE.",
+      "camera_movement": "Tight over-the-shoulder and macro phone screen push-in",
+      "transition": {
+        "in": "flash",
+        "out": "obsidian",
+        "duration": 0.24
+      },
+      "on_screen_text": "DRAMATIZED EXAMPLE",
+      "visual_reference": "Smartphone incoming call + urgent UPI transfer request screen",
+      "continuity_notes": "Consistent smartphone hardware and home lighting; clearly marked DRAMATIZED EXAMPLE",
+      "factual_accuracy_notes": "Fictional dramatization; no real victim identity recreated; aligned with SBI & CERT-In warnings"
+    },
+    {
+      "scene_id": "05",
+      "main_subject": "Cinematic split-screen comparing familiar voice trust vs urgent payment panic",
+      "subject_action": "Left shows warm familiar voice waveform; right shows urgent red payment countdown; animates TRUST -> PANIC -> QUICK DECISION",
+      "environment": "Dual-chamber 3D split-screen stage",
+      "visual_description": "Cinematic split-screen: Left shows familiar voice and emotional trust; Right shows urgent demand and money-transfer screen. Animates TRUST -> PANIC -> QUICK DECISION.",
+      "camera_movement": "Balanced center-split dolly push toward decision nexus",
+      "transition": {
+        "in": "obsidian",
+        "out": "obsidian",
+        "duration": 0.24
+      },
+      "on_screen_text": "TRUST → PANIC → QUICK DECISION",
+      "visual_reference": "Split-screen 3D waveform and urgent transfer UI",
+      "continuity_notes": "Explains psychological mechanism behind Scene 04 scam",
+      "factual_accuracy_notes": "Accurate behavioral explanation of social engineering urgency"
+    },
+    {
+      "scene_id": "06",
+      "main_subject": "Practical 4-step verification sequence on smartphone and family callback",
+      "subject_action": "Stops transfer, disconnects suspicious call, dials saved known number, verifies with family, blocks OTP/UPI PIN sharing, shows green verified shield",
+      "environment": "Clean safety verification desk and smartphone workspace",
+      "visual_description": "Practical verification sequence: Stop, disconnect suspicious call, call back using known saved number, verify via another trusted person, never share OTP/PIN/passwords, green verification shield after callback.",
+      "camera_movement": "Sequential focus rack from disconnect button to known contact callback to green verification shield",
+      "transition": {
+        "in": "shutter",
+        "out": "obsidian",
+        "duration": 0.24
+      },
+      "on_screen_text": "CUT CALL → CALL KNOWN NUMBER → NEVER SHARE OTP / UPI PIN",
+      "visual_reference": "Smartphone call-back verification and green shield badge",
+      "continuity_notes": "Green shield appears only after independent callback step",
+      "factual_accuracy_notes": "Matches SBI, CERT-In CIAD-2024-0060, and I4C TAU/ADV/016 guidance"
+    },
+    {
+      "scene_id": "07",
+      "main_subject": "Phone waveform transitioning into security shield and imperfect AI detection meter",
+      "subject_action": "Waveform transforms into identity shield; detection meter shows uncertainty gap rather than 100% guarantee",
+      "environment": "High-contrast obsidian security chamber",
+      "visual_description": "Realistic phone waveform transitions into shield and identity verification symbol, illustrating that voice alone is not proof and AI detection tools are not 100% foolproof.",
+      "camera_movement": "Slow orbital sweep around 3D shield and detection gauge",
+      "transition": {
+        "in": "flash",
+        "out": "obsidian",
+        "duration": 0.24
+      },
+      "on_screen_text": "VOICE ≠ IDENTITY · DETECTION NOT 100%",
+      "visual_reference": "3D security shield and FTC-aligned detection limitation gauge",
+      "continuity_notes": "Reinforces FTC technical finding on detection limits",
+      "factual_accuracy_notes": "Aligned with FTC April 2024 report; no fake blinking tells for audio-only cloning"
+    },
+    {
+      "scene_id": "08",
+      "main_subject": "Clean smartphone interface displaying 1930 National Cyber Crime Helpline and cybercrime.gov.in",
+      "subject_action": "Highlights 1930 dialer card and cybercrime.gov.in reporting portal clearly",
+      "environment": "Minimalist midnight-navy civic response backdrop",
+      "visual_description": "Clean professional smartphone interface prominently displaying 1930 National Cyber Crime Helpline and cybercrime.gov.in reporting portal.",
+      "camera_movement": "Crisp front-on hero push-in keeping numbers and URL razor-sharp",
+      "transition": {
+        "in": "obsidian",
+        "out": "obsidian",
+        "duration": 0.24
+      },
+      "on_screen_text": "1930 · National Cyber Crime Helpline · cybercrime.gov.in",
+      "visual_reference": "Flagship phone displaying 1930 & cybercrime.gov.in",
+      "continuity_notes": "Clear legible action step before returning to family resolution",
+      "factual_accuracy_notes": "Verified Indian National Cyber Crime Helpline 1930 and cybercrime.gov.in"
+    },
+    {
+      "scene_id": "09",
+      "main_subject": "Opening home scene with man verifying real family member via callback, followed by PREMIUM EXPLAINS endcard",
+      "subject_action": "Man smiles with relief after real callback, camera pulls back, displays final Telugu takeaway and PREMIUM EXPLAINS logo & tagline",
+      "environment": "Warm Indian living room transitioning to PREMIUM EXPLAINS Obsidian & Champagne Gold endcard",
+      "visual_description": "Returns to opening home scene: family member receives callback and verifies the real person; camera slowly pulls back as family relaxes; shows 'గొంతును కాదు... గుర్తింపును నిర్ధారించుకోండి!' then PREMIUM EXPLAINS logo and UNDERSTAND BEYOND HEADLINES.",
+      "camera_movement": "Slow pull-back from relieved family member, then clean fade to brand endcard",
+      "transition": {
+        "in": "obsidian",
+        "out": "obsidian",
+        "duration": 0.24
+      },
+      "on_screen_text": "గొంతును కాదు... గుర్తింపును నిర్ధారించుకోండి!",
+      "visual_reference": "Opening Indian living room + PREMIUM EXPLAINS endcard",
+      "continuity_notes": "Completes visual bookend with Scene 01 and holds brand endcard through final tagline",
+      "factual_accuracy_notes": "Reinforces core takeaway and brand identity"
+    }
+  ]
+}

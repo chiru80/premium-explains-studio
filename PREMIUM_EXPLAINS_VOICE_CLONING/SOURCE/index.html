@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PREMIUM EXPLAINS — EP06: AI Voice Cloning Scams</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Roboto:wght@500;700&display=swap" rel="stylesheet" />
+  <script src="./assets/vendor/gsap.min.js"></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./assets/pe/ASSETS/vendor/three.module.js",
+        "three/addons/": "./assets/pe/ASSETS/vendor/three-jsm/"
+      }
+    }
+  </script>
+  <style>
+    @font-face {
+      font-family: 'Noto Sans Telugu';
+      src: url('./assets/fonts/noto-sans-telugu.woff2') format('woff2');
+      font-weight: 100 900;
+      font-display: swap;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px; height: 1920px; overflow: hidden;
+      background: #101216;
+      font-family: 'Inter', 'Noto Sans Telugu', sans-serif;
+    }
+    #stage {
+      position: relative; width: 1080px; height: 1920px; overflow: hidden;
+      background: #101216;
+    }
+    #gl-canvas {
+      position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; z-index: 1;
+    }
+    #callout-layer { position: absolute; inset: 0; z-index: 18; pointer-events: none; }
+    .world-callout {
+      position: absolute; transform: translate(-50%, -50%);
+      padding: 10px 20px; border-radius: 12px;
+      background: rgba(16, 18, 22, 0.92);
+      border: 1.5px solid rgba(214, 183, 121, 0.72);
+      color: #F5F3EE; font-size: 26px; font-weight: 800; letter-spacing: 0.05em;
+      white-space: nowrap; box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+      opacity: 0;
+    }
+    #dramatized-badge {
+      position: absolute; top: 164px; right: 56px; z-index: 30;
+      padding: 8px 18px; border-radius: 999px;
+      background: rgba(153, 27, 27, 0.90);
+      border: 1.5px solid rgba(248, 113, 113, 0.75);
+      color: #FEF2F2; font-size: 28px; font-weight: 800; letter-spacing: 0.08em;
+      opacity: 0; pointer-events: none;
+    }
+    #flow-banner {
+      position: absolute; top: 260px; left: 60px; width: 960px; z-index: 28;
+      display: flex; align-items: center; justify-content: center; gap: 12px;
+      padding: 14px 20px; border-radius: 18px;
+      background: rgba(16, 18, 22, 0.88);
+      border: 1.5px solid rgba(214, 183, 121, 0.55);
+      box-shadow: 0 16px 40px rgba(0,0,0,0.55);
+      opacity: 0; pointer-events: none;
+    }
+    .flow-step {
+      font-size: 28px; font-weight: 900; letter-spacing: 0.04em;
+      color: #9CA3AF; padding: 8px 12px; border-radius: 10px;
+      background: rgba(20, 34, 56, 0.65);
+    }
+    .flow-step.is-lit { color: #F5F3EE; background: rgba(59, 130, 246, 0.28); border: 1px solid #3B82F6; }
+    .flow-step.is-gold { color: #D6B779; background: rgba(214, 183, 121, 0.18); border: 1px solid #D6B779; }
+    .flow-step.is-danger { color: #FCA5A5; background: rgba(220, 38, 38, 0.25); border: 1px solid #EF4444; }
+    .flow-arrow { font-size: 26px; font-weight: 900; color: #D6B779; }
+
+    #congrats-card {
+      position: absolute; inset: 0; z-index: 31;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px;
+      background: radial-gradient(circle at 50% 42%, #142238 0%, #101216 74%);
+      padding: 0 90px; text-align: center;
+      opacity: 0; pointer-events: none;
+    }
+    .cg-eyebrow {
+      font-size: 28px; font-weight: 800; letter-spacing: 0.16em; color: #D6B779;
+    }
+    .cg-pillars {
+      display: flex; flex-direction: column; gap: 18px; width: 100%; max-width: 780px;
+    }
+    .cg-pill {
+      padding: 22px 28px; border-radius: 18px;
+      background: rgba(20, 34, 56, 0.85);
+      border: 2px solid rgba(59, 130, 246, 0.55);
+      color: #F5F3EE; font-size: 32px; font-weight: 900; letter-spacing: 0.08em;
+    }
+    .cg-pill.is-active {
+      border-color: #D6B779; background: rgba(214, 183, 121, 0.16); color: #F5F3EE;
+    }
+    .cg-te {
+      font-family: 'Noto Sans Telugu', sans-serif;
+      font-size: 38px; font-weight: 800; line-height: 1.4; color: #F5F3EE;
+      margin-top: 8px;
+    }
+    .cg-te span { color: #D6B779; }
+
+    #helpline-card {
+      position: absolute; top: 320px; left: 115px; width: 850px; z-index: 29;
+      padding: 36px 32px; border-radius: 26px;
+      background: rgba(16, 18, 22, 0.92);
+      border: 2px solid rgba(59, 130, 246, 0.65);
+      box-shadow: 0 24px 60px rgba(0,0,0,0.65);
+      display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px;
+      opacity: 0; pointer-events: none;
+    }
+    .hl-eyebrow { font-size: 28px; font-weight: 800; letter-spacing: 0.12em; color: #D6B779; }
+    .hl-number { font-size: 112px; font-weight: 900; letter-spacing: 0.08em; color: #3B82F6; line-height: 1.05; }
+    .hl-sub { font-size: 30px; font-weight: 800; color: #F5F3EE; }
+    .hl-url {
+      margin-top: 8px; padding: 12px 28px; border-radius: 999px;
+      background: rgba(20, 34, 56, 0.95); border: 1.5px solid #D6B779;
+      font-size: 32px; font-weight: 800; color: #D6B779; letter-spacing: 0.04em;
+    }
+
+    #takeaway-banner {
+      position: absolute; top: 320px; left: 100px; width: 880px; z-index: 32;
+      padding: 28px 30px; border-radius: 22px;
+      background: rgba(16, 18, 22, 0.92);
+      border: 2px solid rgba(214, 183, 121, 0.78);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.65);
+      text-align: center; opacity: 0; pointer-events: none;
+    }
+    .takeaway-te {
+      font-family: 'Noto Sans Telugu', sans-serif;
+      font-size: 42px; font-weight: 900; line-height: 1.38; color: #F5F3EE;
+    }
+    .takeaway-te span { color: #D6B779; }
+
+    #wipe-overlay { position: absolute; inset: 0; z-index: 24; opacity: 0; pointer-events: none; }
+    #shutter-overlay {
+      position: absolute; inset: 0; z-index: 25; opacity: 0; pointer-events: none;
+      background: #101216; transform-origin: center center;
+    }
+    #top-brand {
+      position: absolute; top: 64px; left: 56px; z-index: 30;
+      display: flex; flex-direction: column; align-items: flex-start; gap: 10px;
+      pointer-events: none;
+    }
+    .brand-eyebrow {
+      display: flex; align-items: center; gap: 10px;
+      padding: 6px 16px; border-radius: 999px;
+      background: rgba(16, 18, 22, 0.78);
+      font-size: 28px; font-weight: 800; letter-spacing: 0.14em;
+      color: #F5F3EE;
+    }
+    .brand-dot { width: 10px; height: 10px; border-radius: 2px; background: #D6B779; transform: rotate(45deg); }
+    #pill-hud {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 8px 18px; border-radius: 999px;
+      background: rgba(16, 18, 22, 0.84);
+      border: 1px solid rgba(214, 183, 121, 0.45);
+      color: #F5F3EE; font-size: 28px; font-weight: 700; letter-spacing: 0.08em;
+    }
+    #pill-dot { width: 10px; height: 10px; border-radius: 50%; background: #3B82F6; }
+
+    /* Exact V4 Reference Caption Style: bottom-center safe area, orange active word, bold white inactive words */
+    #sub-wrap {
+      position: absolute; top: 1260px; left: 140px; width: 800px; z-index: 45;
+      display: flex; justify-content: center; text-align: center; pointer-events: none; opacity: 0;
+    }
+    #sub-text {
+      display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px;
+      padding: 4px 10px;
+      background: transparent;
+      font-family: 'Noto Sans Telugu', 'Inter', sans-serif;
+      font-size: 44px; font-weight: 900; line-height: 1.38;
+      color: #FFFFFF;
+      -webkit-text-stroke: 3px rgba(8, 10, 14, 0.96);
+      paint-order: stroke fill;
+      text-shadow: 0 4px 18px rgba(0,0,0,0.98);
+    }
+    #sub-text .cap-word { display: inline-block; color: #FFFFFF; }
+    #sub-text .cap-word.is-active { color: #FF7A18; }
+
+    #watermark {
+      position: absolute; bottom: 56px; right: 56px; z-index: 30;
+      padding: 5px 12px; border-radius: 999px;
+      background: rgba(16, 18, 22, 0.72);
+      font-size: 16px; font-weight: 700; letter-spacing: 0.24em;
+      color: rgba(214, 183, 121, 0.95);
+      pointer-events: none;
+    }
+    #brand-endcard {
+      position: absolute; inset: 0; z-index: 40;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px;
+      background: radial-gradient(circle at 50% 45%, #142238 0%, #101216 70%);
+      opacity: 0; pointer-events: none;
+    }
+    #endcard-logo {
+      width: 190px; height: 190px; object-fit: contain;
+      filter: drop-shadow(0 16px 36px rgba(214, 183, 121, 0.32));
+    }
+    #endcard-title {
+      font-size: 46px; font-weight: 900; letter-spacing: 0.18em; color: #F5F3EE;
+    }
+    #endcard-line {
+      width: 160px; height: 3px; border-radius: 2px;
+      background: linear-gradient(90deg, transparent, #D6B779, transparent);
+    }
+    #endcard-tag {
+      font-size: 28px; font-weight: 800; letter-spacing: 0.18em; color: #D6B779;
+    }
+  </style>
+</head>
+<body>
+  <div id="stage" data-composition-id="main" data-start="0" data-duration="134.233333" data-fps="30" data-width="1080" data-height="1920">
+    <canvas id="gl-canvas" width="1080" height="1920" data-layout-allow-overflow></canvas>
+    <div id="callout-layer">
+      <div id="call-1" class="world-callout"></div>
+      <div id="call-2" class="world-callout"></div>
+    </div>
+    <div id="dramatized-badge">DRAMATIZED EXAMPLE</div>
+    <div id="flow-banner">
+      <div id="fs-0" class="flow-step" style="display:none"></div>
+      <div id="fa-0" class="flow-arrow" style="display:none">→</div>
+      <div id="fs-1" class="flow-step"></div>
+      <div class="flow-arrow">→</div>
+      <div id="fs-2" class="flow-step"></div>
+      <div class="flow-arrow">→</div>
+      <div id="fs-3" class="flow-step"></div>
+    </div>
+    <div id="congrats-card">
+      <div class="cg-eyebrow">LEARNING COMPLETE</div>
+      <div class="cg-pillars">
+        <div id="cg-1" class="cg-pill">1. AI VOICE CLONING</div>
+        <div id="cg-2" class="cg-pill">2. HOW IT WORKS</div>
+        <div id="cg-3" class="cg-pill">3. HOW TO STAY SAFE</div>
+      </div>
+      <div class="cg-te"><span>అభినందనలు!</span> మీరు ఈరోజు కొత్త టెక్నాలజీ గురించి తెలుసుకున్నారు.</div>
+    </div>
+    <div id="helpline-card">
+      <div class="hl-eyebrow">NATIONAL CYBER CRIME HELPLINE</div>
+      <div class="hl-number">1930</div>
+      <div class="hl-sub">Report Cyber Fraud Immediately</div>
+      <div class="hl-url">cybercrime.gov.in</div>
+    </div>
+    <div id="takeaway-banner">
+      <div class="takeaway-te">గొంతును కాదు... <span>గుర్తింపును నిర్ధారించుకోండి!</span></div>
+    </div>
+    <div id="wipe-overlay"></div>
+    <div id="shutter-overlay"></div>
+    <div id="top-brand" data-layout-allow-safe-zone>
+      <div class="brand-eyebrow" data-layout-allow-safe-zone><span class="brand-dot"></span><span data-layout-allow-safe-zone>PREMIUM EXPLAINS</span></div>
+      <div id="pill-hud" data-layout-allow-safe-zone><span id="pill-dot"></span><span id="pill-label" data-layout-allow-safe-zone>01 · INCOMING CALL</span></div>
+    </div>
+    <div id="sub-wrap"><div id="sub-text"></div></div>
+    <div id="watermark" data-layout-allow-safe-zone data-layout-ignore>PREMIUM EXPLAINS</div>
+    <div id="brand-endcard">
+      <img id="endcard-logo" src="./assets/brand/logo.png" alt="PREMIUM EXPLAINS" />
+      <div id="endcard-title">PREMIUM EXPLAINS</div>
+      <div id="endcard-line"></div>
+      <div id="endcard-tag">UNDERSTAND BEYOND HEADLINES</div>
+    </div>
+    <audio id="vo-audio" data-audio src="./assets/audio/narration.wav" data-volume="1.0" data-start="0"></audio>
+    <audio id="sfx-audio" data-audio src="./assets/audio/sound-design.wav" data-volume="0.85" data-start="0"></audio>
+  </div>
+  <script type="module" src="./main.js"></script>
+  <script>
+    window.__timelines = window.__timelines || {};
+    if (window.gsap) {
+      const tl = window.gsap.timeline({ paused: true });
+      tl.to({}, { duration: 134.233333 }, 0);
+      window.__timelines.main = tl;
+    }
+  </script>
+</body>
+</html>
