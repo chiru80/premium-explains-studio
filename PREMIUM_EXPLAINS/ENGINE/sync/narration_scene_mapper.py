@@ -293,7 +293,7 @@ def map_narration_to_scenes(
     )
 
     if write_captions and all_cues:
-        cues_for_js = [{"start": c["start"], "end": c["end"], "words": c["words"]} for c in all_cues]
+        cues_for_js = [{"start": c["start"], "end": c["end"], "mode": c.get("mode", "sentence"), "words": c["words"]} for c in all_cues]
         (episode_dir / "SOURCE" / "caption-cues.js").write_text(
             "// Auto-generated from STORYBOARD.json (single source of truth, authoritative Telugu script)\n"
             f"export const SUB_CUES = {json.dumps(cues_for_js, ensure_ascii=False, indent=2)};\n",

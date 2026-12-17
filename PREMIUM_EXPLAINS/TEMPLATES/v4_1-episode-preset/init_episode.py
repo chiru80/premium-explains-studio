@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import json
 import shutil
+import wave
 from pathlib import Path
 
 PRESET_DIR = Path(__file__).resolve().parent
@@ -40,6 +41,19 @@ def init_episode(target_dir: Path, title: str, duration: float, force: bool = Fa
             shutil.copy2(font_f, assets_dir / "fonts" / "noto-sans-telugu.woff2")
         if gsap_f.exists() and not (assets_dir / "vendor" / "gsap.min.js").exists():
             shutil.copy2(gsap_f, assets_dir / "vendor" / "gsap.min.js")
+
+    for font in (ENGINE_ROOT / "ASSETS" / "fonts").glob("*.woff2"):
+        shutil.copy2(font, assets_dir / "fonts" / font.name)
+
+    # Silent placeholders so a fresh episode passes `hyperframes check`; replace with real audio.
+    for name in ("narration.wav", "sound-design.wav"):
+        target = assets_dir / "audio" / name
+        if not target.exists():
+            with wave.open(str(target), "wb") as w:
+                w.setnchannels(1)
+                w.setsampwidth(2)
+                w.setframerate(48000)
+                w.writeframes(bytes(2 * int(48000 * duration)))
 
     html_src = (PRESET_DIR / "starter" / "index.html").read_text(encoding="utf-8").replace("__DURATION__", f"{duration:.1f}")
     out_html = src_dir / "index.html"
@@ -80,7 +94,7 @@ def init_episode(target_dir: Path, title: str, duration: float, force: bool = Fa
         )
 
     print(f"Initialized PREMIUM EXPLAINS V4.1 episode at: {target_dir}")
-    print("Next step: place narration MP3 + TELUGU_SCRIPT.md, run ENGINE/sync/audio_analyzer.py, then `npx hyperframes check . --json` inside SOURCE/.")
+    print("Next step: replace SOURCE/assets/audio/narration.wav, add + TELUGU_SCRIPT.md, run ENGINE/sync/audio_analyzer.py, then `npx hyperframes check . --json` inside SOURCE/.")
 
 
 if __name__ == "__main__":

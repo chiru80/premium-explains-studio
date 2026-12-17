@@ -15,7 +15,10 @@ import re
 from pathlib import Path
 from typing import Any
 
-from audio_analyzer import align_words_acoustically, compute_rms_envelope, ensure_pcm_wav
+try:
+    from .audio_analyzer import align_words_acoustically, compute_rms_envelope, ensure_pcm_wav
+except ImportError:  # run as a script from this folder
+    from audio_analyzer import align_words_acoustically, compute_rms_envelope, ensure_pcm_wav
 
 
 REQUIRED_SCENE_FIELDS = [
@@ -92,6 +95,31 @@ def chunk_telugu_words_for_captions(words: list[dict[str, Any]], max_words: int 
             "words": [[round(w["start"], 3), round(w["end"], 3), w["word"]] for w in chunk],
         })
         i += take
+    return cues
+
+
+def clause_caption_cues(scene: dict[str, Any], clause_index: int) -> list[dict[str, Any]]:
+    """Caption cues for one clause, preferring verified forced-alignment timings.
+
+    mms_fa_words / whisperx_words cover the whole scene, so slice them by word offset.
+    When nothing is verified the cue is marked "sentence" so no word is highlighted
+    on estimated timing.
+    """
+    clauses = scene.get("clauses", [])
+    clause = clauses[clause_index]
+    offset = sum(len(c["text"].split()) for c in clauses[:clause_index])
+    count = len(clause["text"].split())
+    total = sum(len(c["text"].split()) for c in clauses)
+
+    words, mode = clause.get("words", []), "sentence"
+    for key in ("mms_fa_words", "whisperx_words"):
+        verified = scene.get(key) or []
+        if len(verified) == total and all("start" in w and "end" in w for w in verified):
+            words, mode = verified[offset : offset + count], "word"
+            break
+    cues = chunk_telugu_words_for_captions(words)
+    for cue in cues:
+        cue["mode"] = mode
     return cues
 
 
@@ -173,7 +201,7 @@ def generate_storyboard(
                 )
                 c_cues = chunk_telugu_words_for_captions(teng_words)
             else:
-                c_cues = chunk_telugu_words_for_captions(clause.get("words", []))
+                c_cues = clause_caption_cues(a_scene, c_idx)
             all_caption_cues.extend(c_cues)
 
             beats_out.append({

@@ -1,0 +1,11 @@
+{
+  "title": "మీ ఇంటికి కరెంట్ ఎలా వస్తుంది?",
+  "scenes": [
+    {"type": "hero", "heading": "మీ ఇంటికి కరెంట్ ఎలా వస్తుంది?", "narration": "స్విచ్ వేయగానే లైట్ వెలుగుతుంది."},
+    {"type": "turbine", "heading": "విద్యుత్ ఉత్పత్తి", "params": {"turbineLabel": "టర్బైన్", "generatorLabel": "జనరేటర్"}, "narration": "టర్బైన్లు తిరుగుతాయి. జనరేటర్లు విద్యుత్‌ను ఉత్పత్తి చేస్తాయి."},
+    {"type": "transformer", "heading": "వోల్టేజ్ పెంచడం", "params": {"inputLabel": "11 kV", "outputLabel": "400 kV", "primaryTurns": 6, "secondaryTurns": 18}, "narration": "ట్రాన్స్‌ఫార్మర్లు వోల్టేజ్‌ను చాలా ఎక్కువగా పెంచుతాయి."},
+    {"type": "transmission", "heading": "దూర ప్రసారం", "params": {"voltageLabel": "400 kV"}, "narration": "ఎక్కువ వోల్టేజ్‌తో శక్తి నష్టం తగ్గుతుంది."},
+    {"type": "flow", "heading": "పంపిణీ మార్గం", "params": {"nodes": ["సబ్‌స్టేషన్", "11 kV ఫీడర్", "వీధి ట్రాన్స్‌ఫార్మర్", "మీటర్"]}, "narration": "సబ్‌స్టేషన్లలో వోల్టేజ్‌ను దశలవారీగా తగ్గిస్తారు."},
+    {"type": "home", "heading": "మీ ఇల్లు", "params": {"supplyLabel": "230 V"}, "narration": "చివరికి 230 వోల్ట్లు మీ ఇంటికి చేరుతాయి."}
+  ]
+}

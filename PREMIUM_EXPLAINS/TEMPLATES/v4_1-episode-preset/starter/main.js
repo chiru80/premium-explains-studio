@@ -74,7 +74,7 @@ const initPromise = (async () => {
     {
       start: 0,
       end: DURATION,
-      posPoints: [[-0.5, 1.3, 2.8], [0.0, 1.25, 2.5], [0.5, 1.2, 2.6]],
+      posPoints: [[-1.6, 2.2, 8.4], [0.0, 2.0, 7.6], [1.6, 1.9, 8.0]],
       lookPoints: [[0, 0.5, 0], [0, 0.5, 0], [0, 0.5, 0]],
       fovStart: 40,
       fovEnd: 38,

@@ -52,3 +52,6 @@ PREMIUM_EXPLAINS_PROTOTYPE_V3/
 .env.*
 *.key
 *.pem
+
+# STUDIO pipeline output
+build/

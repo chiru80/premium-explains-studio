@@ -237,8 +237,11 @@ def align_islands_telugu_ctc(
 
 
 if __name__ == "__main__":
-    val_wav = Path(r"c:\Users\HP\Desktop\3D Videos\PREMIUM_EXPLAINS_AI_AGENTS_V4_VAL\AUDIO\narration_1x_val.wav")
-    timings_p = Path(r"c:\Users\HP\Desktop\3D Videos\PREMIUM_EXPLAINS_AI_AGENTS_V4_VAL\AUDIO\scene-timings.json")
+    import sys
+
+    if len(sys.argv) != 3:
+        raise SystemExit("usage: telugu_ctc_aligner.py <narration.wav> <scene-timings.json>")
+    val_wav, timings_p = Path(sys.argv[1]), Path(sys.argv[2])
     data = json.loads(timings_p.read_text(encoding="utf-8"))
     isl_bounds = [(it["start"], it["end"]) for it in data["islands"]]
     isl_texts = [it["telugu"] for it in data["islands"]]

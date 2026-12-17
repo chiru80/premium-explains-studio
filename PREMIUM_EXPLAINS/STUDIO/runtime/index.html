@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <title>PREMIUM EXPLAINS STUDIO</title>
+  <script src="./assets/vendor/gsap.min.js"></script>
+  <script type="importmap">
+    { "imports": { "three": "./assets/pe/ASSETS/vendor/three.module.js", "three/addons/": "./assets/pe/ASSETS/vendor/three-jsm/" } }
+  </script>
+  <style>
+    @font-face { font-family: 'Inter'; font-weight: 600; src: url('./assets/fonts/inter-latin-600-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Inter'; font-weight: 800; src: url('./assets/fonts/inter-latin-800-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Inter Ext'; font-weight: 600; src: url('./assets/fonts/inter-latin-ext-600-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Inter Ext'; font-weight: 800; src: url('./assets/fonts/inter-latin-ext-800-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Noto Sans Telugu'; font-weight: 100 900; src: url('./assets/fonts/noto-sans-telugu.woff2') format('woff2'); }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 1080px; height: 1920px; overflow: hidden; background: #101826; font-family: Inter, 'Inter Ext', 'Noto Sans Telugu', sans-serif; }
+    #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+    #gl-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+    #dip, #brand-endcard { position: absolute; inset: 0; opacity: 0; pointer-events: none; }
+    #dip { z-index: 5; background: #101826; }
+    #top-brand { position: absolute; z-index: 10; top: 320px; left: 140px; width: 730px; }
+    .eyebrow { display: flex; justify-content: space-between; font-size: 28px; font-weight: 800; letter-spacing: 0.14em; color: #D6B779; }
+    #headline { margin-top: 28px; font-size: 62px; font-weight: 800; line-height: 1.3; color: #F5F3EE; text-align: center; text-shadow: 0 4px 24px rgba(0,0,0,0.8); }
+    #sub-wrap { position: absolute; z-index: 15; top: 1160px; left: 150px; width: 700px; display: flex; justify-content: center; text-align: center; opacity: 0; }
+    #sub-text { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; padding: 12px 24px; border-radius: 16px; background: rgba(8, 12, 20, 0.86); font-size: 44px; font-weight: 800; line-height: 1.45; color: #FFFFFF; }
+    .cap-word.is-active { color: #FF9A3D; }
+    #watermark { position: absolute; z-index: 10; bottom: 70px; right: 70px; font-size: 20px; font-weight: 800; letter-spacing: 0.24em; color: #D6B779; }
+    #brand-endcard { z-index: 40; background: radial-gradient(circle at 50% 44%, #182740 0%, #101216 74%); display: flex; flex-direction: column; align-items: center; justify-content: center; }
+    #endcard-logo { width: 340px; height: 340px; object-fit: contain; border-radius: 50%; margin-bottom: 30px; }
+    #endcard-line { width: 260px; height: 3px; background: linear-gradient(90deg, transparent, #D6B779, transparent); margin-bottom: 22px; }
+    .endcard-title { font-size: 36px; font-weight: 800; letter-spacing: 0.14em; color: #F5F3EE; margin-bottom: 14px; }
+    .endcard-tag { max-width: 500px; text-align: center; line-height: 1.4; font-size: 28px; font-weight: 600; letter-spacing: 0.06em; color: #D6B779; }
+  </style>
+</head>
+<body>
+  <div id="stage" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-fps="30" data-width="1080" data-height="1920">
+    <canvas id="gl-canvas" width="1080" height="1920" data-layout-allow-overflow></canvas>
+    <div id="dip"></div>
+    <div id="top-brand">
+      <div class="eyebrow"><span>PREMIUM EXPLAINS</span><span id="kicker"></span></div>
+      <div id="headline"></div>
+    </div>
+    <div id="sub-wrap"><div id="sub-text"></div></div>
+    <div id="watermark" data-layout-ignore>PREMIUM EXPLAINS</div>
+    <div id="brand-endcard">
+      <img id="endcard-logo" src="./assets/brand/logo.png" alt="PREMIUM EXPLAINS logo" />
+      <div id="endcard-line"></div>
+      <div class="endcard-title">PREMIUM EXPLAINS</div>
+      <div class="endcard-tag">UNDERSTAND BEYOND HEADLINES.</div>
+    </div>
+    __AUDIO__
+  </div>
+  <script type="module" src="./studio/main.js"></script>
+</body>
+</html>

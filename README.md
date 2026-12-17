@@ -8,6 +8,12 @@ Vertical (`1080×1920`, `30 FPS`) Telugu technology & educational documentary pi
 
 ---
 
+## New videos
+
+Use **[STUDIO](PREMIUM_EXPLAINS/STUDIO/README.md)**: one JSON spec plus a voiceover renders a finished MP4.
+
+---
+
 ## Repository Structure
 
 - **[PREMIUM_EXPLAINS/](PREMIUM_EXPLAINS/)** — Canonical **V4.1 Default Production Engine** (`ENGINE/`, `DESIGN_SYSTEM/`, `ASSETS/`, `TEMPLATES/v4_1-episode-preset/`, `docs/`, and `PROTO_ENGINE_V4_10S/`):

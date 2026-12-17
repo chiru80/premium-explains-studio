@@ -135,7 +135,23 @@ def parse_telugu_script_md(script_path: Path) -> list[dict[str, Any]]:
     """Parse authoritative scene/sentence table from TELUGU_SCRIPT.md or JSON."""
     if script_path.suffix.lower() == ".json":
         data = json.loads(script_path.read_text(encoding="utf-8"))
-        return data.get("scenes", data) if isinstance(data, dict) else data
+        items = data.get("scenes", []) if isinstance(data, dict) else data
+        rows = []
+        for i, item in enumerate(items):
+            narration = str(item.get("narration_text", "")).strip()
+            if not narration:
+                raise ValueError(f"{script_path.name}: scene {i + 1} has no narration_text")
+            sid = str(item.get("scene_id", i + 1)).zfill(2)
+            rows.append({
+                **item,
+                "scene_id": sid,
+                "title": item.get("title", f"Scene {sid}"),
+                "narration_text": narration,
+                "clauses": item.get("clauses") or split_telugu_sentences(narration),
+            })
+        if not rows:
+            raise ValueError(f"{script_path.name}: no scenes found")
+        return rows
 
     text = script_path.read_text(encoding="utf-8")
     rows: list[dict[str, Any]] = []
@@ -167,6 +183,11 @@ def parse_telugu_script_md(script_path: Path) -> list[dict[str, Any]]:
             "reference_start": est_start,
             "reference_end": est_end,
         })
+    if not rows:
+        raise ValueError(
+            f"{script_path.name}: no scene rows found. Expected table rows like "
+            "| **01** | `00.00-06.95s` | Title | Telugu narration |"
+        )
     return rows
 
 
@@ -416,6 +437,54 @@ def run_faster_whisper_vad(wav_path: Path) -> dict[str, Any]:
         return {"available": False, "reason": str(exc)}
 
 
+def assign_reference_windows(
+    rows: list[dict[str, Any]],
+    islands: list[dict[str, float]],
+    total_duration: float,
+) -> None:
+    """Give each scene a window that starts and ends on a real pause.
+
+    The expected cut comes from the script's share of *speech* time (silence excluded).
+    Cuts are then chosen from the actual pauses, strictly in order (dynamic programming).
+    Falls back to plain proportional windows when there are too few pauses.
+    """
+    weights = [sum(phonetic_weight(w) for w in r["narration_text"].split()) for r in rows]
+    total_w = max(1.0, sum(weights))
+    fracs = [sum(weights[: i + 1]) / total_w for i in range(len(rows) - 1)]
+    speech = sum(i["duration"] for i in islands)
+    gaps = [(a["end"], b["start"]) for a, b in zip(islands, islands[1:])]
+
+    cuts: list[float] | None = None
+    if fracs and len(gaps) >= len(fracs) and speech > 0:
+        done, pos = [], 0.0
+        for isl in islands[:-1]:
+            pos += isl["duration"]
+            done.append(pos)
+        # cost = distance from the expected position, with a small preference for long pauses
+        def cost(k: int, g: int) -> float:
+            return (done[g] - fracs[k] * speech) ** 2 - 0.25 * (gaps[g][1] - gaps[g][0])
+
+        best = [[(float("inf"), -1)] * len(gaps) for _ in fracs]
+        for g in range(len(gaps)):
+            best[0][g] = (cost(0, g), -1)
+        for k in range(1, len(fracs)):
+            for g in range(k, len(gaps)):
+                prev = min(range(g), key=lambda j: best[k - 1][j][0])
+                best[k][g] = (best[k - 1][prev][0] + cost(k, g), prev)
+        g = min(range(len(gaps)), key=lambda j: best[-1][j][0])
+        picked = []
+        for k in range(len(fracs) - 1, -1, -1):
+            picked.append(sum(gaps[g]) / 2)
+            g = best[k][g][1]
+        cuts = picked[::-1]
+    if cuts is None:
+        cuts = [f * total_duration for f in fracs]
+
+    edges = [0.0, *cuts, total_duration]
+    for r, start, end in zip(rows, edges, edges[1:]):
+        r["reference_start"], r["reference_end"] = round(start, 3), round(end, 3)
+
+
 def match_scenes_to_speech_islands(
     script_rows: list[dict[str, Any]],
     islands: list[dict[str, float]],
@@ -430,14 +499,7 @@ def match_scenes_to_speech_islands(
     # Group speech islands onto each script scene using reference windows or phonetic proportion
     has_refs = all(r.get("reference_start") is not None and r.get("reference_end") is not None for r in script_rows)
     if not has_refs:
-        weights = [sum(phonetic_weight(w) for w in r["narration_text"].split()) for r in script_rows]
-        tot_w = max(1.0, sum(weights))
-        cur = 0.0
-        for r, w in zip(script_rows, weights):
-            span = (w / tot_w) * total_duration
-            r["reference_start"] = round(cur, 3)
-            r["reference_end"] = round(cur + span, 3)
-            cur += span
+        assign_reference_windows(script_rows, islands, total_duration)
 
     # Assign each speech island to the scene with max temporal overlap against reference window
     scene_islands: list[list[dict[str, float]]] = [[] for _ in script_rows]
