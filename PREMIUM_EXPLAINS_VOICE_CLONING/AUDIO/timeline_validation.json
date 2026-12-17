@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "passed": true,
+  "fps": 30,
+  "total_frames": 4027,
+  "duration_sec": 134.233333,
+  "scene_count": 9,
+  "subtitle_summary": {
+    "cue_count": 89,
+    "overlaps": 0,
+    "non_telugu_cues": 0,
+    "high_cps_cues": 1
+  },
+  "audio_check": {
+    "duration": 134.236563,
+    "video": {},
+    "audio": {
+      "index": 0,
+      "codec_name": "pcm_s16le",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 1,
+      "r_frame_rate": "0/0"
+    },
+    "integrated_lufs": -20.8,
+    "true_peak_dbfs": -3.0,
+    "clipping_detected": false
+  },
+  "video_check": {
+    "duration": 134.233333,
+    "video": {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "r_frame_rate": "30/1",
+      "nb_frames": "4027"
+    },
+    "audio": {
+      "index": 1,
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "nb_frames": "6294"
+    },
+    "integrated_lufs": -13.3,
+    "true_peak_dbfs": -1.0,
+    "clipping_detected": false,
+    "black_segments": []
+  },
+  "errors": [],
+  "warnings": [
+    "1 subtitle cues exceed 26 chars/sec reading pace."
+  ]
+}

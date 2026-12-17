@@ -139,7 +139,25 @@ def validate_timeline(
                 errors.append(f"Scene {sid}: voice starts at {vs}s BEFORE scene start {sc['start_time']}s.")
             if ve > sc["end_time"] + 0.02:
                 errors.append(f"Scene {sid}: voice ends at {ve}s AFTER scene end {sc['end_time']}s.")
-            tr_dur = ((sc.get("transition") or {}).get("in") or {}).get("duration", 0.26)
+            tr_raw = sc.get("transition")
+            tr_dur = 0.26
+            if isinstance(tr_raw, dict):
+                tr_in = tr_raw.get("in")
+                if isinstance(tr_in, dict):
+                    dur_val = tr_in.get("duration", tr_raw.get("duration", 0.26))
+                elif isinstance(tr_in, str) or tr_in is None:
+                    dur_val = tr_raw.get("duration", 0.26)
+                else:
+                    errors.append(f"Scene {sid}: invalid transition.in type ({type(tr_in).__name__}); expected str or dict.")
+                    dur_val = 0.26
+                if isinstance(dur_val, (int, float)) and dur_val >= 0:
+                    tr_dur = float(dur_val)
+                else:
+                    errors.append(f"Scene {sid}: invalid transition duration ({dur_val!r}); expected non-negative number.")
+            elif isinstance(tr_raw, str) or tr_raw is None:
+                tr_dur = 0.26
+            else:
+                errors.append(f"Scene {sid}: invalid transition type ({type(tr_raw).__name__}); expected str or dict.")
             if idx > 0 and vs < sc["start_time"] + tr_dur * 0.45:
                 warnings.append(
                     f"Scene {sid}: voice starts {vs:.3f}s close to incoming transition cut {sc['start_time']:.3f}s."

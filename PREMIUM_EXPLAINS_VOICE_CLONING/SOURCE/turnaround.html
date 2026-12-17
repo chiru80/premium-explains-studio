@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PREMIUM EXPLAINS — V8 3D Character Turnaround Sheet</title>
+  <script src="./assets/vendor/gsap.min.js"></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./assets/pe/ASSETS/vendor/three.module.js",
+        "three/addons/": "./assets/pe/ASSETS/vendor/three-jsm/"
+      }
+    }
+  </script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1920px; height: 1080px; overflow: hidden;
+      background: #101216; color: #F5F3EE;
+      font-family: Inter, system-ui, sans-serif;
+    }
+    #stage {
+      position: relative; width: 1920px; height: 1080px;
+      background: radial-gradient(circle at 50% 45%, #162338 0%, #101216 75%);
+    }
+    #gl { position: absolute; inset: 0; width: 1920px; height: 1080px; display: block; z-index: 1; }
+    #hud {
+      position: absolute; inset: 0; z-index: 10; pointer-events: none;
+      display: flex; flex-direction: column; justify-content: space-between; padding: 26px 40px;
+    }
+    .hdr { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(214,183,121,0.35); padding-bottom: 12px; }
+    .hdr-title { font-size: 24px; font-weight: 900; letter-spacing: 0.14em; color: #D6B779; }
+    .hdr-sub { font-size: 16px; font-weight: 700; letter-spacing: 0.12em; color: #9CA3AF; }
+    .row-labels {
+      position: absolute; left: 40px; right: 40px; display: grid; gap: 12px; text-align: center;
+    }
+    .row1-lbl { top: 495px; grid-template-columns: repeat(6, 1fr); }
+    .row2-lbl { top: 1015px; grid-template-columns: repeat(5, 1fr); }
+    .lbl {
+      font-size: 15px; font-weight: 800; letter-spacing: 0.08em; color: #F5F3EE;
+      background: rgba(16,18,22,0.78); padding: 6px 10px; border-radius: 8px;
+      border: 1px solid rgba(214,183,121,0.35);
+    }
+    .sec-tag {
+      position: absolute; left: 40px; font-size: 18px; font-weight: 900; letter-spacing: 0.12em; color: #3B82F6;
+    }
+    .sec-arjun { top: 88px; }
+    .sec-amma { top: 555px; }
+  </style>
+</head>
+<body>
+  <div id="stage" data-composition-id="turnaround" data-start="0" data-duration="1" data-fps="30" data-width="1920" data-height="1080">
+    <canvas id="gl" width="1920" height="1080"></canvas>
+    <div id="hud">
+      <div class="hdr">
+        <div class="hdr-title">PREMIUM EXPLAINS · V8 3D CHARACTER TURNAROUND SHEET</div>
+        <div class="hdr-sub">EPISODE 06 · STYLIZED 3D CONTINUITY REFERENCE</div>
+      </div>
+      <div class="sec-tag sec-arjun">PROTAGONIST: ARJUN (42 · NAVY SHIRT · GOLD GLASSES)</div>
+      <div class="sec-tag sec-amma">FAMILY MEMBER: AMMA (62 · CREAM &amp; GOLD SILK SAREE)</div>
+      <div class="row-labels row1-lbl">
+        <div class="lbl">ARJUN · FRONT (FULL BODY)</div>
+        <div class="lbl">ARJUN · SIDE (FULL BODY)</div>
+        <div class="lbl">ARJUN · 3/4 (FULL BODY)</div>
+        <div class="lbl">ARJUN · WORRIED</div>
+        <div class="lbl">ARJUN · PANIC</div>
+        <div class="lbl">ARJUN · RELIEVED</div>
+      </div>
+      <div class="row-labels row2-lbl">
+        <div class="lbl">AMMA · FRONT (FULL BODY)</div>
+        <div class="lbl">AMMA · SIDE (FULL BODY)</div>
+        <div class="lbl">AMMA · 3/4 (FULL BODY)</div>
+        <div class="lbl">AMMA · HAPPY</div>
+        <div class="lbl">AMMA · CONCERNED</div>
+      </div>
+    </div>
+  </div>
+  <script type="module">
+    import * as THREE from 'three';
+    import { createPbrMaterials } from './assets/pe/ENGINE/materials/pbr-materials.js';
+    import { createStylizedCharacterV8 } from './characters/stylized-characters-v8.js';
+
+    const canvas = document.getElementById('gl');
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true });
+    renderer.setSize(1920, 1080, false);
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.15;
+    renderer.setScissorTest(true);
+
+    const scene = new THREE.Scene();
+    const key = new THREE.DirectionalLight(0xfff1dc, 2.2);
+    key.position.set(2.5, 4.0, 3.5);
+    const fill = new THREE.DirectionalLight(0x93c5fd, 1.0);
+    fill.position.set(-3.0, 2.0, 2.0);
+    const amb = new THREE.AmbientLight(0xdbeafe, 0.85);
+    scene.add(key, fill, amb);
+
+    const loader = new THREE.TextureLoader();
+    const mats = await createPbrMaterials(THREE, loader, './assets/pe/ASSETS/textures', { industrial: true });
+    const arjun = createStylizedCharacterV8(THREE, mats, 'arjun');
+    const amma = createStylizedCharacterV8(THREE, mats, 'amma');
+    scene.add(arjun.root, amma.root);
+
+    const cam = new THREE.PerspectiveCamera(32, 1, 0.1, 20);
+
+    function renderCell(charObj, otherObj, x, y, w, h, yaw, mood, closeUp) {
+      charObj.root.visible = true;
+      otherObj.root.visible = false;
+      charObj.root.rotation.y = yaw;
+      charObj.setState({ mood, phonePose: 'down', t: 0.5 });
+
+      cam.aspect = w / h;
+      cam.updateProjectionMatrix();
+      if (closeUp) {
+        cam.position.set(0, 1.22, 0.86);
+        cam.lookAt(0, 1.19, 0);
+      } else {
+        cam.position.set(0, 0.88, 2.35);
+        cam.lookAt(0, 0.72, 0);
+      }
+      renderer.setViewport(x, y, w, h);
+      renderer.setScissor(x, y, w, h);
+      renderer.clearDepth();
+      renderer.render(scene, cam);
+    }
+
+    renderer.setClearColor(0x000000, 0);
+    renderer.setViewport(0, 0, 1920, 1080);
+    renderer.setScissor(0, 0, 1920, 1080);
+    renderer.clear();
+
+    // Note: WebGL y=0 is bottom! Row 1 (top) is y=560..980, Row 2 (bottom) is y=50..490
+    const r1W = Math.floor(1840 / 6);
+    const r1Specs = [
+      { yaw: 0.0, mood: 'neutral', closeUp: false },
+      { yaw: Math.PI / 2, mood: 'neutral', closeUp: false },
+      { yaw: 0.55, mood: 'neutral', closeUp: false },
+      { yaw: 0.0, mood: 'worried', closeUp: true },
+      { yaw: 0.0, mood: 'panic', closeUp: true },
+      { yaw: 0.0, mood: 'relieved', closeUp: true },
+    ];
+    r1Specs.forEach((s, i) => renderCell(arjun, amma, 40 + i * r1W, 560, r1W - 10, 420, s.yaw, s.mood, s.closeUp));
+
+    const r2W = Math.floor(1840 / 5);
+    const r2Specs = [
+      { yaw: 0.0, mood: 'neutral', closeUp: false },
+      { yaw: Math.PI / 2, mood: 'neutral', closeUp: false },
+      { yaw: 0.55, mood: 'neutral', closeUp: false },
+      { yaw: 0.0, mood: 'relieved', closeUp: true },
+      { yaw: 0.0, mood: 'worried', closeUp: true },
+    ];
+    r2Specs.forEach((s, i) => renderCell(amma, arjun, 40 + i * r2W, 50, r2W - 10, 440, s.yaw, s.mood, s.closeUp));
+
+    window.__turnaroundReady = true;
+    window.__timelines = window.__timelines || {};
+    if (window.gsap) {
+      const tl = window.gsap.timeline({ paused: true });
+      tl.to({}, { duration: 1.0 }, 0);
+      window.__timelines.turnaround = tl;
+    }
+  </script>
+</body>
+</html>
