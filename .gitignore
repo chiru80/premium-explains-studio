@@ -25,7 +25,7 @@ check-*.log
 exports/
 FRAMES/
 RENDER_TEMP/
-SCENES/
+/SCENES/
 pre_render_snaps/
 pre_render_polish/
 **/RENDER/**/*.png
